@@ -1,0 +1,1385 @@
+<title>Manon Delaune</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Manon Delaune, photographe et visual director à Marseille. Portraits éditoriaux, photographie de grossesse et d'enfants, nature morte, intérieurs et marques.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Manon Delaune · Primaire","description":"Photographe et visual director à Marseille : portrait éditorial, photographie de grossesse et d'enfants, photo de mode, nature morte, photo produit, photographie d'intérieur et d'architecture.","url":"https://manondelaune.com","email":"contact@manondelaune.com","areaServed":["Marseille","Provence-Alpes-Côte d'Azur","Paris","France"],"address":{"@type":"PostalAddress","addressLocality":"Marseille","addressCountry":"FR"},"founder":{"@type":"Person","name":"Manon Delaune","jobTitle":"Photographe et visual director"},"sameAs":["https://instagram.com/primaire___"],"knowsAbout":["Photographie de portrait","Photographie de grossesse","Photographie d'enfants","Photographie de mode","Nature morte","Photographie de produit","Photographie d'intérieur","Photographie d'architecture","Direction artistique","Set design","Photographie argentique"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800;900&family=Inter:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+/* Mur blanc façon Cargo : texte rouge minuscule, photos posées librement, numérotées. Un seul thème, voulu clair. */
+:root{
+  --paper:#ffffff; --p-red:#e0262b; --p-yellow:#fff56e; --p-blue:#1238ff; --p-black:#111; --ink:#e0262b; --ink-soft:#ef8a8c; --text:#e0262b; --muted:#e0262b; --veil:rgba(255,255,255,.97);
+  --mono:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{background:var(--paper);color:var(--ink);margin:0}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:70;opacity:.06;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+body{font-family:var(--mono);font-size:13px;line-height:1.45;letter-spacing:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+img{max-width:100%;display:block}
+
+/* Barre fixe : nom, catégories, menu */
+.top{position:static;background:transparent;pointer-events:none;
+  padding:calc(env(safe-area-inset-top,0px) + 18px) max(20px,env(safe-area-inset-right,0px)) 16px max(20px,env(safe-area-inset-left,0px));
+  display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.brand{font-weight:400}
+.top a{position:fixed;top:calc(env(safe-area-inset-top,0px) + max(18px,1.8vw));z-index:60;transition:color .15s;pointer-events:auto;font-family:"Figtree","Circular Std","Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:26px;letter-spacing:-.01em;line-height:1}
+.top a:hover{text-decoration:none}
+.top .brand{left:calc(max(max(16px,2.2vw),env(safe-area-inset-left,0px)) + .677em)}
+.top a:not(.brand){right:calc(max(max(16px,2.2vw),env(safe-area-inset-right,0px)) + .677em)}
+/* au survol : le texte s'inverse selon ce qu'il y a dessous, comme chez Marina Germain */
+/* en-tête : noir au repos, couleur primaire sur photo sombre, les trois couleurs au survol, ensemble */
+.top a:not(.brand){color:var(--p-black);font-weight:900;letter-spacing:-.02em}
+/* about : clignote, noir, rouge, jaune, bleu, toutes les 2 secondes */
+html{--cyc:var(--ink)}html[data-c="1"]{--cyc:var(--p-blue)}html[data-c="2"]{--cyc:var(--p-yellow)}html[data-c="3"]{--cyc:var(--p-black)}
+@keyframes aboutcycle{0%,24%{color:var(--ink)}25%,49%{color:var(--p-blue)}50%,74%{color:var(--p-yellow)}75%,100%{color:var(--p-black)}}
+.top a:not(.brand){color:var(--cyc)!important;transition:none}
+.r-intro,.r-intro *{color:var(--p-black)!important}
+.r-intro .ri-q{color:var(--p-blue)!important}
+@media (prefers-reduced-motion:reduce){.top a:not(.brand){animation:none}}
+.b-logo{display:none;font-size:1.1em;line-height:1;top:-.1em;color:var(--p-black);font-weight:900;letter-spacing:-.03em;position:relative}
+.b-logo .dl{position:relative;display:inline-block}
+.b-logo .dl i{position:absolute;left:calc(50% + .015em);top:-.02em;width:.26em;height:.26em;border-radius:50%;transform:translateX(-50%)}
+.b-logo b{display:inline-block;width:.26em;height:.26em;border-radius:50%;background:var(--p-blue);margin-left:.04em}
+body.logo-primaire .b-name{display:none}
+body.logo-primaire .b-logo{display:inline-block}
+
+.b-logo,.b-name{transition:color .25s}
+.tbar .sep{opacity:.4}
+.tbar button{all:unset;cursor:pointer}
+.tbar button[aria-pressed="true"]{text-decoration:underline}
+/* curseur : petite flèche graphique rouge */
+/* barre provisoire des templates, en bas : à supprimer une fois le choix fait */
+.tbar{position:fixed;box-shadow:0 0 0 3px var(--paper);left:max(16px,env(safe-area-inset-left,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 110px);z-index:65;display:flex;flex-wrap:wrap;gap:4px 14px;
+  background:var(--paper);border:1px solid var(--ink);padding:7px 12px;font-size:12px;max-width:calc(100vw - 32px)}
+.tbar a[aria-current="page"]{color:var(--ink-soft)}
+body.lb-open .tbar{display:none}
+.catbar{display:flex;gap:22px}
+.menu{display:flex;gap:22px;align-items:center}
+
+.ig{width:14px;height:14px;display:block}
+.cats{display:none}
+main{padding-top:96px;padding-bottom:80px;max-width:min(1240px,calc(100vw - 2*(max(16px,2.2vw) + 17.6px)));margin:0 auto}
+.view[hidden]{display:none!important}
+
+/* Le mur de photos */
+.wall{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;row-gap:90px;padding-inline:9%}
+.tile{margin:0}
+.tile button{all:unset;cursor:zoom-in;display:block}
+.tile img{width:100%;height:auto;background:#f3f2ef}
+.tile figcaption{text-align:center;margin-top:8px;color:var(--ink)}
+.tile .cl{color:var(--muted)}
+.w-l{width:46%}.w-m{width:34%}.w-s{width:24%}
+.d1{margin-top:0}.d2{margin-top:70px}.d3{margin-top:150px}.d4{margin-top:30px}
+.push-r{margin-left:auto}
+.h-intro{max-width:46ch;margin:0 0 70px 9%;color:var(--text);font-size:13px}
+.h-intro h1{font-size:13px;font-weight:500;color:var(--ink);margin:0 0 6px}
+
+/* Accueil : diptyque qui change tout seul */
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 18px}
+.hero .frame{position:relative;height:min(76vh,820px);overflow:hidden;background:#f3f2ef}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s ease}
+.hero img.on{opacity:1}
+.hero-cap{display:flex;justify-content:space-between;gap:16px;margin:0 0 110px;flex-wrap:wrap}
+.hero-cap .ph{color:var(--text)}
+
+/* Accueil : le Rythme (grand format, triptyque, mur) */
+.r-block{margin:0 0 140px}
+.r-grand img{width:100%;height:auto;max-height:90vh;object-fit:cover}
+.r-trip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:end;padding-inline:4%}
+.r-trip img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.ft{margin:0}
+.ft button{all:unset;cursor:pointer;display:block;width:100%}
+.ft img{transition:opacity .35s ease;background:#f3f2ef}
+.ft .cap{display:flex;justify-content:space-between;gap:10px;margin-top:7px}
+.ft .cap a{white-space:nowrap}
+.r-intro{position:fixed;right:max(max(20px,3vw),env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:55;display:flex;flex-direction:column;align-items:flex-end;gap:2px;text-align:right;margin:0;max-width:40ch;pointer-events:none}
+.r-intro{gap:0!important;line-height:1.35}
+.r-intro h1{font-weight:700!important;margin:0}
+.r-intro .ri-q{font-style:italic;margin-top:8px}
+@media (max-width:760px){.r-intro{display:none}}
+.r-intro h1{font-size:13px;font-weight:500;margin:0}
+
+/* Rythme : base Cargo, numéro centré, nom du projet au survol */
+.cargo .ft .cap{justify-content:center;position:relative;min-height:16px}
+.cargo .ft .cap a{position:absolute;left:0;right:0;text-align:center;opacity:0;transition:opacity .2s}
+.cargo .ft:hover .cap a,.cargo .ft:focus-within .cap a{opacity:1}
+.cargo .ft:hover .cap .num,.cargo .ft:focus-within .cap .num{opacity:0}
+@media (hover:none){.cargo .ft .cap{flex-direction:column;align-items:center}.cargo .ft .cap a{position:static;opacity:1}}
+
+/* Vis-à-vis : une double page pleine fenêtre, deux photos confrontées, ombre du pli */
+body.v-vav .foot{display:none}
+
+.vav{position:fixed;inset:0;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);cursor:pointer}
+.vav-pg{position:relative;overflow:hidden;background:#fbfaf7}
+.vav-pg img{display:block;transition:opacity .45s ease}
+.vav-pg.full img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vav-pg.small img{position:absolute;top:4%;width:auto;height:auto;max-width:52%;max-height:58%}
+.vav-pg.small.left img{right:0}.vav-pg.small.right img{left:0}
+.vav-pg::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;opacity:.22;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .47 0 0 0 0 .4 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E")}
+.vav-pg.left::after{content:"";position:absolute;top:0;bottom:0;right:0;width:9%;pointer-events:none;z-index:3;background:linear-gradient(to left,rgba(0,0,0,.42),rgba(0,0,0,.12) 35%,rgba(0,0,0,0))}
+.vav-pg.right::after{content:"";position:absolute;top:0;bottom:0;left:0;width:6%;pointer-events:none;z-index:3;background:linear-gradient(to right,rgba(0,0,0,.2),rgba(0,0,0,.05) 40%,rgba(0,0,0,0))}
+.vav-cap{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 18px);z-index:6}
+@media (max-width:760px){.vav{grid-template-columns:1fr;grid-template-rows:1fr 1fr}.vav-pg.left::after{top:auto;left:0;right:0;bottom:0;width:auto;height:8%;background:linear-gradient(to top,rgba(0,0,0,.35),rgba(0,0,0,0))}.vav-pg.right::after{width:auto;right:0;height:6%;bottom:auto;background:linear-gradient(to bottom,rgba(0,0,0,.18),rgba(0,0,0,0))}
+  .vav-pg.small img{top:6%;max-width:60%;max-height:80%}.vav-pg.small.left img{right:auto;left:50%;transform:translateX(-50%)}.vav-pg.small.right img{left:50%;transform:translateX(-50%)}}
+
+/* Portraits : la collection numérotée, chaque portrait s'ouvre en Livre */
+.pt-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.pt-grid{--edge:calc(max(16px,2.2vw) + 17.6px);width:calc(100vw - 2*var(--edge));margin-left:calc(50% - 50vw + var(--edge))}
+.pt-item{display:block;position:relative}
+.pt-item:hover{text-decoration:none}
+.pt-cov{aspect-ratio:4/5;overflow:hidden;background:#cfcac0;position:relative}
+.pt-cov img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+
+.pt-lab{opacity:0;transition:opacity .2s;position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;color:#fff;
+  font-family:"Figtree","Helvetica Neue",Arial,sans-serif;text-transform:uppercase;font-size:16px;letter-spacing:.02em;text-shadow:0 0 14px rgba(0,0,0,.25);pointer-events:none}
+.pt-item:hover .pt-lab,.pt-item:focus-visible .pt-lab{opacity:1;text-shadow:none}
+@media (max-width:760px){.pt-grid{grid-template-columns:1fr 1fr}.pt-lab{font-size:12px}}
+
+/* Livre : un magazine qu'on feuillette, pages de papier, pli au centre */
+body.v-livre .foot{display:none}
+.lv-wrap{display:flex;flex-direction:column;align-items:center;gap:16px;padding-top:10px}
+#lvbook{width:min(100%,calc((100vh - 190px)*1.42),1200px)}
+.lv-p{background:#f6f3ec;overflow:hidden}
+.lv-p:not(.stf__item){position:relative}
+#lvbook{overflow:hidden}
+#lvbook .stf__item{position:absolute}
+.lv-p::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.28;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .5 0 0 0 0 .42 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E")}
+.lv-in{position:absolute;inset:9% 9% 11%;display:flex;align-items:center;justify-content:center}
+.lv-in img{max-width:100%;max-height:100%;width:auto;height:auto;display:block}
+.lv-full .lv-in{inset:0}.lv-full .lv-in img{width:100%;height:100%;object-fit:cover}
+.lv-no{position:absolute;bottom:4.5%;left:0;right:0;text-align:center;font-size:11px}
+.lv-p.lv-cover{background:#f6e7a6;color:#1b1b1a}
+.lv-p.lv-cover *{color:#1b1b1a}
+.lv-cover .lv-in{flex-direction:column;align-items:flex-start;justify-content:space-between;inset:10%}
+.lv-cover h2{font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:clamp(20px,3vw,40px);line-height:1;margin:0;text-transform:lowercase}
+.lv-cap{display:flex;gap:24px;align-items:center}
+.lv-cap button{all:unset;cursor:pointer}
+@media (max-width:760px){#lvbook{width:100%}}
+
+/* Cadre : une photo centrée, légende en trois lignes, projets aux bords de l'écran */
+body.v-cadre .foot{display:none}
+
+.cadre{position:fixed;inset:0;z-index:5;pointer-events:none}
+.cadre>*{pointer-events:auto}
+.c-stage{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:22px;width:min(64vw,1100px)}
+.c-stage button{all:unset;display:block}
+.c-stage img{max-width:min(64vw,1100px);max-height:68vh;width:auto;height:auto;display:block;transition:opacity .3s ease}
+.c-cap{text-align:center;font-size:12.5px;line-height:1.4}
+.c-cap a:hover{text-decoration:none;color:#3fb6d8;mix-blend-mode:multiply}
+.c-lab{position:absolute;font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:16px;letter-spacing:.01em;text-transform:uppercase;all:unset;cursor:pointer;position:absolute;font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:400;font-size:16px;text-transform:uppercase;color:var(--ink);pointer-events:auto}
+.c-arr{width:56px;height:14px;display:block;fill:none;stroke:currentColor;stroke-width:1.3}
+.c-lab:hover{color:#3fb6d8;mix-blend-mode:multiply}
+.c-lab.on{color:var(--ink)}
+.c-l{left:max(20px,env(safe-area-inset-left,0px));top:50%;transform:translateY(-50%)}
+.c-r{right:max(20px,env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%)}
+.c-bl{left:max(20px,env(safe-area-inset-left,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 20px)}
+.c-br{right:max(20px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 20px)}
+@media (max-width:760px){.c-stage{width:calc(100vw - 32px);top:46%}.c-stage img{max-width:calc(100vw - 32px);max-height:56vh}
+  .c-l,.c-r{top:76px;transform:none}.c-lab{font-size:12px}}
+
+/* Séries : pleine page, trois photos collées bord à bord, façon Marina Germain */
+body.v-series main{padding-bottom:0;max-width:none}
+body.v-series .foot{display:none}
+body.v-series .top{background:transparent}
+body.v-series .gband{top:0}
+
+.gband{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top,0px) + 50px);bottom:0;display:flex;gap:0}
+.gband .ft{position:relative;min-width:0;height:100%;display:flex;flex-direction:column}
+.gband .ft button{flex:1;min-height:0}
+.gband .ft img{width:100%;height:100%;object-fit:cover;display:block}
+.gband .ft .cap{position:absolute;left:0;right:0;bottom:0;padding:0 10px 12px;background:transparent;pointer-events:none}
+.gband .ft .cap a{pointer-events:auto}
+.gband .ft .cap a{white-space:normal}
+@media (max-width:760px){.gband{position:static;flex-direction:column}.gband .ft{flex:none!important;height:auto}.gband .ft img{height:auto}body.v-series .foot{display:flex}}
+
+/* Séries v2 : bande horizontale continue, pleine hauteur, photos collées, façon Marina Germain */
+.hstrip{position:fixed;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior:contain}
+.hstrip::-webkit-scrollbar{display:none}
+.hstrip figure{position:relative;flex:none;height:100%;margin:0}
+.hstrip img{height:100%;width:auto;display:block;cursor:pointer}
+.hstrip.swap img{transition:opacity .25s}
+.hstrip figcaption{position:absolute;left:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);font-size:11px;white-space:nowrap}
+.hstrip figcaption a{color:inherit;text-decoration:none}
+@media (max-width:760px){.hstrip{position:static;flex-direction:column;overflow:visible}.hstrip figure{height:auto}.hstrip img{width:100%;height:auto}body.v-series .foot{display:flex}}
+/* Séries : rangées de trois photos sans espace, légende sous chacune */
+.rows{margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px)))}
+.row{display:flex;align-items:flex-start;margin:0 0 34px}
+.row .ft{flex:.75 1 0;min-width:0}
+.row .ft img{width:100%;height:auto}
+.row .ft .cap{padding:0 8px}
+
+/* Les trois façons de regarder un projet */
+.modes{display:flex;justify-content:center;gap:16px;margin:-6px 0 16px}
+.modes button{all:unset;cursor:pointer;color:var(--muted)}
+.modes button[aria-pressed="true"]{color:var(--ink);text-decoration:underline}
+.sheet{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:34px 22px;padding-inline:9%}
+.sheet button{all:unset;cursor:zoom-in;display:block}
+.sheet .cell{aspect-ratio:1/1;display:grid;place-items:center;background:var(--paper)}
+.sheet img{max-width:100%;max-height:100%;width:auto;height:auto}
+.sheet figure{margin:0}.sheet figcaption{text-align:center;margin-top:6px}
+.strip{display:flex;gap:44px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:14px;margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px));scrollbar-width:thin}
+.strip figure{margin:0;flex:none;scroll-snap-align:center}
+.strip button{all:unset;cursor:zoom-in;display:block}
+.strip img{height:min(calc(100vh - 150px),900px);width:auto;max-width:none}
+.strip figcaption{margin-top:6px}
+.strip-hint{text-align:center;color:var(--muted);margin-top:14px}
+
+/* Index : trois bandes égales, chacune défile seule */
+.bands-intro{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:-56px 0 8px}
+.bands-in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;height:calc(100vh - 92px);height:calc(100dvh - 92px);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.band{position:relative;display:flex;flex-direction:column;min-height:0}
+/* pliure de livre entre les colonnes */
+.band+.band{border-left:1px solid var(--ink)}
+.band-head{position:absolute;top:0;left:0;right:0;z-index:4;display:flex;justify-content:space-between;gap:8px;padding:7px 10px;background:var(--paper);pointer-events:none;border-bottom:1px solid var(--ink)}
+.band-head a{pointer-events:auto}
+.band-head b{font-weight:500}
+.band-col{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;padding:31px 4px 4px}
+.band-col::-webkit-scrollbar{display:none}
+.band figure{margin:0 0 4px;position:relative}
+.band button{all:unset;cursor:zoom-in;display:block}
+.band img{width:100%;height:auto;display:block}
+.band figcaption{position:absolute;left:6px;bottom:5px;color:#fff;text-shadow:0 0 6px rgba(0,0,0,.45)}
+/* Prints : boutique de tirages */
+.shop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:70px 4%;padding-inline:9%}
+.shop figure{margin:0}
+.shop .pimg{aspect-ratio:4/5;position:relative;background:#f6f5f2}
+.shop .pimg img{position:absolute;inset:10%;width:80%;height:80%;object-fit:contain}
+.shop figcaption{margin-top:10px;display:flex;justify-content:space-between;gap:10px}
+.shop figcaption span{color:var(--muted)}
+
+/* Liste des projets (Portfolio) */
+.projects{padding-inline:9%;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:70px 6%}
+.proj img{aspect-ratio:3/4;object-fit:cover;width:100%;background:#f3f2ef}
+.proj .t{margin-top:8px}
+.proj .y{color:var(--muted)}
+
+/* Page projet */
+.ptitle{text-align:center;margin:-46px 0 14px}
+.ptitle h1{font-size:13px;font-weight:500;margin:0}
+.ptitle .cr{color:var(--muted);margin-top:4px}
+.ptitle .cr a{color:var(--ink)}
+
+/* Textes (sur-mesure, à propos, contact) */
+.page{padding-inline:9%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}
+.page h1{font-size:13px;font-weight:500;margin:0 0 18px}
+.page p{color:var(--text);margin:0 0 1.1em;max-width:52ch}
+.page ul{list-style:none;padding:0;margin:0 0 1.4em;color:var(--text)}
+.page li{padding:2px 0}
+.page .lab{color:var(--ink);margin:26px 0 6px}
+.page{align-items:stretch}
+.page .side{position:relative;min-height:320px}
+.page .side img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.big{font-size:clamp(16px,2vw,22px);color:var(--ink);letter-spacing:-.01em;margin:0 0 6px}
+.copy{all:unset;cursor:pointer;color:var(--muted);margin-left:8px}
+
+/* Visionneuse : avancer, reculer, glisser */
+.lb{position:fixed;inset:0;z-index:50;background:var(--veil);display:grid;grid-template-rows:auto 1fr auto;
+  padding:calc(env(safe-area-inset-top,0px) + 18px) max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 18px) max(16px,env(safe-area-inset-left,0px))}
+.lb[hidden]{display:none}
+.lb-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lb-title{flex:1;text-align:center}
+body.lb-open .lb{padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+.lb-stage{position:relative;display:grid;place-items:center;min-height:0;overflow:hidden;touch-action:pan-y}
+.lb-stage img{max-height:calc(100vh - 130px);max-height:calc(100dvh - 130px);max-width:100%;width:auto;height:auto;object-fit:contain;transition:opacity .25s ease,transform .25s ease}
+.lb-zone{position:absolute;top:0;bottom:0;width:50%;all:unset;position:absolute;top:0;bottom:0;width:50%}
+.lb-zone.prev{left:0;cursor:w-resize}.lb-zone.next{right:0;cursor:e-resize}
+.lb-bot{display:flex;justify-content:center;gap:24px}
+.lb button.t{all:unset;cursor:pointer}
+.lb button.t:hover{text-decoration:underline}
+
+.foot{padding-inline:9%;margin-top:120px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+@media (max-width:760px){
+  .top{padding-bottom:12px}
+  .catbar{grid-column:1/-1;grid-row:2;gap:16px;overflow-x:auto}
+  .menu{gap:12px}
+  .menu .m-hide{display:none}
+  body.lb-open .lb{padding-top:calc(env(safe-area-inset-top,0px) + 84px)}
+  .hero{grid-template-columns:1fr}.hero .frame:nth-child(2){display:none}
+  .hero-cap{margin-bottom:70px}
+  .band-col{display:flex;gap:4px;overflow-x:auto;overflow-y:hidden;padding-bottom:6px}
+  .band-col figure{flex:none;width:62%;margin:0}
+  .b-things .band-col{display:flex}
+  .bands-in{grid-template-columns:minmax(0,1fr);height:auto;border-top:0}
+  .band{min-width:0}
+  .band{border-top:1px solid var(--ink);margin-bottom:30px}
+  .band::before,.band::after{display:none}
+  .band-head{position:static;border-bottom:0}
+  .band+.band{border-left:0}
+  .band-col{padding-top:0}
+  .bands-intro{margin:0 0 8px}
+  .bands-in{border:0}
+  .band-col{max-height:none}
+  .shop{grid-template-columns:1fr 1fr;padding-inline:0;gap:40px 14px}
+  .r-block{margin-bottom:80px}
+  .row .ft .cap{padding:0 3px;font-size:9px}
+  .row .ft .cap a{white-space:normal}
+  .r-trip{padding-inline:0;gap:4px}
+  .r-trip .cap span{display:none}
+  .r-trip .ft{min-width:0}
+  .r-trip .ft .cap a{white-space:normal;font-size:9.5px}
+  .sheet{padding-inline:0;grid-template-columns:repeat(3,1fr);gap:18px 10px}
+  .strip img{height:58vh}
+  .lb-title{display:none}
+  main{padding-top:70px}
+  .wall{padding-inline:0;row-gap:56px}
+  .w-l{width:86%}.w-m{width:70%}.w-s{width:56%}
+  .d2,.d3,.d4{margin-top:0}
+  .tile:nth-child(even){margin-left:auto}
+  .h-intro{margin-left:0}
+  .projects,.page,.foot{padding-inline:0}
+  .page{grid-template-columns:1fr}
+  .page .side{min-height:0;aspect-ratio:4/5}
+}
+@media (prefers-reduced-motion:reduce){.lb-stage img,.hero img{transition:none}}
+
+
+/* Couverture : la série en haut (défile de côté en descendant), puis Rythme */
+body.v-couv main{padding-top:0;max-width:none}
+.cv-wrap{position:relative;margin:0 -16px}
+.cv-sticky{position:relative;height:100vh;height:100dvh;overflow:hidden}
+.cv-track.hstrip{position:absolute;inset:0;overflow-x:auto;overflow-y:hidden;overscroll-behavior:auto}
+.cv-below{max-width:1240px;margin:0 auto;padding-top:96px}
+body.v-couv .r-intro{opacity:0;transition:opacity .3s}
+body.v-couv.cv-past .r-intro{opacity:1}
+@media (max-width:760px){.cv-sticky{position:relative;height:72vh}.cv-track.hstrip{position:absolute;inset:0;flex-direction:row;overflow-x:auto}.cv-track.hstrip figure{height:100%}.cv-track.hstrip img{height:100%;width:auto}.cv-below{padding-top:40px}body.v-couv .r-intro{opacity:1}}
+/* Séries : légendes de la même couleur que about, en même temps */
+.hstrip figcaption,.hstrip figcaption a{color:var(--cyc)!important}
+/* Livre : pages vides invisibles autour des couvertures, pour que tout se tourne en souple */
+.lv-p.lv-blank{background:transparent!important;box-shadow:none!important}
+.lv-p.lv-blank::after,.lv-p.lv-blank::before{display:none!important}
+
+/* Galerie : une photo au centre, un clic = la suivante, menu plein écran (façon Axel Aurejac) */
+body.v-galerie .foot{display:none}
+.gl{position:fixed;inset:0;z-index:5}
+.gl-stage{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:block}
+.gl-stage img{max-width:min(46vw,760px);max-height:66vh;width:auto;height:auto;display:block;transition:opacity .25s}
+.gl-t{position:absolute;font-size:12px;color:var(--ink);white-space:nowrap}
+.gl-bl{left:calc(max(16px,2.2vw) + 17.6px);bottom:calc(env(safe-area-inset-bottom,0px) + 22px)}
+.gl-bc{left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 22px)}
+.gl-br{right:calc(max(16px,2.2vw) + 17.6px);bottom:calc(env(safe-area-inset-bottom,0px) + 22px)}
+.gl-open{all:unset;position:absolute;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top,0px) + max(18px,1.8vw) + 6px);font-size:13px;color:var(--ink)}
+.gl-bl a{color:inherit;text-decoration:none}
+.gl-menu{position:fixed;inset:0;z-index:80;display:none;background:#1a1410 center/cover no-repeat}
+.gl-menu::before{content:"";position:absolute;inset:0;background:rgba(15,10,8,.35)}
+body.gl-menu-on .gl-menu{display:block}
+.gl-mtop{position:absolute;left:calc(max(16px,2.2vw) + 17.6px);right:calc(max(16px,2.2vw) + 17.6px);top:calc(env(safe-area-inset-top,0px) + 26px);display:flex;justify-content:space-between;color:#fff;font-size:13px}
+.gl-tabs{position:absolute;left:52%;top:calc(env(safe-area-inset-top,0px) + 26px);display:flex;gap:22px;font-size:13px}
+.gl-tabs button,.gl-mtop button{all:unset;color:#fff;opacity:.6}
+.gl-tabs button[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:3px}
+.gl-mtop button{opacity:1}
+.gl-body{position:absolute;left:52%;right:calc(max(16px,2.2vw) + 17.6px);top:calc(env(safe-area-inset-top,0px) + 70px);bottom:40px;overflow:auto;color:#fff;font-size:13px;line-height:1.5}
+.gl-row{display:grid;grid-template-columns:1fr auto;gap:20px}
+.gl-row a{color:#fff;text-decoration:none}.gl-row a:hover{text-decoration:underline}
+.gl-row span{opacity:.75}
+.gl-info{max-width:520px}.gl-info p{margin:0 0 14px}
+@media (max-width:760px){.gl-stage img{max-width:calc(100vw - 48px);max-height:60vh}.gl-tabs,.gl-body{left:24px}.gl-tabs{top:64px}.gl-body{top:100px}.gl-bc{display:none}.gl-open{top:auto;bottom:calc(env(safe-area-inset-bottom,0px) + 22px);font-size:12px}}
+
+/* Galerie v2 : page index jaune beurre, textes noirs, catégories qui s'ouvrent */
+.gl2{position:fixed;inset:0;z-index:5;overflow:auto;color:#111}
+.gl2-tabs{position:absolute;left:52%;top:calc(env(safe-area-inset-top,0px) + max(18px,1.8vw) + 8px);display:flex;gap:22px;font-size:13px}
+.gl2-tabs button{all:unset;color:#111;opacity:.45}
+.gl2-tabs button[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:3px}
+.gl2-body{position:absolute;left:52%;right:calc(max(16px,2.2vw) + 17.6px);top:calc(env(safe-area-inset-top,0px) + 110px);padding-bottom:160px;font-size:13px;line-height:1.5}
+.gl2-cat{border-top:1px solid #111}
+.gl2-cat:last-child{border-bottom:1px solid #111}
+.gl2-head{all:unset;display:flex;justify-content:space-between;width:100%;padding:10px 0;font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:22px;letter-spacing:-.01em;color:#111}
+.gl2-list{display:none;padding:0 0 12px}
+.gl2-head[aria-expanded=true]+.gl2-list{display:block}
+.gl2-row{display:flex;justify-content:space-between;gap:20px;color:#111;text-decoration:none;padding:2px 0}
+.gl2-row:hover{text-decoration:underline;text-underline-offset:3px}
+.gl2-info{max-width:520px}.gl2-info p{margin:0 0 14px}.gl2-info a{color:#111}
+@media (max-width:760px){.gl2-tabs{left:24px;top:76px}.gl2-body{left:24px;right:24px;top:116px}}
+
+/* Livre : ombre de reliure au milieu, plus marquée que Vis-à-vis */
+.lv-p.lv-L::before,.lv-p.lv-R::before{content:"";position:absolute;top:0;bottom:0;pointer-events:none;z-index:5}
+.lv-p.lv-L::before{right:0;width:16%;background:linear-gradient(to left,rgba(0,0,0,.55),rgba(0,0,0,.28) 12%,rgba(0,0,0,.1) 40%,rgba(0,0,0,0))}
+.lv-p.lv-R::before{left:0;width:12%;background:linear-gradient(to right,rgba(0,0,0,.4),rgba(0,0,0,.16) 18%,rgba(255,255,255,.06) 45%,rgba(0,0,0,0))}
+
+/* Pages projet : choix Rythme / Série / Cadre */
+.pj-modes{position:relative;z-index:58}
+body.pj-full .pj-modes{position:fixed;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top,0px) + max(18px,1.8vw) + 8px);margin:0}
+body.pj-full .ptitle,body.pj-full .foot{visibility:hidden}
+.pj-modes button{color:var(--ink);opacity:.5}
+.pj-modes button[aria-pressed="true"]{opacity:1}
+.pj-cadre{position:fixed;inset:0;z-index:5;background:var(--paper)}
+.pj-stage{all:unset;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.pj-stage img{max-width:min(64vw,1100px);max-height:68vh;width:auto;height:auto;display:block;transition:opacity .25s}
+body.pj-full .hstrip{z-index:5;background:var(--paper)}
+@media (max-width:760px){.pj-stage img{max-width:calc(100vw - 32px);max-height:60vh}body.pj-full .hstrip{position:fixed;flex-direction:row;overflow-x:auto}body.pj-full .hstrip figure{height:100%}body.pj-full .hstrip img{height:100%;width:auto}body.pj-full .pj-modes{top:auto;bottom:calc(env(safe-area-inset-bottom,0px) + 54px)}}
+
+/* Galerie 2 : People / Things / Places fixes en haut, les photos défilent dessous comme Rythme */
+body.v-g2 main{padding-top:0}
+.g3-band{position:sticky;top:0;z-index:50;width:100vw;margin-left:calc(50% - 50vw);box-sizing:border-box;padding:calc(env(safe-area-inset-top,0px) + 96px) calc(max(16px,2.2vw) + 17.6px) 22px;background:transparent;pointer-events:none}
+.g3-idx{pointer-events:auto;transition:width .3s ease,margin-left .3s ease,opacity .25s ease}
+body.g3-hide .g3-idx{opacity:0;pointer-events:none}
+.g3-idx{margin-left:auto;width:calc(48vw - (max(16px,2.2vw) + 17.6px));color:#111;font-size:13px;line-height:1.5}
+.g3-wall{padding-top:30px}
+@media (max-width:760px){.g3-band{padding-top:76px}.g3-idx{width:auto;margin-left:0}}
+/* Sommaire : tout en jaune primaire */
+.g3-idx,.g3-idx .gl2-head,.g3-idx .gl2-row,.g3-idx .gl2-cat{transition:color .25s,border-color .25s}
+body.g3-sc .g3-idx,body.g3-sc .g3-idx .gl2-head,body.g3-sc .g3-idx .gl2-row{color:var(--p-yellow)}
+body.g3-sc .g3-idx .gl2-cat,body.g3-sc .g3-idx .gl2-cat:last-child{border-color:var(--p-yellow)}
+
+/* ---------- Chapitres : une série racontée comme un article ---------- */
+.ch-sec{margin:0 auto 140px;max-width:1080px}
+.ch-head{display:grid;grid-template-columns:auto 1fr auto;align-items:end;gap:24px;border-bottom:1px solid var(--ink);padding-bottom:14px;margin-bottom:40px}
+.ch-no{font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:900;font-size:clamp(48px,8vw,104px);line-height:.85;letter-spacing:-.04em;color:#111;position:relative}
+.ch-no i{display:inline-block;width:.2em;height:.2em;border-radius:50%;margin-left:.06em;vertical-align:baseline}
+.ch-t{font-size:15px;color:var(--ink)}.ch-t b{display:block;font-weight:600;font-size:18px;color:#111;margin-bottom:2px}
+.ch-m{font-size:12px;color:var(--ink);text-align:right;line-height:1.5}
+.ch-row{margin:0 0 56px;position:relative}
+.ch-row img{display:block;width:100%;height:auto;cursor:zoom-in}
+.ch-full img{max-height:86vh;object-fit:cover}
+.ch-duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start}
+.ch-duo figure:nth-child(2){margin-top:12%}
+.ch-solo{width:42%;margin-left:auto;margin-right:8%}
+.ch-side{display:grid;grid-template-columns:7fr 4fr;gap:40px;align-items:end}
+.ch-row figure{margin:0}
+.ch-row figcaption,.ch-q{font-size:12px;color:var(--ink);margin-top:8px}
+.ch-q{font-style:italic;font-size:15px;line-height:1.45;max-width:30ch;color:#111}
+.ch-q::before{content:"";display:block;width:10px;height:10px;border-radius:50%;background:var(--dotc,var(--ink));margin-bottom:12px}
+.ch-tex{position:relative}.ch-tex::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .5 0 0 0 0 .42 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E")}
+@media (max-width:760px){.ch-head{grid-template-columns:auto 1fr}.ch-m{grid-column:1/-1;text-align:left}.ch-solo{width:72%;margin-right:0}.ch-side{grid-template-columns:1fr;gap:16px}.ch-duo figure:nth-child(2){margin-top:0}}
+
+/* ---------- Planche : planche contact argentique, sélection au crayon rouge ---------- */
+.cs-wrap{max-width:1180px;margin:0 auto;padding:18px 26px 40px;background:#f3efe6;position:relative}
+.cs-wrap::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.35;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .5 0 0 0 0 .42 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E")}
+.cs-top{display:flex;justify-content:space-between;font-size:12px;color:#111;margin-bottom:18px;position:relative;z-index:1}
+.cs-strip{position:relative;z-index:1;background:#16130f;padding:22px 14px;margin:0 0 26px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;
+  background-image:radial-gradient(circle at 50% 50%,#f3efe6 0 3px,transparent 3.5px),radial-gradient(circle at 50% 50%,#f3efe6 0 3px,transparent 3.5px);
+  background-size:22px 10px,22px 10px;background-repeat:repeat-x,repeat-x;background-position:0 5px,0 calc(100% - 5px)}
+.cs-lab{position:absolute;left:14px;top:2px;font-size:9px;letter-spacing:.12em;color:var(--p-yellow);text-transform:uppercase;font-family:"Courier New",monospace}
+.cs-f{position:relative;aspect-ratio:3/2;background:#000;overflow:visible}
+.cs-f button{all:unset;display:block;width:100%;height:100%;cursor:zoom-in}
+.cs-f img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.92) contrast(1.03)}
+.cs-n{position:absolute;left:0;bottom:-15px;font-size:8.5px;color:var(--p-yellow);font-family:"Courier New",monospace;letter-spacing:.06em}
+.cs-ring{position:absolute;inset:-14% -10%;pointer-events:none;overflow:visible}
+.cs-ring path{fill:none;stroke:var(--p-red);stroke-width:2.4;stroke-linecap:round;opacity:.92}
+.cs-x{position:absolute;right:4px;top:4px;width:14px;height:14px;pointer-events:none}
+.cs-x path{stroke:var(--p-red);stroke-width:2.4;stroke-linecap:round}
+.cs-note{position:relative;z-index:1;font-size:12px;color:#111;display:flex;gap:18px;align-items:center}
+.cs-note span::before{content:"";display:inline-block;width:18px;height:10px;border:2px solid var(--p-red);border-radius:50%;margin-right:6px;vertical-align:-1px}
+@media (max-width:760px){.cs-wrap{padding:12px 10px 24px}.cs-strip{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:22px}}
+
+/* ---------- Fiches : une fiche d'archive par série ---------- */
+.fi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 48px;max-width:1120px;margin:0 auto}
+.fi-card{position:relative;background:#f4efe4;padding:26px 26px 22px;color:#111;box-shadow:0 1px 0 rgba(0,0,0,.06),0 14px 30px -18px rgba(0,0,0,.35)}
+.fi-card::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.4;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .5 0 0 0 0 .42 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E")}
+.fi-card:nth-child(2n){transform:rotate(.6deg)}.fi-card:nth-child(2n+1){transform:rotate(-.5deg)}
+.fi-ph{position:relative;z-index:1;margin:6px 0 20px}
+.fi-ph button{all:unset;display:block;width:100%;cursor:pointer}
+.fi-ph img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;transition:opacity .2s}
+.fi-tape{position:absolute;top:-14px;width:96px;height:26px;opacity:.78;z-index:2;mix-blend-mode:multiply}
+.fi-tape.l{left:-10px;transform:rotate(-8deg)}.fi-tape.r{right:-10px;transform:rotate(7deg)}
+.fi-no{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);padding-bottom:6px;margin-bottom:10px}
+.fi-no b{font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:900;font-size:30px;letter-spacing:-.03em}
+.fi-no span{font-size:11px;color:var(--ink)}
+.fi-dl{position:relative;z-index:1;display:grid;grid-template-columns:92px 1fr;row-gap:5px;font-size:12px;margin:0}
+.fi-dl dt{color:var(--ink);font-family:"Courier New",monospace;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.fi-dl dd{margin:0}
+.fi-more{position:relative;z-index:1;display:flex;justify-content:space-between;margin-top:16px;font-size:12px}
+.fi-more a{color:var(--ink);text-decoration:none}.fi-more a:hover{text-decoration:underline}
+.fi-more span{color:var(--ink);opacity:.7}
+@media (max-width:760px){.fi-grid{grid-template-columns:1fr;gap:44px}.fi-card{padding:20px 18px}}
+
+/* Index v2 : trois colonnes qui montent jusqu'en haut, photos et textes alternés */
+body.v-ix2 .foot,body.v-ix2 #cats{display:none!important}
+.ix2{position:fixed;top:0;bottom:0;left:calc(max(16px,2.2vw) + 17.6px);right:calc(max(16px,2.2vw) + 17.6px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;z-index:5}
+.ix2{grid-template-rows:minmax(0,1fr)}
+.ix2-wrap{position:relative;min-width:0;min-height:0;height:100%;overflow:hidden;display:flex;flex-direction:column}
+.ix2-col{flex:1;min-height:0;overflow-y:auto;scrollbar-width:none;overscroll-behavior:contain;padding-bottom:40px}
+.ix2-col::-webkit-scrollbar{display:none}
+.ix2-f{margin:0 0 14px}.ix2-f button{all:unset;display:block;width:100%;cursor:zoom-in}.ix2-f img{width:100%;height:auto;display:block}
+.ix2-t{border-top:1px solid #111;padding:10px 0 26px;margin:6px 0 14px;font-size:12px;line-height:1.5;color:#111}
+.ix2-n{font-weight:600;font-size:13px}
+.ix2-c{color:var(--ink)}
+.ix2-i i{font-style:italic}
+.ix2-t p{margin:8px 0 6px;max-width:38ch}
+.ix2-t a{color:var(--ink);text-decoration:none}.ix2-t a:hover{text-decoration:underline}
+.ix2-note{border-top:0;padding-top:0}.ix2-note p{color:var(--ink);font-style:italic}
+.ix2-lab{display:flex;justify-content:space-between;border-top:1px solid #111;padding:8px 0 calc(env(safe-area-inset-bottom,0px) + 12px);background:var(--paper);font-size:12px;color:#111}
+.ix2-lab span:first-child{font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:18px;letter-spacing:-.01em}
+.ix2-lab span:last-child{color:var(--ink);align-self:center}
+@media (max-width:760px){.ix2{position:static;display:block;padding-top:70px}.ix2-wrap{height:auto;margin-bottom:40px}.ix2-col{overflow:visible}.ix2-lab{order:-1;border-top:1px solid #111;margin-bottom:12px}}
+/* Chapitres : seulement les en-têtes, effet graphique */
+.ch-sec.ch-only{margin-bottom:64px;cursor:pointer}.ch-sec.ch-only .ch-head{margin-bottom:0}
+/* Cadre : libellés alignés sur primaire et about */
+.c-l,.c-bl{left:calc(max(16px,2.2vw) + 17.6px)!important}
+.c-r,.c-br{right:calc(max(16px,2.2vw) + 17.6px)!important}
+
+/* Index v3 : façon magazine, deux colonnes de photos + une colonne de texte */
+.ix3{position:fixed;top:0;bottom:0;left:calc(max(16px,2.2vw) + 17.6px);right:calc(max(16px,2.2vw) + 17.6px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(0,1fr);z-index:5;font-family:var(--mono);color:#111}
+.ix3-wrap{min-width:0;min-height:0;height:100%;overflow:hidden;display:flex;flex-direction:column;padding:0 8px}
+.ix3-wrap:first-child{padding-left:0}.ix3-wrap:last-child{padding-right:0}
+.ix3-wrap+.ix3-wrap{border-left:.5px solid #d9d5cd}
+.ix3-col{flex:1;min-height:0;overflow-y:auto;scrollbar-width:none;overscroll-behavior:contain;padding-bottom:30px}
+.ix3-col::-webkit-scrollbar{display:none}
+.ix3-f{margin:0 0 6px;position:relative}
+.ix3-t+.ix3-f,.ix3-t+.ix3-pair,.ix3-hr+.ix3-f{border-top:.5px solid #d9d5cd;padding-top:8px}
+.ix3-t+.ix3-f.ecru,.ix3-hr+.ix3-f.ecru{padding-top:calc(16% + 8px);background:linear-gradient(#f7f2e8,#f7f2e8) 0 8px/100% calc(100% - 8px) no-repeat}
+.ix3-t+.ix3-f.ecru::after,.ix3-hr+.ix3-f.ecru::after{top:8px}.ix3-f button{all:unset;display:block;width:100%;cursor:zoom-in}.ix3-f img{width:100%;height:auto;display:block}
+.ix3-f.ecru{background:#f7f2e8;padding:16% 18%}
+.ix3-f.ecru::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;mix-blend-mode:multiply;opacity:.22;background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='220'%20height='220'%3E%3Cfilter%20id='g'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='1.1'%20numOctaves='2'%20stitchTiles='stitch'/%3E%3CfeColorMatrix%20values='0%200%200%200%20.4%200%200%200%200%20.36%200%200%200%200%20.3%200%200%200%20.55%200'/%3E%3C/filter%3E%3Crect%20width='100%25'%20height='100%25'%20filter='url%28%23g%29'/%3E%3C/svg%3E");background-size:220px 220px}
+.ix3-f.ecru button{position:relative;z-index:2}.ix3-f.ecru img{box-shadow:0 1px 2px rgba(60,45,20,.08)}
+.ix3-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}.ix3-pair .ix3-f{margin:0}
+.ix3-t{display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:12.5px;line-height:1.4;padding:6px 0 0;margin-bottom:0;align-content:start}
+.ix3-t+.ix3-hr{display:none}
+.ix3-d i,.ix3-v i{font-style:italic}
+.ix3-d p,.ix3-n p{margin:4px 0 4px}.ix3-main{padding-bottom:12px!important}.ix3-n a{color:#111;text-decoration:none}.ix3-n a:hover{text-decoration:underline}
+.ix3-d a,.ix3-v a,.ix3-txt a{color:#111;text-decoration:none}.ix3-d a:hover,.ix3-v a:hover{text-decoration:underline}
+.ix3-hr{border:0;border-top:.5px solid #d9d5cd;margin:0 0 8px}
+.ix3-txt{padding-top:84px}
+.ix3-wrap:first-child .ix3-col{padding-top:calc(env(safe-area-inset-top,0px) + max(18px,1.8vw) + 37px)}
+@media (max-width:760px){.ix3-wrap:first-child .ix3-col{padding-top:0}}
+.ix3-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:13px;line-height:1.45;border-top:.5px solid #d9d5cd;padding:8px 0 40px}
+.ix3-v p{margin:0 0 12px}.ix3-v a{display:block}
+.ix3-lab{display:flex;justify-content:space-between;border-top:.5px solid #d9d5cd;padding:7px 0 calc(env(safe-area-inset-bottom,0px) + 12px);background:var(--paper);font-size:13px}
+.ix3-lab span:last-child{font-size:12px;align-self:center}
+@media (max-width:760px){.ix3-t{height:auto;padding-bottom:36px}.ix3{position:static;display:block;padding-top:70px}.ix3-wrap{height:auto;padding:0;margin-bottom:36px}.ix3-wrap+.ix3-wrap{border-left:0}.ix3-col{overflow:visible}.ix3-lab{order:-1;margin-bottom:10px}.ix3-txt{padding-top:0}.ix3-t,.ix3-row{grid-template-columns:1fr 1.4fr}}
+/* Logo : voile bleuté transparent, seulement quand primaire. ne se lit pas sur la photo */
+.top .brand{transition:background-color .25s,box-shadow .25s;border-radius:999px}
+body.logo-veil .top .brand{background:rgba(210,224,255,.55);-webkit-backdrop-filter:blur(12px) saturate(1.4);backdrop-filter:blur(12px) saturate(1.4);box-shadow:0 0 0 8px rgba(210,224,255,.55)}
+/* Logo : lettres en couleur complémentaire, pixel par pixel (différence), points de couleur intacts */
+.top a.brand:not(.brand-dots):not(.brand-tint){mix-blend-mode:difference}
+.top a.brand-tint{display:none!important}
+.top a.brand.brand-tint:not(.brand-dots) .b-logo{color:#3f63ff!important}
+.top a.brand-tint .b-name{display:none!important}
+.top a.brand:not(.brand-dots) .b-logo{color:#eef3ff!important}
+.top a.brand:not(.brand-dots) .b-logo i,.top a.brand:not(.brand-dots) .b-logo b{visibility:hidden}
+.top a.brand-dots{pointer-events:none;mix-blend-mode:normal}
+.top a.brand-dots .b-logo{color:transparent!important}
+.top a.brand-dots .b-name{display:none!important}
+/* Bandeau : en-tête Chapitre */
+.ch-sec.bd-head{margin-bottom:28px;cursor:default}
+
+/* Table 2 : mélange de Table et Chapitres */
+.t2{margin-top:-52px}
+.t2-cat{border-bottom:1px solid var(--ink)}
+.t2-head{all:unset;display:grid;grid-template-columns:1.62em 1fr auto;font-size:clamp(36px,4.6vw,64px);align-items:end;gap:22px;width:100%;padding:18px 0 12px;cursor:pointer}
+.t2-no{font-variant-numeric:tabular-nums;white-space:nowrap;font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:900;font-size:1em;line-height:.85;letter-spacing:-.04em;color:#111}
+.t2-no i,.t2-rn i{display:inline-block;width:.2em;height:.2em;border-radius:50%;margin-left:.06em}
+.t2-lab{font-size:22px!important;font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:22px;letter-spacing:-.01em;color:#111;padding-bottom:4px}
+.t2-cnt{font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:22px;letter-spacing:-.01em;color:#111;padding-bottom:4px}
+.t2-list{display:none;padding:0 0 18px}
+.t2-head[aria-expanded=true]+.t2-list{display:block}
+.t2-row{display:flex;justify-content:space-between;gap:20px;padding:3px 0;color:#111;text-decoration:none;font-size:13px;line-height:1.5}.t2-list{padding-left:calc(1.62 * clamp(36px,4.6vw,64px) + 22px)!important}
+.t2-row:hover span:first-child{text-decoration:underline;text-underline-offset:3px}
+.t2-rn{font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:900;font-size:34px;line-height:.85;letter-spacing:-.03em;min-width:1.9em}
+.t2-rt{font-size:13px;color:var(--ink)}.t2-rt b{display:block;font-weight:600;font-size:16px;color:#111}
+.t2-rm{font-size:12px;color:var(--ink);text-align:right;line-height:1.5}
+@media (max-width:760px){.t2-list{padding-left:0!important}.t2{margin-top:0}.t2-head,.t2-row{grid-template-columns:auto 1fr}.t2-cnt,.t2-rm{grid-column:1/-1;text-align:left}}
+
+/* ---------- Parcours : barre + pages du déroulé ---------- */
+.pbar{position:fixed;box-shadow:0 0 0 3px var(--paper);left:max(16px,env(safe-area-inset-left,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 152px);z-index:65;display:flex;flex-wrap:wrap;gap:4px 14px;background:var(--p-yellow);border:1px solid #111;padding:7px 12px;font-size:12px;max-width:calc(100vw - 32px);color:#111}
+.pbar a{color:#111;text-decoration:none}.pbar a[aria-current]{text-decoration:underline;text-underline-offset:3px}
+body.lb-open .pbar{display:none}
+
+.top a.pa-menu{display:none}
+body.v-parc .top a.pa-menu{display:block;position:fixed;left:50%;right:auto!important;transform:translateX(-50%);top:calc(env(safe-area-inset-top,0px) + max(18px,1.8vw));font-size:26px!important;color:var(--p-black)!important;z-index:60;font-family:"Figtree","Helvetica Neue",Arial,sans-serif!important;font-weight:900!important;letter-spacing:-.02em!important;animation:none!important}
+.pa-tag{display:inline-flex;align-items:center;gap:5px;font-size:12px;color:#111;text-decoration:none;margin-right:12px}
+.pa-tag i,.pa-filt i{display:inline-block;width:7px;height:7px;border-radius:50%}
+a.pa-tag:hover{text-decoration:underline}
+.pa-head .ch-t b{margin-bottom:6px}
+.pa-crumb{max-width:1080px;margin:-40px auto 26px;font-size:12px}.pa-crumb a{color:var(--ink);text-decoration:none}
+.pa-next{max-width:1080px;margin:40px auto 0;border-top:1px solid var(--ink);padding-top:14px;display:flex;justify-content:space-between;align-items:flex-start;font-size:12px}
+.pa-next a{color:var(--ink);text-decoration:none}
+.pa-nx{text-align:right;display:flex;flex-direction:column;gap:6px}
+.pa-nx b{font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:800;font-size:clamp(22px,2.6vw,34px);letter-spacing:-.02em;color:#111}
+.pa-nx b i{display:inline-block;width:.2em;height:.2em;border-radius:50%;margin-left:.04em}
+.pa-nx:hover b{text-decoration:underline;text-underline-offset:4px}
+.pa-idx{max-width:1080px;margin:-30px auto 0}
+.pa-filt{display:flex;gap:22px;font-size:13px;padding-bottom:14px;border-bottom:1px solid var(--ink);margin-bottom:6px}
+.pa-filt a{color:#111;text-decoration:none;display:inline-flex;align-items:center;gap:6px;opacity:.55}
+.pa-filt a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:3px}
+.pa-row{display:grid;grid-template-columns:1fr auto 220px;gap:24px;align-items:baseline;padding:12px 0;border-bottom:.5px solid #d9d5cd}
+.pa-t{display:flex;gap:22px;align-items:baseline;color:#111;text-decoration:none;font-size:15px}
+.pa-t:hover b{text-decoration:underline;text-underline-offset:3px}
+.pa-n{font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:900;font-size:26px;letter-spacing:-.03em;min-width:1.6em}
+.pa-t b{font-weight:600}.pa-t i{color:var(--ink)}
+.pa-y{font-size:12px;color:var(--ink)}
+@media (max-width:760px){.pa-row{grid-template-columns:1fr;gap:6px}.pa-idx,.pa-crumb{margin-top:0}.pbar{bottom:calc(env(safe-area-inset-bottom,0px) + 200px)}}
+
+.pj-lab{color:var(--ink);opacity:.6;margin-right:4px}
+.pa-opt{max-width:1080px;margin:-62px auto 34px;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--ink)}
+.pa-opt a{color:#111;text-decoration:none;opacity:.55}.pa-opt a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:3px}.pa-opt a:hover{opacity:1}
+.pa-opt span{opacity:.7}
+body.pj-full .pa-next,body.pj-full .pa-crumb{display:none}
+
+/* Barre bleue : proposition de site complet */
+.sbar{position:fixed;box-shadow:0 0 0 3px var(--paper);left:max(16px,env(safe-area-inset-left,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 152px);z-index:65;display:flex;flex-wrap:wrap;gap:4px 14px;background:var(--p-blue);border:1px solid var(--p-blue);padding:7px 12px;font-size:12px;max-width:calc(100vw - 32px);color:#fff}
+.sbar a{color:#fff;text-decoration:none}.sbar a[aria-current]{text-decoration:underline;text-underline-offset:3px}
+body.lb-open .sbar{display:none}
+@media (max-width:760px){.sbar{bottom:calc(env(safe-area-inset-bottom,0px) + 200px)}}
+
+/* Overlay Index / About (façon Axel Aurejac) : s'ouvre avec « about » sur les pages du parcours et du site */
+.ov{position:fixed;inset:0;z-index:58;background:var(--paper);overflow:auto}
+.ov[hidden]{display:none}
+.ov-tabs{position:absolute;left:52%;top:calc(env(safe-area-inset-top,0px) + max(18px,1.8vw) + 8px);display:flex;gap:22px;font-size:13px}
+.ov-tabs button{all:unset;color:#111;opacity:.45}.ov-tabs button[aria-current]{opacity:1}
+.ov-body{position:absolute;left:52%;right:calc(max(16px,2.2vw) + 17.6px);top:calc(env(safe-area-inset-top,0px) + 110px);padding-bottom:200px;font-size:13px;line-height:1.5;color:#111}
+.ov-filt{display:flex;gap:18px;padding-bottom:10px;border-bottom:1px solid #111;margin-bottom:4px}
+.ov-filt button{all:unset;display:inline-flex;align-items:center;gap:6px;opacity:.5}.ov-filt button[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:3px}
+.ov-filt i,.ov-row i{display:inline-block;width:7px;height:7px;border-radius:50%}
+.ov-row{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:baseline;padding:8px 0;border-bottom:.5px solid #d9d5cd;color:#111;text-decoration:none}
+.ov-row:hover .ov-nm{text-decoration:underline;text-underline-offset:3px}
+.ov-no{font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:900;font-size:20px;letter-spacing:-.02em;min-width:1.7em}
+.ov-nm i.it{all:unset;font-style:italic;color:var(--ink)}
+.ov-tg{display:flex;gap:10px;font-size:12px}.ov-tg span{display:inline-flex;align-items:center;gap:5px}
+.ov-ab p{margin:0 0 14px;max-width:520px}.ov-ab a{color:#111}
+body.ov-open .top a:not(.brand):not(.brand-dots):not(.brand-tint){color:#111!important}
+@media (max-width:760px){.ov-tabs,.ov-body{left:24px;right:24px}.ov-tabs{top:76px}.ov-body{top:116px}}
+
+.ov-th{border-bottom:1px solid #111}
+.ov-thh{all:unset;display:grid;grid-template-columns:1.62em 1fr auto;align-items:end;gap:18px;width:100%;padding:10px 0 8px;cursor:pointer;font-size:40px}
+.ov-thn{font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:900;font-size:1em;line-height:.85;letter-spacing:-.04em;color:#111}
+.ov-thn i{display:inline-block;width:.2em;height:.2em;border-radius:50%;margin-left:.06em}
+.ov-thl,.ov-thc{font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:20px;color:#111;padding-bottom:2px}
+.ov-thl2{display:none;padding:0 0 10px calc(1.62 * 40px + 18px)}
+.ov-thh[aria-expanded=true]+.ov-thl2{display:block}
+.ov-thl2 a{display:flex;justify-content:space-between;color:#111;text-decoration:none;padding:2px 0}.ov-thl2 a:hover span:first-child{text-decoration:underline}
+.ov-more{margin-top:16px}.ov-more a{color:var(--ink);text-decoration:none}.ov-more a:hover{text-decoration:underline}
+.ov-intro{margin:0 0 14px;max-width:460px;color:var(--ink)}
+.ov-dim{opacity:.4}
+
+/* Index magazine : thèmes 01 02 03 en haut de la colonne texte */
+.ix3-thw{margin-bottom:46px;border-top:1px solid #111}
+.ix3-th .ov-thh{font-size:34px;gap:14px}
+.ix3-th .ov-thl,.ix3-th .ov-thc{font-size:18px}
+.ix3-th .ov-thl2{padding-left:calc(1.62 * 34px + 14px);font-size:12.5px}
+
+/* Onglets du sommaire, persistants sur Index (overlay), Portraits et About ; absents de l'accueil */
+.ov-tabs{display:none!important}
+.stabs{display:none;position:fixed;left:52%;top:calc(env(safe-area-inset-top,0px) + max(18px,1.8vw) + 8px);gap:22px;font-size:13px;z-index:61}
+body.stabs-on .stabs,body.ov-open .stabs{display:flex}
+body.v-ix2:not(.v-ixt) .stabs{left:calc((max(16px,2.2vw) + 17.6px) + (100vw - 2*(max(16px,2.2vw) + 17.6px))*2/3 + 9px)}
+.stabs{mix-blend-mode:difference}.stabs button,.stabs a{all:unset;cursor:pointer;color:#fff;opacity:.5}
+.stabs [aria-current]{opacity:1}
+@media (max-width:760px){.stabs{left:24px;top:76px}}
+/* Template Index court */
+.ic{position:fixed;left:52%;right:calc(max(16px,2.2vw) + 17.6px);top:calc(env(safe-area-inset-top,0px) + 110px);font-size:13px;line-height:1.5;color:#111;z-index:5}
+@media (max-width:760px){.ic{position:static;margin-top:20px}}
+/* Livre : couverture centrée et sans ombre tant que le livre est fermé */
+#lvbook{transition:transform .6s ease}
+.lv-p.lv-cover::before{display:none!important}
+#lvbook.lv-closed .stf__outerShadow,#lvbook.lv-closed .stf__innerShadow,#lvbook.lv-closed .stf__hardShadow,#lvbook.lv-closed .stf__hardInnerShadow{display:none!important}
+/* Index photos : seulement les photos dans les deux colonnes */
+[data-view=index-photos] .ix3-hr{display:none}
+
+.pj-series{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;font-size:12px;margin:-6px 0 8px;position:relative;z-index:58}
+.pj-series a{color:#111;text-decoration:none;opacity:.5}.pj-series a[aria-current],.pj-series a:hover{opacity:1}
+.pj-series b{font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:900}
+body.pj-full .pj-series{position:fixed;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top,0px) + max(18px,1.8vw) + 34px);margin:0}
+body.pj-full .stabs{display:none}
+/* Index texte : seulement la colonne de droite */
+.ix3-empty{border:0!important}
+.ix3-empty+.ix3-wrap:not(.ix3-empty){border-left:0}
+body.v-nofoot .foot{display:none}
+/* Index texte (About) : colonne plus large, alignée sur les onglets */
+body.v-ixt .ix3{grid-template-columns:calc(52vw - (max(16px,2.2vw) + 17.6px) - 8px) 0 minmax(0,1fr)}
+
+/* Pages série : vues en haut, comme les onglets (sans soulignement) */
+.pj-modes button{color:#111!important;opacity:.45;text-decoration:none!important}
+.pj-modes button[aria-pressed="true"]{opacity:1}
+body.pj-full .pj-modes{left:52%!important;transform:none!important;top:calc(env(safe-area-inset-top,0px) + max(18px,1.8vw) + 8px)!important;gap:22px;font-size:13px;mix-blend-mode:difference}
+body.pj-full .pj-modes button{color:#fff!important}
+body.pj-full .pj-series{left:52%;transform:none;top:calc(env(safe-area-inset-top,0px) + max(18px,1.8vw) + 30px);justify-content:flex-start;mix-blend-mode:difference}
+body.pj-full .pj-series a{color:#fff}
+body.pj-full .pj-series .pj-lab{color:#fff}
+
+/* Pages série : vues fixes exactement à la place des onglets */
+body.v-project .stabs{display:none!important}
+.pj-modes{position:fixed!important;left:52%!important;transform:none!important;top:calc(env(safe-area-inset-top,0px) + max(18px,1.8vw) + 8px)!important;margin:0!important;gap:22px!important;font-size:13px!important;z-index:61;justify-content:flex-start!important;mix-blend-mode:difference}
+.pj-modes button{color:#fff!important;font-size:13px!important}
+@media (max-width:760px){.pj-modes{left:24px!important;top:76px!important}}
+/* Vues de série = vrais templates */
+.pj-nohead>.pa-head,.pj-nohead>.pa-crumb{display:none}
+body.v-project.v-couv main{padding-top:0}
+/* Vues de série en jaune */
+.pj-modes{mix-blend-mode:normal!important}
+.pj-modes button,body.pj-full .pj-modes button,.pj-voir{color:var(--p-yellow)!important;opacity:1!important}
+.pj-voir{margin-right:-8px}
+.pj-modes button{position:relative}
+.pj-modes button[aria-pressed="true"]::before{content:"";position:absolute;left:50%;top:-9px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--p-yellow)}
+
+/* Flèches série précédente / suivante, en bas de chaque série */
+.pj-arrows a{position:fixed;bottom:calc(env(safe-area-inset-bottom,0px) + 22px);z-index:61;color:var(--p-yellow);text-decoration:none;font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:900;font-size:26px;line-height:1;display:flex;align-items:center;gap:10px}
+.pj-arrows span{font-family:var(--mono);font-weight:400;font-size:13px;opacity:0;transition:opacity .2s}
+.pj-arrows a:hover span{opacity:1}
+.pj-prev{left:calc(max(16px,2.2vw) + 17.6px)}
+.pj-next{right:calc(max(16px,2.2vw) + 17.6px)}
+body.v-project .pa-next{display:none}
+/* Cadre de série : coins du bas laissés aux flèches */
+.pj-cadre .gl-bl,.pj-cadre .gl-br{display:none}
+/* Série : couverture par défaut, clic sur le mur = cadre */
+.pj-modes{display:none!important}
+.pj-back{position:fixed;left:52%;top:calc(env(safe-area-inset-top,0px) + max(18px,1.8vw) + 8px);font-size:13px;color:var(--p-yellow);text-decoration:none;z-index:61}
+.pj-back:hover{text-decoration:underline}
+@media (max-width:760px){.pj-back{left:24px;top:76px}}
+/* Page thème */
+.th-lab{position:fixed;left:calc(max(16px,2.2vw) + 17.6px);bottom:calc(env(safe-area-inset-bottom,0px) + 46px);z-index:61;font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:22px;color:var(--p-yellow)}
+.th-lab b{font-weight:900}.th-lab i{display:inline-block;width:.22em;height:.22em;border-radius:50%;margin-left:.05em}
+.ov-thc{cursor:pointer;padding:0 0 0 14px}
+/* Cadre : flèches juste sous le nom du projet et sous PROJET 00x */
+.c-bl,.c-br{bottom:auto!important;top:calc(50% + 18px)!important;transform:none!important}
+@media (max-width:760px){.c-bl,.c-br{top:102px!important}}
+/* Livre : couverture dans le jaune de primaire */
+.lv-p.lv-front{background:var(--p-yellow)!important}
+.lv-p.lv-front::after,.lv-p.lv-front::before{display:none!important}
+/* Livre remonté */
+body.v-livre .lv-wrap{margin-top:-72px}
+/* Version en ligne : barres de travail masquées */
+.tbar,.sbar{display:none!important}
+/* Curseur : un rond comme les points de primaire, qui change de couleur avec about */
+html,html *{cursor:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='18'%20height='18'%20viewBox='0%200%2018%2018'%3E%3Ccircle%20cx='9'%20cy='9'%20r='6.5'%20fill='%23e0262b'/%3E%3C/svg%3E") 9 9,default!important}
+html[data-c="1"],html[data-c="1"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='18'%20height='18'%20viewBox='0%200%2018%2018'%3E%3Ccircle%20cx='9'%20cy='9'%20r='6.5'%20fill='%231238ff'/%3E%3C/svg%3E") 9 9,default!important}
+html[data-c="2"],html[data-c="2"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='18'%20height='18'%20viewBox='0%200%2018%2018'%3E%3Ccircle%20cx='9'%20cy='9'%20r='6.5'%20fill='%23fff56e'/%3E%3C/svg%3E") 9 9,default!important}
+html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='18'%20height='18'%20viewBox='0%200%2018%2018'%3E%3Ccircle%20cx='9'%20cy='9'%20r='6.5'%20fill='%23111111'/%3E%3C/svg%3E") 9 9,default!important}
+/* Séries : légendes visibles seulement au survol de la photo */
+@media (hover:hover){.hstrip figcaption{opacity:0;transition:opacity .2s}.hstrip figure:hover figcaption{opacity:1}}
+</style>
+
+<header class="top">
+  <a class="brand" href="#rythme-2"><span class="b-name">manon delaune</span><span class="b-logo" aria-label="primaire.">pr<span class="dl">ı<i style="background:var(--p-yellow)"></i></span>ma<span class="dl">ı<i style="background:var(--p-red)"></i></span>re<b></b></span></a>
+  <a href="#info" data-nav="info">about</a>
+</header>
+<nav class="stabs" aria-label="Sommaire"><button type="button" data-s="index">Index</button><a href="#portraits" data-s="portraits">Portraits</a></nav>
+<div class="ov" id="ov" hidden><div class="ov-tabs"><button type="button" data-t="themes" aria-current="true">Index</button><button type="button" data-t="portraits">Portraits</button><button type="button" data-t="about">About</button></div><div class="ov-body"></div></div>
+<nav class="sbar" aria-label="Proposition de site">
+  <span>Site :</span>
+  <a href="#rythme-2" data-snav="rythme-2">1. Accueil</a>
+  <a href="#index-court" data-snav="index-court" data-ov>2. About</a>
+</nav>
+<nav class="tbar" aria-label="Templates à tester">
+  <span>Templates :</span>
+  <a href="#rythme-2" data-nav="rythme-2">Rythme</a>
+  <a href="#couverture" data-nav="couverture">Couverture</a>
+  <a href="#portfolio" data-nav="portfolio">Index</a>
+  <a href="#index-court" data-nav="index-court">Index court</a>
+  <a href="#index-photos" data-nav="index-photos">Index photos</a>
+  <a href="#index-texte" data-nav="index-texte">Index texte</a>
+  <a href="#bandeau" data-nav="bandeau">Bandeau</a>
+  <a href="#series-2" data-nav="series-2">Séries</a>
+  <a href="#cadre" data-nav="cadre">Cadre</a>
+  <a href="#galerie-2" data-nav="galerie-2">Sommaire</a>
+  <a href="#galerie" data-nav="galerie">Galerie</a>
+  <a href="#galerie-3" data-nav="galerie-3">Table</a>
+  <a href="#table-2" data-nav="table-2">Table 2</a>
+  <a href="#livre" data-nav="livre">Livre</a>
+  <a href="#portraits" data-nav="portraits">Portraits</a>
+  <a href="#info" data-nav="info">Info</a>
+</nav>
+<nav class="cats" id="cats" hidden></nav>
+
+<main id="main">
+  <section class="view" data-view="latest"></section>
+  <section class="view" data-view="rythme-2"></section>
+  <section class="view" data-view="couverture"></section>
+  <section class="view" data-view="prints"></section>
+  <section class="view" data-view="info"></section>
+  <section class="view" data-view="cadre"></section>
+  <section class="view" data-view="galerie"></section>
+  <section class="view" data-view="galerie-2"></section>
+  <section class="view" data-view="galerie-3"></section>
+  <section class="view" data-view="chapitres"></section>
+  <section class="view" data-view="chapitre"></section>
+  <section class="view" data-view="table-2"></section>
+  <section class="view" data-view="index-court"></section>
+  <section class="view" data-view="index-photos"></section>
+  <section class="view" data-view="index-texte"></section>
+  <section class="view" data-view="theme"></section>
+  <section class="view" data-view="p-accueil"></section>
+  <section class="view" data-view="p-serie"></section>
+  <section class="view" data-view="p-index"></section>
+  <section class="view" data-view="contact-sheet"></section>
+  <section class="view" data-view="fiches"></section>
+  <section class="view" data-view="livre"></section>
+  <section class="view" data-view="portraits"></section>
+  <section class="view" data-view="vis-a-vis"></section>
+  <section class="view" data-view="mur"></section>
+  <section class="view" data-view="bandeau"></section>
+  <section class="view" data-view="planche"></section>
+  <section class="view" data-view="diptyque"></section>
+  <section class="view" data-view="series-2"></section>
+  <section class="view" data-view="portfolio"></section>
+  <section class="view" data-view="cat"></section>
+  <section class="view" data-view="project"></section>
+
+  <section class="view" data-view="sur-mesure">
+    <div class="page">
+      <div>
+        <h1>Sur-mesure.</h1>
+        <p class="big">Une direction artistique de grande production, avec de vraies personnes et un budget maîtrisé.</p>
+        <p>Photographe et visual director issue de la mode, je réunis la photo, la direction artistique, le stylisme et le set design. Chaque projet est construit selon vos besoins et votre budget, avec une petite équipe ou à deux.</p>
+        <div class="lab">Pour qui</div>
+        <ul>
+          <li>Marques : nature morte, produit, campagne, lookbook</li>
+          <li>Lieux : hôtels, restaurants, architectes, designers</li>
+          <li>Personnes : portraits éditoriaux chez vous, grossesse, enfants</li>
+        </ul>
+        <div class="lab">Comment</div>
+        <ul>
+          <li>Préproduction : direction artistique, moodboard, repérages, achat stylisme</li>
+          <li>Production : stylisme, set design, lumière flash ou naturelle</li>
+          <li>Postproduction : sélection, retouche, livrables adaptés à chaque support</li>
+          <li>Numérique et argentique, rushs vidéo possibles</li>
+        </ul>
+        <p><a href="#contact">Un projet ? On en parle →</a></p>
+      </div>
+      <div class="side"><img src="img/tubes.jpg" alt="Tabouret rose en tubes devant un vase blanc laqué, nature morte"></div>
+    </div>
+  </section>
+
+  <section class="view" data-view="a-propos">
+    <div class="page">
+      <div>
+        <h1>À propos.</h1>
+        <p class="big">Turning real life into editorial imagery.</p>
+        <p>Photographe et visual director installée à Marseille, issue de la mode, avec plus de dix ans d'expérience en stylisme mode et photo, et en set design. Je construis des images éditoriales et produit en mêlant direction artistique, sens du vêtement et regard personnel, avec une attention particulière à la composition, à la lumière et au détail.</p>
+        <p>Primaire, comme matière primaire : la texture, les objets, les personnes dans leur espace.</p>
+        <div class="lab">Clients</div>
+        <ul>
+          <li>Les Airelles · Netflix · American Vintage · Archik</li>
+          <li>Le Tanneur · Bernard Orcel · Valentine Witmeur · Nenes Paris</li>
+          <li>Surprise Paris · Fer à Cheval · Noo Paris · Colortherapis</li>
+        </ul>
+        <div class="lab">Exposition</div>
+        <ul><li>2024 · Musée Cantini, L'(Œil) objectif</li><li>2024 · Archik, Topless</li></ul>
+      </div>
+      <div class="side"><img src="img/argentique-profil.jpg" alt="Portrait en argentique, de profil"></div>
+    </div>
+  </section>
+
+  <section class="view" data-view="contact">
+    <div class="page">
+      <div>
+        <h1>Contact.</h1>
+        <p class="big">Un projet ?</p>
+        <p>Écrivez-moi, ou réservons un café ou un appel pour en parler.</p>
+        <div class="lab">E-mail</div>
+        <p><a href="mailto:contact@manondelaune.com" id="mail">contact@manondelaune.com</a><button class="copy" id="copy" type="button">copier</button></p>
+        <div class="lab">On en parle ?</div>
+        <p><a href="https://calendly.com/contact-manondelaune" target="_blank" rel="noopener">Réserver un café ou un appel →</a></p>
+        <div class="lab">Instagram</div>
+        <p><a href="https://instagram.com/primaire___" target="_blank" rel="noopener">@primaire___</a></p>
+        <div class="lab">Basée à</div>
+        <p>Marseille · déplacements en France</p>
+      </div>
+      <div class="side"><img src="img/main-visage.jpg" alt="Portrait, une main sur le visage"></div>
+    </div>
+  </section>
+
+  <footer class="foot"><span>© Manon Delaune · Primaire</span><span><a href="#prints">Prints.</a> &nbsp; <a href="https://instagram.com/primaire___" target="_blank" rel="noopener">Instagram.</a></span><span>Photographe à Marseille</span></footer>
+</main>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Visionneuse">
+  <div class="lb-top"><button class="t" id="lb-back" type="button">← Retour aux photos</button><span class="lb-title" id="lb-title"></span><button class="t" id="lb-close" type="button">Fermer ×</button></div>
+  <div class="lb-stage" id="lb-stage">
+    <img id="lb-img" alt="">
+    <button class="lb-zone prev" id="lb-zp" type="button" aria-label="Photo précédente"></button>
+    <button class="lb-zone next" id="lb-zn" type="button" aria-label="Photo suivante"></button>
+  </div>
+  <div class="lb-bot"><button class="t" id="lb-prev" type="button">← Précédent</button><span id="lb-count"></span><button class="t" id="lb-next" type="button">Suivant →</button></div>
+</div>
+
+<script>(function(){var b=document.querySelector('.top .brand');if(b){var t=b.cloneNode(true);t.classList.add('brand-tint');t.setAttribute('aria-hidden','true');t.setAttribute('tabindex','-1');t.removeAttribute('href');b.parentNode.insertBefore(t,b.nextSibling);var d=b.cloneNode(true);d.classList.add('brand-dots');d.setAttribute('aria-hidden','true');d.setAttribute('tabindex','-1');d.removeAttribute('href');t.parentNode.insertBefore(d,t.nextSibling);}})();</script>
+<script>(function(){var c=0;if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;setInterval(function(){c=(c+1)%4;document.documentElement.setAttribute('data-c',c);},2000);})();</script>
+<script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+<script>
+(function(){
+  // Les photos de Melissa servent ici de photos provisoires pour toutes les catégories.
+  var P={
+    melissa:{slug:'melissa-chay',short:'Melissa Chay',title:'Portrait Primaire n°02 · Melissa Chay',year:'L’Estaque, 2022',cat:'kids',
+      credits:'Vêtements Noo Paris · Design et mobilier Axel Chay',
+      imgs:['m05','m01','m02','m03','m06','m04','m09','m08','m10','m11','m12','m07']},
+    edito:{slug:'projet-edito',short:'Projet édito',title:'Projet édito',year:'2025',cat:'edito',credits:'Photos provisoires',imgs:['canape','fauteuil-vert','cuisine','regard-bas','entree']},
+    things:{slug:'projet-things',short:'Nature morte',title:'Projet nature morte',year:'2025',cat:'things',credits:'Photos provisoires',imgs:['m06','m10','m12','tubes','vase','lampe']},
+    places:{slug:'projet-places',short:'Intérieur',title:'Projet intérieur',year:'2025',cat:'places',credits:'Photos provisoires',imgs:['m03','m01','m02','m04','m07','salon']}
+  };
+  var ALT={m01:'Palmier et maquette de bateau devant une fenêtre encadrée de bois',m02:'Fauteuil vert, tabouret rose et grand vase blanc devant la mer',m03:'Canapé rose en mohair devant une grande fenêtre sur le port',m04:'Fauteuil vert et tabouret rose en tubes, table et chaises blanches',m05:'Femme enceinte assise dans un fauteuil vert, tabouret rose au premier plan',m06:'Tabouret rose en tubes et vase blanc laqué au soleil',m07:'Vase blanc, fauteuil vert et tabouret rose devant la fenêtre',m08:'Fauteuil vert, plante et tabouret rose dans la lumière',m09:'Femme enceinte, la main dans les cheveux',m10:'Vase blanc laqué et ses ombres',m11:'Femme enceinte dans la cuisine, la main sur la hanche',m12:'Applique chromée, plante et tête sicilienne aux citrons',canape:'Portrait assise sur un canapé rose',ventre:'Femme enceinte, la main sur le ventre',salon:'Salon avec canapé rose devant la fenêtre',tubes:'Tabouret rose en tubes et vase blanc',cuisine:'Portrait dans la cuisine',lampe:'Applique chromée et plante',argentique:'Portrait en argentique, les yeux fermés',texture:'Canapé rose rayé de soleil',debout:'Portrait debout dans le salon',couverture:'Portrait assise sur le dossier du canapé','fauteuil-pieds':'Portrait pieds nus tenant un fauteuil vert','regard-bas':'Portrait, le regard baissé','ventre-gros-plan':'Gros plan sur un ventre de femme enceinte',vase:'Vase blanc et ses ombres','main-visage':'Portrait, une main sur le visage','canape-soleil':'Canapé rose au soleil','canape-mer':'Canapé rose face à la mer',palmier:'Palmier et bateau dans une fenêtre','main-ventre':'Main posée sur un ventre rond',entree:'Portrait debout dans l’entrée','profil-soleil':'Profil au soleil','fauteuil-vert':'Portrait dans un fauteuil vert','argentique-profil':'Portrait en argentique, de profil'};
+  var CATS={edito:'Édito.',kids:'Kids.',things:'Things.',places:'Places.'};
+  var SEO={
+    latest:['Manon Delaune · Photographe à Marseille','Photographe et visual director à Marseille : portraits éditoriaux, grossesse, enfants, mode, nature morte, intérieurs.'],
+    portfolio:['Portfolio · Manon Delaune, photographe Marseille','Projets photo : portrait, mode, nature morte, produit, intérieur et architecture à Marseille et en France.'],
+    edito:['Photographe portrait et mode à Marseille · Édito','Portraits éditoriaux, photo de mode, lookbooks et campagnes, avec de vraies personnes, chez elles ou en studio.','Portraits éditoriaux et photographie de mode à Marseille : campagnes, lookbooks, portraits de créateurs et de fondatrices, chez eux ou en studio. Numérique et argentique.'],
+    kids:['Photographe grossesse et enfants à Marseille · Kids','Photographie de grossesse et d\u2019enfants à Marseille, à la maison, dans une esthétique éditoriale.','Photographe de grossesse, de maternité et d\u2019enfants à Marseille : des portraits éditoriaux à la maison, avec vos objets, et des images pour les marques kids.'],
+    things:['Photographe nature morte et produit à Marseille · Things','Nature morte, photo produit et set design pour les marques, en studio à Marseille.','Nature morte et photographie de produit à Marseille : set design, stylisme et lumière studio pour les marques de mode, de bijoux, de déco et de food.'],
+    places:['Photographe d\u2019intérieur et d\u2019architecture à Marseille · Places','Photographie d\u2019intérieur, d\u2019architecture, d\u2019hôtels et de restaurants à Marseille et en France.','Photographie d\u2019intérieur et d\u2019architecture : hôtels, restaurants, architectes, designers et lieux, à Marseille et partout en France.'],
+    'sur-mesure':['Sur-mesure · Manon Delaune, photographe Marseille','Direction artistique, stylisme, set design et photographie sur mesure, pour les marques, les lieux et les particuliers.'],
+    'a-propos':['À propos · Manon Delaune, photographe et visual director','Photographe et visual director issue de la mode, installée à Marseille.'],
+    prints:['Prints · Tirages photo de Manon Delaune','Tirages photographiques en édition limitée : intérieurs, objets et portraits, Marseille.'],
+    info:['Info · Manon Delaune, photographe et visual director à Marseille','Photographe et visual director issue de la mode : portraits, grossesse, enfants, mode, nature morte, intérieurs. Offre sur-mesure.'],
+    contact:['Contact · Manon Delaune, photographe Marseille','Un projet photo à Marseille ? Écrivez-moi ou réservons un café.']
+  };
+  var md=document.querySelector('meta[name=description]');
+  function seo(k,proj){var s=proj?[proj.title+' · Manon Delaune, photographe Marseille',proj.credits]:(SEO[k]||SEO.latest);
+    document.title=s[0];if(md)md.setAttribute('content',s[1]);}
+  var LATEST=['m05','m06','m01','m11','m03','m10','m09','m02','m12','argentique'];
+  var PATTERN=[['w-l','d1'],['w-m','d3'],['w-s','d2'],['w-l','d4'],['w-m','d2'],['w-s','d3'],['w-m','d1'],['w-l','d3']];
+
+  function src(k){return 'img/'+k+'.jpg';}
+  window.__P=P;
+  function wall(keys,onclick,caps){
+    var w=document.createElement('div');w.className='wall';
+    keys.forEach(function(k,i){var p=PATTERN[i%PATTERN.length];
+      var f=document.createElement('figure');f.className='tile '+p[0]+' '+p[1];
+      var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Agrandir la photo '+(i+1));
+      var im=document.createElement('img');im.src=src(k);im.alt=ALT[k]||'';im.loading='lazy';b.appendChild(im);
+      b.onclick=function(){onclick(i);};f.appendChild(b);
+      var c=document.createElement('figcaption');c.innerHTML=caps?caps(i):(i+1)+'.';f.appendChild(c);w.appendChild(f);});
+    return w;
+  }
+  // Sheet : planche contact
+  function sheet(keys,onclick){var g=document.createElement('div');g.className='sheet';
+    keys.forEach(function(k,i){var f=document.createElement('figure');var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Agrandir la photo '+(i+1));
+      var c=document.createElement('div');c.className='cell';var im=document.createElement('img');im.src=src(k);im.alt=ALT[k]||'';im.loading='lazy';c.appendChild(im);b.appendChild(c);b.onclick=function(){onclick(i);};
+      f.appendChild(b);var cap=document.createElement('figcaption');cap.textContent=(i+1)+'.';f.appendChild(cap);g.appendChild(f);});return g;}
+  // Défilé horizontal
+  function strip(keys,onclick){var wrap=document.createElement('div');var g=document.createElement('div');g.className='strip';
+    keys.forEach(function(k,i){var f=document.createElement('figure');var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Agrandir la photo '+(i+1));
+      var im=document.createElement('img');im.src=src(k);im.alt=ALT[k]||'';im.loading=i<3?'eager':'lazy';b.appendChild(im);b.onclick=function(){onclick(i);};f.appendChild(b);
+      var cap=document.createElement('figcaption');cap.textContent=(i+1)+'.';f.appendChild(cap);g.appendChild(f);});
+    g.addEventListener('wheel',function(e){if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){var max=g.scrollWidth-g.clientWidth;if((e.deltaY>0&&g.scrollLeft<max-1)||(e.deltaY<0&&g.scrollLeft>0)){g.scrollLeft+=e.deltaY;e.preventDefault();}}},{passive:false});
+    wrap.appendChild(g);var hnt=document.createElement('div');hnt.className='strip-hint';hnt.textContent='Faites défiler vers la droite →';wrap.appendChild(hnt);return wrap;}
+  var MODE='rythme';try{MODE=localStorage.getItem('md-mode3')||'rythme';}catch(e){}
+  if(MODE!=='mur')MODE='defile';
+  // Feuilletage : un clic fait défiler la série sur place ; la légende ouvre le projet
+  function ftile(pid,idx,cls){var p=P[pid],n=p.imgs.length,i=idx%n;
+    var f=document.createElement('figure');f.className='ft '+(cls||'');
+    var b=document.createElement('button');b.type='button';var im=document.createElement('img');im.src=src(p.imgs[i]);im.alt=ALT[p.imgs[i]]||'';im.loading='lazy';b.appendChild(im);
+    var cap=document.createElement('div');cap.className='cap';
+    var a=document.createElement('a');a.href='#'+p.slug;var cnt=document.createElement('span');
+    function txt(){a.textContent=p.short+' ('+(i+1)+'/'+n+') \u2192';cnt.textContent='';}
+    txt();b.setAttribute('aria-label','Photo suivante de la série '+p.short);
+    b.onclick=function(){i=(i+1)%n;im.style.opacity=0;var nk=p.imgs[i];var pre=new Image();pre.onload=pre.onerror=function(){im.src=src(nk);im.alt=ALT[nk]||'';im.style.opacity=1;};pre.src=src(nk);txt();};
+    cap.appendChild(a);cap.appendChild(cnt);f.appendChild(b);f.appendChild(cap);return f;}
+  function rythme(s,noGrand,only){
+    if(!noGrand){var g=document.createElement('div');g.className='r-block r-grand';g.appendChild(ftile('melissa',0,'big'));s.appendChild(g);}
+    var items=only?P[only].imgs.map(function(x,j){return [only,j];}):[['things',0],['melissa',3],['places',1],['edito',1],['things',2],['melissa',8],['places',4],['edito',2],['melissa',10],['things',1],['places',0],['melissa',5]];
+    var w=document.createElement('div');w.className='wall cargo';
+    var CP=[['w-l','d1'],['w-m','d3'],['w-m','d2'],['w-l','d4'],['w-s','d3'],['w-l','d1'],['w-l','d2'],['w-m','d4']];
+    items.forEach(function(it,j){var pt=CP[j%CP.length];var t=ftile(it[0],it[1],'tile '+pt[0]+' '+pt[1]);
+      var num=document.createElement('span');num.className='num';num.textContent=(j+1)+'.';t.querySelector('.cap').prepend(num);w.appendChild(t);});
+    s.appendChild(w);}
+  function projList(filter){
+    var g=document.createElement('div');g.className='projects';
+    Object.keys(P).forEach(function(id){var p=P[id];if(filter&&p.cat!==filter)return;
+      var a=document.createElement('a');a.className='proj';a.href='#'+p.slug;
+      a.innerHTML='<img src="'+src(p.imgs[0])+'" alt="'+(ALT[p.imgs[0]]||'')+'" loading="lazy"><div class="t">'+p.title+'</div><div class="y">'+p.year+'</div>';
+      g.appendChild(a);});
+    if(!g.children.length){g.innerHTML='<p style="color:var(--muted)">Les projets arrivent bientôt.</p>';}
+    return g;
+  }
+
+  // Visionneuse
+  var lb=document.getElementById('lb'),lbImg=document.getElementById('lb-img'),lbCount=document.getElementById('lb-count'),lbTitle=document.getElementById('lb-title');
+  var cur=[],ci=0,lastFocus=null;
+  function show(i){ci=(i+cur.length)%cur.length;lbImg.style.opacity=0;
+    var k=cur[ci];setTimeout(function(){lbImg.src=src(k);lbImg.alt=ALT[k]||'';lbImg.style.opacity=1;},90);
+    lbCount.textContent=(ci+1)+' / '+cur.length;
+    var n=new Image();n.src=src(cur[(ci+1)%cur.length]);}
+  function open(keys,i,title){cur=keys;lastFocus=document.activeElement;lbTitle.textContent=title||'';lb.hidden=false;document.body.classList.add('lb-open');document.body.style.overflow='hidden';show(i);
+    try{history.pushState({lb:1},'');}catch(e){}
+    document.getElementById('lb-back').focus();}
+  function hide(){if(lb.hidden)return;lb.hidden=true;document.body.classList.remove('lb-open');document.body.style.overflow='';if(lastFocus)lastFocus.focus();}
+  function close(){if(lb.hidden)return;if(history.state&&history.state.lb){history.back();}else{hide();}}
+  window.addEventListener('popstate',function(){hide();});
+  document.getElementById('lb-back').onclick=close;
+  [].forEach.call(document.querySelectorAll('.top a, .foot a'),function(a){a.addEventListener('click',function(){hide();});});
+  document.getElementById('lb-close').onclick=close;
+  document.getElementById('lb-prev').onclick=document.getElementById('lb-zp').onclick=function(){show(ci-1);};
+  document.getElementById('lb-next').onclick=document.getElementById('lb-zn').onclick=function(){show(ci+1);};
+  document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='ArrowRight')show(ci+1);if(e.key==='ArrowLeft')show(ci-1);if(e.key==='Escape')close();});
+  var sx=null,stage=document.getElementById('lb-stage');
+  stage.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;},{passive:true});
+  stage.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>40)show(ci+(dx<0?1:-1));});
+
+  // Pages
+  var views=[].slice.call(document.querySelectorAll('.view')),cats=document.getElementById('cats');
+  function buildStrip(st2,onChange,only){
+      (Array.isArray(only)?only:only?[only]:['melissa','things','places','edito']).forEach(function(k){var pr=P[k],N=pr.imgs.length;for(var n=0;n<N;n+=(only&&!Array.isArray(only)?1:2)){(function(n){
+        var at=n,f=document.createElement('figure'),im=document.createElement('img'),c=document.createElement('figcaption');
+        function show(){var id=pr.imgs[at];im.src=src(id);im.alt=ALT[id]||'';if(onChange)im.onload=onChange;c.innerHTML='<a href="#'+pr.slug+'">'+pr.short+' ('+(at+1)+'/'+N+')</a>';}
+        im.onclick=function(){at=(at+1)%N;im.style.opacity=0;var pre=new Image();pre.onload=pre.onerror=function(){show();im.style.opacity=1;if(onChange)setTimeout(onChange,30);};pre.src=src(pr.imgs[at]);};
+        show();f.appendChild(im);f.appendChild(c);st2.appendChild(f);})(n);}});
+  }
+  function render(){
+    var h=(location.hash||'#latest').slice(1),v='latest',cat=null,proj=null;
+    var ptheme=null,pkey=null;if(h.indexOf('~')>-1){ptheme=h.split('~')[1];h=h.split('~')[0];}if(h.indexOf('ps-')===0&&P[h.slice(3)]){h=P[h.slice(3)].slug;}if(h.indexOf('t-')===0){window.__th=h.slice(2);h='theme';}window.__pt=ptheme;window.__pk=pkey;
+    if(h==='diptyque'){h='series-2';}
+    if(h==='latest'){h='rythme-2';}
+    if(['latest','portfolio','sur-mesure','a-propos','contact','prints','info','mur','bandeau','planche','diptyque','cadre','livre','portraits','vis-a-vis','rythme-2','series-2','couverture','galerie','galerie-2','galerie-3','chapitres','chapitre','contact-sheet','fiches','table-2','p-accueil','p-serie','p-index','index-court','index-photos','index-texte','theme'].indexOf(h)>-1)v=h;
+    else if(CATS[h]){v='cat';cat=h;}
+    else{Object.keys(P).forEach(function(id){if(P[id].slug===h){v='project';proj=P[id];}});}
+    views.forEach(function(s){s.hidden=s.dataset.view!==v;});
+    cats.hidden=!(v==='portfolio'||v==='cat');
+    [].forEach.call(document.querySelectorAll('[data-nav]'),function(a){var on=a.dataset.nav===v||(a.dataset.nav==='portfolio'&&(v==='cat'||v==='project'));a.toggleAttribute('aria-current',false);if(on)a.setAttribute('aria-current','page');});
+    [].forEach.call(document.querySelectorAll('[data-cat]'),function(a){a.removeAttribute('aria-current');if((v==='portfolio'&&a.dataset.cat==='portfolio')||a.dataset.cat===cat)a.setAttribute('aria-current','page');});
+    document.body.classList.toggle('v-series',v==='diptyque'||v==='series-2'||v==='theme');
+    document.body.classList.toggle('v-cadre',v==='cadre');document.body.classList.toggle('v-parc',v.indexOf('p-')===0||v==='project');var fh=location.hash.slice(1);[].forEach.call(document.querySelectorAll('[data-pnav]'),function(a){a.toggleAttribute('aria-current',a.dataset.pnav===fh);});[].forEach.call(document.querySelectorAll('[data-snav]'),function(a){a.toggleAttribute('aria-current',a.dataset.snav===fh);});var SON=['index-court','index-texte','info','theme'].indexOf(v)>-1;document.body.classList.toggle('stabs-on',SON);var abl=document.querySelector('.top a[data-nav="info"]');if(abl)abl.textContent='about';[].forEach.call(document.querySelectorAll('.stabs [data-s]'),function(a){a.toggleAttribute('aria-current',(a.dataset.s==='series'&&v==='project')||(a.dataset.s==='index'&&(v==='index-court'||v==='theme'))||(a.dataset.s==='portraits'&&(v==='portraits'||v==='livre'))||(a.dataset.s==='about'&&(v==='info'||v==='index-texte')));});document.body.classList.toggle('v-site',['rythme-2','couverture','portfolio','table-2','portraits','livre','info'].indexOf(v)>-1||v==='project');document.body.classList.toggle('v-nofoot',['index-court','galerie-3','table-2','chapitres'].indexOf(v)>-1);document.body.classList.toggle('v-ixt',v==='index-texte');document.body.classList.toggle('v-project',v==='project');document.body.classList.toggle('v-ix2',v==='portfolio'||v==='index-photos'||v==='index-texte');
+    document.body.classList.toggle('v-galerie',v==='galerie');document.body.classList.toggle('v-g2',v==='galerie-2'||v==='galerie-3');window.__g3on=(v==='galerie-2'||v==='galerie-3');if(v!=='galerie')document.body.classList.remove('gl-menu-on');
+    document.body.classList.toggle('v-couv',v==='couverture');window.__couv=null;
+    document.body.classList.toggle('v-livre',v==='livre');
+    document.body.classList.toggle('v-vav',v==='vis-a-vis');
+    var s=document.querySelector('[data-view="'+v+'"]');
+    clearInterval(window.__hero);
+    if(v==='latest'){s.innerHTML='<div class="r-intro"><h1>Manon Delaune</h1><span>Photographe &amp; visual director, Marseille</span><span class="ri-q">Turning real life into editorial imagery.</span></div>';rythme(s);}
+    if(v==='rythme-2'){s.innerHTML='<div class="r-intro"><h1>Manon Delaune</h1><span>Photographe &amp; visual director, Marseille</span><span class="ri-q">Turning real life into editorial imagery.</span></div>';rythme(s,true);}
+    if(v==='latest'||v==='rythme-2'){document.documentElement.style.setProperty('--cd',-(performance.now()%8000)+'ms');}
+    if(v==='mur'){s.innerHTML='<div class="h-intro"><h1>Mur.</h1>Les photos posées librement, numérotées, façon Cargo.</div>';s.appendChild(wall(LATEST,function(i){open(LATEST,i,'Mur.');}));}
+    if(v==='bandeau'||v==='planche'){var pm=P.melissa;s.innerHTML='<section class="ch-sec ch-only bd-head"><div class="ch-head"><div class="ch-no">02<i style="background:var(--p-yellow)"></i></div><div class="ch-t"><b>'+pm.short+'</b>'+(CATS[pm.cat]||'')+'</div><div class="ch-m">'+pm.year+'<br>'+pm.credits+'</div></div></section>';
+      var oc=function(i){open(pm.imgs,i,pm.title);};s.appendChild(v==='bandeau'?strip(pm.imgs,oc):sheet(pm.imgs,oc));}
+    if(v==='diptyque'){s.innerHTML='';var st=document.createElement('div');st.className='hstrip';
+      ['melissa','things','places','edito'].forEach(function(k){var pr=P[k];pr.imgs.forEach(function(id,n){
+        var f=document.createElement('figure');var im=document.createElement('img');im.src=src(id);im.alt=ALT[id]||'';im.loading=n<3?'eager':'lazy';
+        im.onclick=function(){location.hash='#'+pr.slug;};
+        var c=document.createElement('figcaption');c.innerHTML='<a href="#'+pr.slug+'">'+pr.short+' ('+(n+1)+'/'+pr.imgs.length+')</a>';
+        f.appendChild(im);f.appendChild(c);st.appendChild(f);});});
+      st.addEventListener('wheel',function(e){if(window.innerWidth<=760)return;if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){e.preventDefault();st.scrollLeft+=e.deltaY;}},{passive:false});
+      window.__fitBand=null;s.appendChild(st);}
+    if(v==='series-2'){s.innerHTML='';document.documentElement.style.setProperty('--cd',-(performance.now()%8000)+'ms');var st2=document.createElement('div');st2.className='hstrip swap';buildStrip(st2);
+      st2.addEventListener('wheel',function(e){if(window.innerWidth<=760)return;if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){e.preventDefault();st2.scrollLeft+=e.deltaY;}},{passive:false});
+      s.appendChild(st2);}
+    if(v==='couverture'){s.innerHTML='';
+      var wrap=document.createElement('div');wrap.className='cv-wrap';var stk=document.createElement('div');stk.className='cv-sticky';
+      var tr=document.createElement('div');tr.className='hstrip swap cv-track';stk.appendChild(tr);wrap.appendChild(stk);s.appendChild(wrap);
+      var below=document.createElement('div');below.className='cv-below';s.appendChild(below);
+      below.innerHTML='<div class="r-intro"><h1>Manon Delaune</h1><span>Photographe &amp; visual director, Marseille</span><span class="ri-q">Turning real life into editorial imagery.</span></div>';
+      document.documentElement.style.setProperty('--cd',-(performance.now()%8000)+'ms');
+      rythme(below,true);
+      function couv(){document.body.classList.toggle('cv-past',window.scrollY>window.innerHeight*0.5);}
+      wrap.style.marginTop=(-document.querySelector('main').offsetTop)+'px';buildStrip(tr,couv);window.__couv=couv;setTimeout(couv,50);window.scrollTo(0,0);}
+    if(v==='vis-a-vis'){s.innerHTML='';
+      var SP=[['m05','m06','full','small'],['m11','m10','small','full'],['m03','m09','full','small'],['m12','argentique','full','full'],['m02','m01','small','full'],['m04','m07','full','small']];
+      var w=document.createElement('div');w.className='vav';w.setAttribute('role','button');w.setAttribute('aria-label','Double page suivante');
+      w.innerHTML='<div class="vav-pg left"><img alt=""></div><div class="vav-pg right"><img alt=""></div>';
+      var cap=document.createElement('div');cap.className='vav-cap';s.appendChild(w);s.appendChild(cap);
+      var at=0,L=w.children[0],R=w.children[1];
+      function draw(fade){var sp=SP[at];[[L,sp[0],sp[2]],[R,sp[1],sp[3]]].forEach(function(x){var pg=x[0],im=pg.querySelector('img');
+          var set=function(){pg.className='vav-pg '+(pg===L?'left':'right')+' '+x[2];im.src=src(x[1]);im.alt=ALT[x[1]]||'';im.style.opacity=1;};
+          if(fade){im.style.opacity=0;var pre=new Image();pre.onload=pre.onerror=function(){setTimeout(set,180);};pre.src=src(x[1]);}else set();});
+        cap.textContent=(at+1)+' / '+SP.length;}
+      w.onclick=function(e){var back=e.clientX<window.innerWidth*0.12;at=(at+(back?-1:1)+SP.length)%SP.length;draw(true);};
+      window.__vavKey=function(e){if(document.querySelector('[data-view=vis-a-vis]').hidden)return;if(e.key==='ArrowRight'){at=(at+1)%SP.length;draw(true);}if(e.key==='ArrowLeft'){at=(at-1+SP.length)%SP.length;draw(true);}};
+      draw(false);}
+    if(v==='portraits'){window.__ptLast=null;var PT=[['01','Kiama Sophia','m11',null],['02','Melissa Chay','m05','#livre'],['03','\u00c0 venir','m09',null],['04','\u00c0 venir','argentique',null],['05','\u00c0 venir','m02',null],['06','\u00c0 venir','m12',null]];
+      s.innerHTML='';
+      var g=document.createElement('div');g.className='pt-grid';
+      PT.forEach(function(x){var a=document.createElement('a');a.className='pt-item';a.href=x[3]||'#livre';
+        a.innerHTML='<div class="pt-cov">'+(x[2]?'<img src="'+src(x[2])+'" alt="'+(ALT[x[2]]||'')+'" loading="lazy">':'')+'</div><div class="pt-lab"><span>N\u00b0'+x[0]+'</span><span>'+x[1]+'</span></div>';
+        if(x[2]&&COLS[x[2]]){var cg=COLS[x[2]],R=0,G=0,B=0,n=0;for(var yy=4;yy<8;yy++)for(var xx=3;xx<9;xx++){var o=(yy*12+xx)*6;R+=parseInt(cg.substr(o,2),16);G+=parseInt(cg.substr(o+2,2),16);B+=parseInt(cg.substr(o+4,2),16);n++;}
+}
+        (function(lab,key){var P3={jaune:[255,245,110],rouge:[224,38,43],bleu:[18,56,255]},V={jaune:'var(--p-yellow)',rouge:'var(--ink)',bleu:'var(--p-blue)'};
+          var cg=key&&COLS[key];if(!cg){lab.style.color=V.jaune;return;}var R=0,G=0,B=0,n=0;
+          for(var yy=4;yy<8;yy++)for(var xx=2;xx<10;xx++){var o=(yy*12+xx)*6;R+=parseInt(cg.substr(o,2),16);G+=parseInt(cg.substr(o+2,2),16);B+=parseInt(cg.substr(o+4,2),16);n++;}
+          var bg=[R/n,G/n,B/n];function L(c){return c.map(function(v){v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4);}).reduce(function(s,v,i){return s+v*[.2126,.7152,.0722][i];},0);}
+          function C(a,b){var l1=L(a),l2=L(b);return (Math.max(l1,l2)+.05)/(Math.min(l1,l2)+.05);}
+          var ks=['jaune','rouge','bleu'].map(function(k){return [k,C(bg,P3[k])];}).sort(function(p,q){return q[1]-p[1];});
+          var pick=ks[0][0];if(pick===window.__ptLast&&ks[1][1]>=2)pick=ks[1][0];
+          window.__ptLast=pick;lab.style.color='var(--p-yellow)';})(a.querySelector('.pt-lab'),x[2]);
+        g.appendChild(a);});s.appendChild(g);}
+    if(v==='livre'&&!s.dataset.built){s.dataset.built=1;var pm=P.melissa;
+      s.innerHTML='<div class="lv-wrap"><div id="lvbook"></div><div class="lv-cap"><button type="button" id="lvp">\u2190</button><a href="#'+pm.slug+'" id="lvc">'+pm.short+'</a><button type="button" id="lvn">\u2192</button></div></div>';
+      var bk=s.querySelector('#lvbook'),pages=[];var wide=window.innerWidth>760,off=0;
+      function pg(html,cls){var d=document.createElement('div');d.className='lv-p '+(cls||'');d.innerHTML=html;bk.appendChild(d);pages.push(d);return d;}
+      if(wide){pg('','lv-blank');off=1;}
+      pg('<div class="lv-in"><h2>Portrait Primaire<br>n\u00b002</h2><div style="font-size:12px">Melissa Chay<br>L\u2019Estaque, Marseille, 2022<br><br>Photographie Manon Delaune</div></div>','lv-cover lv-front');
+      pm.imgs.forEach(function(k,i){pg('<div class="lv-in"><img src="'+src(k)+'" alt="'+(ALT[k]||'')+'"></div><div class="lv-no">'+(i+1)+'</div>',i%3===2?'lv-full':'');});
+      if((pages.length-off)%2)pg('<div class="lv-in" style="font-size:12px;text-align:center">V\u00eatements Noo Paris<br>Design et mobilier Axel Chay</div>');
+      pg('<div class="lv-in"><h2 style="font-family:Figtree,Arial,sans-serif;font-weight:700;font-size:28px;margin:0">primaire.</h2></div>','lv-cover');
+      if(wide&&pages.length%2)pg('','lv-blank');if(wide)pages.forEach(function(d,j){d.classList.add(j%2?'lv-R':'lv-L');});var cnt=s.querySelector('#lvc');
+      function ctr(i){bk.style.transform='';return;var prev=bk.style.transition;bk.style.transition='none';bk.style.transform='';var c=bk.querySelector('.lv-front'),r=c&&c.getBoundingClientRect(),dx;
+          if(r&&r.width>20){dx=window.innerWidth/2-(r.left+r.width/2);}else{var pw=Math.min(bk.clientWidth/2,bk.clientHeight*5/7);dx=-pw/2;}
+          bk.offsetWidth;bk.style.transition=prev;bk.style.transform='translateX('+dx+'px)';}
+      function upd(i){ctr(i);setTimeout(function(){ctr(i);},120);bk.classList.toggle('lv-closed',wide&&i<2);i=Math.max(0,i-off);cnt.textContent=pm.short+' ('+Math.max(1,i)+'\u2013'+Math.min(pm.imgs.length,i+1)+'/'+pm.imgs.length+') \u2192';}
+      function fallback(){bk.style.display='grid';bk.style.gridTemplateColumns='1fr 1fr';var at=0;function show(){pages.forEach(function(p,j){p.style.display=(j===at||j===at+1)?'block':'none';p.style.aspectRatio='5/7';});upd(at);}show();
+        s.querySelector('#lvn').onclick=function(){if(at+2<pages.length){at+=2;show();}};s.querySelector('#lvp').onclick=function(){if(at>0){at-=2;show();}};}
+      if(window.St&&St.PageFlip){try{var fb=new St.PageFlip(bk,{width:500,height:700,size:'stretch',minWidth:200,maxWidth:900,minHeight:280,maxHeight:1260,showCover:false,usePortrait:true,drawShadow:true,maxShadowOpacity:.6,flippingTime:900,showPageCorners:true,mobileScrollSupport:true});
+        fb.loadFromHTML(pages);fb.on('flip',function(e){upd(e.data);});upd(0);setTimeout(function(){upd(0);},400);window.addEventListener('resize',function(){if(!document.querySelector('[data-view=livre]').hidden)upd(fb.getCurrentPageIndex?fb.getCurrentPageIndex():0);});
+        s.querySelector('#lvn').onclick=function(){fb.flipNext();};s.querySelector('#lvp').onclick=function(){fb.flipPrev();};}catch(err){fallback();}}else fallback();}
+    if(v==='galerie'){s.innerHTML='';
+      var GC=[['people','People.',['melissa','edito']],['things','Things.',['things']],['places','Places.',['places']]];
+      var gw=document.createElement('div');gw.className='gl2';
+      gw.innerHTML='<div class="gl2-tabs"><button type="button" data-t="projets" aria-current="true">Projets</button><button type="button" data-t="info">Info</button></div><div class="gl2-body"></div>';
+      s.appendChild(gw);var gb=gw.querySelector('.gl2-body');
+      function gtab(t){[].forEach.call(gw.querySelectorAll('.gl2-tabs button'),function(b){b.toggleAttribute('aria-current',b.dataset.t===t);});
+        if(t==='info'){gb.innerHTML='<div class="gl2-info"><p>Je suis photographe et visual director, install\u00e9e \u00e0 Marseille. Mon regard s\u2019est forg\u00e9 par mon m\u00e9tier de designer de mode.</p><p>Je photographie des personnes, des lieux et des objets, et souvent les trois ensemble. Entre instinct et mise en sc\u00e8ne, je cherche des images \u00e9ditoriales, intimes, contrast\u00e9es, sensibles et fortes.</p><p>Je travaille entre commandes et projets personnels, en num\u00e9rique et en argentique.</p><p class="gl2-cl">Clients : Les Airelles, Netflix, American Vintage, Archik, Bernard Orcel, Le Tanneur, Fer \u00e0 Cheval.</p><p><a href="mailto:contact@manondelaune.com">contact@manondelaune.com</a><br><a href="https://instagram.com/primaire___" target="_blank" rel="noopener">@primaire___</a></p></div>';return;}
+        gb.innerHTML=GC.map(function(c){var n=0;var rows=c[2].map(function(k){var pr=P[k];n++;return '<a class="gl2-row" href="#'+pr.slug+'"><span>'+pr.title+'</span><span>'+pr.year+'</span></a>';}).join('');
+          return '<div class="gl2-cat"><button type="button" class="gl2-head" aria-expanded="false"><span>'+c[1]+'</span><span>'+n+'</span></button><div class="gl2-list">'+rows+'</div></div>';}).join('');
+        [].forEach.call(gb.querySelectorAll('.gl2-head'),function(h){h.onclick=function(){var o=h.getAttribute('aria-expanded')==='true';h.setAttribute('aria-expanded',o?'false':'true');};});}
+      [].forEach.call(gw.querySelectorAll('.gl2-tabs button'),function(b){b.onclick=function(){if(b.dataset.t==='info'){location.hash='#info';return;}gtab(b.dataset.t);};});
+      window.__glKey=null;gtab('projets');}
+    if(v==='galerie-2'||v==='galerie-3'){s.innerHTML='';var wideTop=v==='galerie-3';
+      var GC2=[['People.',['melissa','edito']],['Things.',['things']],['Places.',['places']]];
+      var band=document.createElement('div');band.className='g3-band';
+      band.innerHTML='<div class="g3-idx">'+GC2.map(function(c){var rows=c[1].map(function(k){var pr=P[k];return '<a class="gl2-row" href="#'+pr.slug+'"><span>'+pr.title+'</span><span>'+pr.year+'</span></a>';}).join('');
+        var DC={'People.':'var(--p-yellow)','Things.':'var(--p-red)','Places.':'var(--p-blue)'};var lb=c[0],nc=wideTop?'<span style="color:'+DC[c[0]]+'">'+c[1].length+'</span>':'<span>'+c[1].length+'</span>';return '<div class="gl2-cat"><button type="button" class="gl2-head" aria-expanded="false"><span>'+lb+'</span>'+nc+'</button><div class="gl2-list">'+rows+'</div></div>';}).join('')+'</div>';
+      s.appendChild(band);
+      [].forEach.call(band.querySelectorAll('.gl2-head'),function(h){h.onclick=function(){var o=h.getAttribute('aria-expanded')==='true';h.setAttribute('aria-expanded',o?'false':'true');};});
+      var wr=document.createElement('div');wr.className='g3-wall';s.appendChild(wr);if(!wideTop)rythme(wr,true);
+      var gi3=band.querySelector('.g3-idx');
+      function al(){if(window.innerWidth<=760){gi3.style.width='';gi3.style.marginLeft='';return;}var mid=window.innerWidth/2,ir=gi3.getBoundingClientRect(),best=null,bd=1e9;
+        [].forEach.call(wr.querySelectorAll('.tile img'),function(im){var r=im.getBoundingClientRect();if(!r.width||r.left<=mid)return;
+          var d=(r.bottom>ir.top&&r.top<ir.bottom)?0:(r.top>=ir.bottom?r.top-ir.bottom:1e6+ir.top-r.bottom);if(d<bd){bd=d;best=r;}});
+        document.body.classList.toggle('g3-sc',!!best&&bd===0);
+        document.body.classList.toggle('g3-top',!(best&&bd===0)&&window.scrollY<=10);
+        document.body.classList.toggle('g3-hide',!(best&&bd===0)&&window.scrollY>10);
+        if(bd>0&&window.scrollY<=10&&!wideTop){gi3.style.width='';gi3.style.marginLeft='';return;}
+        if(bd>0&&window.scrollY<=10){var lg=document.querySelector('.top .brand').getBoundingClientRect(),ab=document.querySelector('.top a:not(.brand)').getBoundingClientRect(),pl0=parseFloat(getComputedStyle(band).paddingLeft),bl0=band.getBoundingClientRect().left;gi3.style.marginLeft=(lg.left-bl0-pl0)+'px';gi3.style.width=(ab.right-lg.left)+'px';return;}if(!best||bd>0)return;var pl=parseFloat(getComputedStyle(band).paddingLeft),bl=band.getBoundingClientRect().left;gi3.style.marginLeft=(best.left-bl-pl)+'px';gi3.style.width=(best.right-best.left)+'px';}
+      window.__g3al=al;[].forEach.call(wr.querySelectorAll('img'),function(im){im.addEventListener('load',al);});setTimeout(al,60);
+      if(wideTop){var fixGap=function(){if(window.innerWidth<=760){band.style.paddingTop='';return;}band.style.paddingTop='';var y0=window.scrollY;
+        var lgEl=document.querySelector('.top .b-logo')||document.querySelector('.top .brand'),bm=document.createElement('span');bm.style.cssText='display:inline-block;width:0;height:0;vertical-align:baseline';lgEl.appendChild(bm);var lgB=bm.getBoundingClientRect().top;bm.remove();var ix=gi3.getBoundingClientRect(),im=wr.querySelector('.tile img');var ph=im?im.getBoundingClientRect().top:ix.bottom+52;
+        var gap=ph-ix.bottom,shift=(ix.top-lgB)-(gap-8);band.style.paddingTop=(parseFloat(getComputedStyle(band).paddingTop)-shift)+'px';};
+        setTimeout(fixGap,80);var w0=wr.querySelector('.tile img');if(w0)w0.addEventListener('load',function(){setTimeout(fixGap,30);});}}
+    if(v==='chapitres'||v==='chapitre'){s.innerHTML='';var DOT=['var(--p-yellow)','var(--p-red)','var(--p-blue)'];
+      var CH=[['melissa','02','Melissa chez elle, à L’Estaque. La maison d’Axel, ses courbes, ses objets, et elle au milieu.'],['things','03','Des objets posés, déplacés, regardés longtemps. La forme d’abord, la matière ensuite.'],['places','04','Un lieu avant qu’on y entre. La lumière qui tombe, ce qu’elle laisse voir.'],['edito','05','Des personnes, chez elles ou en studio. Entre pose et naturel.']];if(v==='chapitre')CH=CH.slice(0,1);
+      CH.forEach(function(c,ci){var pk=c[0],pr=P[pk],im=pr.imgs,sec=document.createElement('section');sec.className='ch-sec';sec.style.setProperty('--dotc',DOT[ci%3]);
+        sec.innerHTML='<div class="ch-head"><div class="ch-no">'+c[1]+'<i style="background:'+DOT[ci%3]+'"></i></div><div class="ch-t"><b>'+pr.short+'</b>'+(CATS[pr.cat]||'')+'</div><div class="ch-m">'+pr.year+'<br>'+pr.credits+'</div></div>';
+        var k=0;function fig(j,cap){var id=im[j%im.length];return '<figure class="ch-tex"><img src="'+src(id)+'" alt="'+(ALT[id]||'')+'" loading="lazy" data-i="'+(j%im.length)+'">'+(cap?'<figcaption>'+cap+'</figcaption>':'')+'</figure>';}
+        var pat=['full','duo','side','solo','duo'];var rows='';var used=0,pi=0;
+        while(used<im.length){var t=pat[pi%pat.length];pi++;
+          if(t==='full'){rows+='<div class="ch-row ch-full">'+fig(used,'')+'</div>';used+=1;}
+          else if(t==='duo'&&used+1<im.length){rows+='<div class="ch-row ch-duo">'+fig(used,(used+1)+'.')+fig(used+1,(used+2)+'.')+'</div>';used+=2;}
+          else if(t==='side'){rows+='<div class="ch-row ch-side">'+fig(used,'')+'<p class="ch-q">'+c[2]+'</p></div>';used+=1;}
+          else{rows+='<div class="ch-row ch-solo">'+fig(used,(used+1)+'. '+pr.short)+'</div>';used+=1;}}
+        sec.classList.add('ch-only');sec.onclick=function(){location.hash='#'+pr.slug;};
+        s.appendChild(sec);});}
+    if(v==='contact-sheet'){s.innerHTML='';var wrap=document.createElement('div');wrap.className='cs-wrap';
+      wrap.innerHTML='<div class="cs-top"><span>Manon Delaune — planche contact</span><span>Numérique &amp; argentique</span></div>';
+      var roll=0;function ring(seed){var r=function(a){return (Math.sin(seed*9.7+a)*4).toFixed(1);};return '<svg class="cs-ring" viewBox="0 0 120 90" preserveAspectRatio="none"><path d="M18 '+(20+ +r(1))+' C 40 '+(2+ +r(2))+', 96 '+(4+ +r(3))+', 110 '+(36+ +r(4))+' C 120 '+(64+ +r(5))+', 70 '+(92+ +r(6))+', 34 '+(82+ +r(7))+' C 6 '+(74+ +r(8))+', 2 '+(40+ +r(9))+', 26 '+(16+ +r(10))+'"/></svg>';}
+      ['melissa','things','places','edito'].forEach(function(pk){var pr=P[pk],im=pr.imgs;roll++;
+        for(var a=0;a<im.length;a+=6){var st=document.createElement('div');st.className='cs-strip';st.innerHTML='<span class="cs-lab">'+pr.short+' · rouleau '+roll+'</span>';
+          for(var b=a;b<Math.min(a+6,im.length);b++){(function(b){var id=im[b],keep=(b%4===0)||(b===im.length-1),cross=(b%5===3);
+            var f=document.createElement('div');f.className='cs-f';f.innerHTML='<button type="button" aria-label="Agrandir"><img src="'+src(id)+'" alt="'+(ALT[id]||'')+'" loading="lazy"></button><span class="cs-n">'+(b+1)+'A ▸</span>'+(keep?ring(b+roll*3):'')+(cross?'<svg class="cs-x" viewBox="0 0 14 14"><path d="M2 2L12 12M12 2L2 12"/></svg>':'');
+            f.querySelector('button').onclick=function(){open(im,b,pr.title);};st.appendChild(f);})(b);}
+          wrap.appendChild(st);}});
+      wrap.insertAdjacentHTML('beforeend','<div class="cs-note"><span>image retenue</span><em style="font-style:normal;opacity:.7">Cliquer sur une vue pour l’agrandir.</em></div>');
+      s.appendChild(wrap);}
+    if(v==='fiches'){s.innerHTML='';var TP=['rgba(255,245,110,.85)','rgba(18,56,255,.35)','rgba(224,38,43,.45)'];
+      var FI=[['melissa','02','Melissa Chay, L’Estaque','Numérique et argentique','La personne, l’espace, les objets'],['things','03','Studio Primaire, Marseille','Numérique','Formes, matières, couleurs'],['places','04','Maison d’Axel Chay','Numérique','Lumière naturelle'],['edito','05','Marseille','Argentique','Entre pose et naturel']];
+      var g=document.createElement('div');g.className='fi-grid';
+      FI.forEach(function(x,n){var pr=P[x[0]],im=pr.imgs,at=0,c=document.createElement('article');c.className='fi-card';
+        c.innerHTML='<span class="fi-tape l" style="background:'+TP[n%3]+'"></span><span class="fi-tape r" style="background:'+TP[(n+1)%3]+'"></span>'+
+          '<div class="fi-ph"><button type="button" aria-label="Photo suivante"><img src="'+src(im[0])+'" alt="'+(ALT[im[0]]||'')+'" loading="lazy"></button></div>'+
+          '<div class="fi-no"><b>N°'+x[1]+'</b><span>'+(CATS[pr.cat]||'')+'</span></div>'+
+          '<dl class="fi-dl"><dt>Série</dt><dd>'+pr.short+'</dd><dt>Lieu</dt><dd>'+x[2]+'</dd><dt>Date</dt><dd>'+pr.year+'</dd><dt>Matière</dt><dd>'+x[3]+'</dd><dt>Sujet</dt><dd>'+x[4]+'</dd><dt>Crédits</dt><dd>'+pr.credits+'</dd></dl>'+
+          '<div class="fi-more"><span class="fi-c">1 / '+im.length+'</span><a href="#'+pr.slug+'">Voir la série →</a></div>';
+        var img=c.querySelector('img'),cnt=c.querySelector('.fi-c');
+        c.querySelector('.fi-ph button').onclick=function(){at=(at+1)%im.length;img.style.opacity=0;var pre=new Image();pre.onload=pre.onerror=function(){img.src=src(im[at]);img.alt=ALT[im[at]]||'';img.style.opacity=1;cnt.textContent=(at+1)+' / '+im.length;};pre.src=src(im[at]);};
+        g.appendChild(c);});
+      s.appendChild(g);}
+    if(v==='table-2'){s.innerHTML='';
+      var T2=[['01','People.','var(--p-yellow)',['melissa','edito'],[['02','Melissa Chay'],['01','Kiama Sophia']]],['02','Things.','var(--p-red)',['things'],[]],['03','Places.','var(--p-blue)',['places'],[]]];
+      var w=document.createElement('div');w.className='t2';
+      T2.forEach(function(c){var rows=c[3].map(function(k,n){var pr=P[k];return '<a class="t2-row" href="#'+pr.slug+'"><span>'+pr.title+'</span><span>'+pr.year+'</span></a>';}).join('');
+        var cnt=c[3].length;
+        w.insertAdjacentHTML('beforeend','<div class="t2-cat"><button type="button" class="t2-head" aria-expanded="false"><span class="t2-no">'+c[0]+'<i style="background:'+c[2]+'"></i></span><span class="t2-lab">'+c[1]+'</span><span class="t2-cnt">'+cnt+'</span></button><div class="t2-list">'+rows+'</div></div>');});
+      s.appendChild(w);
+      [].forEach.call(w.querySelectorAll('.t2-head'),function(h){h.onclick=function(){var o=h.getAttribute('aria-expanded')==='true';h.setAttribute('aria-expanded',o?'false':'true');};});}
+    // ---------- Parcours ----------
+    var PO=['melissa','things','places','edito'],PN={melissa:'02',edito:'03',things:'04',places:'05'},
+        PT={melissa:['people','places'],edito:['people'],things:['things'],places:['places']},
+        TL={people:'People.',things:'Things.',places:'Places.'},TC={people:'var(--p-yellow)',things:'var(--p-red)',places:'var(--p-blue)'};
+    function tags(k,link){return PT[k].map(function(t){return link?'<a class="pa-tag" href="#p-index~'+t+'"><i style="background:'+TC[t]+'"></i>'+TL[t]+'</a>':'<span class="pa-tag"><i style="background:'+TC[t]+'"></i>'+TL[t]+'</span>';}).join('');}
+    if(v==='p-accueil'){s.innerHTML='<div class="r-intro"><h1>Manon Delaune</h1><span>Photographe &amp; visual director, Marseille</span><span class="ri-q">Turning real life into editorial imagery.</span></div>';rythme(s,true);s.insertAdjacentHTML('afterbegin','<div class="pa-opt"><span>Pr\u00e9sentation de l\u2019accueil :</span><a href="#p-accueil" aria-current="true">Rythme</a><a href="#couverture">Couverture</a><a href="#galerie-2">Sommaire</a><a href="#portfolio">Index magazine</a><a href="#series-2">S\u00e9ries</a></div>');
+      var bySlug={};Object.keys(P).forEach(function(k){bySlug['#'+P[k].slug]=k;});
+      [].forEach.call(s.querySelectorAll('.ft'),function(f){var a=f.querySelector('.cap a'),k=a&&bySlug[a.getAttribute('href')];if(!k)return;a.href='#'+P[k].slug;var bt=f.querySelector('button');bt.onclick=function(e){e.stopImmediatePropagation();location.hash=P[k].slug;};bt.setAttribute('aria-label','Ouvrir la série '+P[k].short);});}
+    if(v==='p-serie'){var k=window.__pk,pr=P[k];if(!pr){s.innerHTML='';}else{var th=window.__pt;
+      var list=th?PO.filter(function(x){return PT[x].indexOf(th)>-1;}):PO,ix=list.indexOf(k),nx=list[(ix+1)%list.length];
+      var dot=TC[PT[k][0]];
+      var h2='<section class="ch-sec ch-only bd-head pa-head"><div class="ch-head"><div class="ch-no">'+PN[k]+'<i style="background:'+dot+'"></i></div><div class="ch-t"><b>'+pr.short+'</b><span class="pa-tags">'+tags(k,true)+'</span></div><div class="ch-m">'+pr.year+'<br>'+pr.credits+'</div></div></section>';
+      if(th)h2='<div class="pa-crumb"><a href="#p-index~'+th+'">← Index · '+TL[th]+'</a></div>'+h2;
+      s.innerHTML=h2;var w=document.createElement('div');w.className='wall cargo';var CP=[['w-l','d1'],['w-m','d3'],['w-m','d2'],['w-l','d4'],['w-s','d3'],['w-l','d1'],['w-l','d2'],['w-m','d4']];
+      pr.imgs.forEach(function(id,j){var pt=CP[j%CP.length];var t=ftile(k,j,'tile '+pt[0]+' '+pt[1]);var num=document.createElement('span');num.className='num';num.textContent=(j+1)+'.';var cp=t.querySelector('.cap');if(cp){cp.innerHTML='';cp.appendChild(num);}var bt=t.querySelector('button');bt.onclick=function(e){e.stopImmediatePropagation();open(pr.imgs,j,pr.title);};w.appendChild(t);});
+      s.appendChild(w);
+      var np=P[nx];s.insertAdjacentHTML('beforeend','<nav class="pa-next"><a href="#p-index'+(th?'~'+th:'')+'">← Index'+(th?' · '+TL[th]:'')+'</a><a class="pa-nx" href="#ps-'+nx+(th?'~'+th:'')+'"><span>Série suivante'+(th?' · '+TL[th]:'')+'</span><b>'+PN[nx]+'<i style="background:'+TC[PT[nx][0]]+'"></i> '+np.short+' →</b></a></nav>');}}
+    if(v==='p-index'){var th2=window.__pt;
+      var f='<div class="pa-filt"><a href="#p-index"'+(!th2?' aria-current="true"':'')+'>Tout</a>'+['people','things','places'].map(function(t){return '<a href="#p-index~'+t+'"'+(th2===t?' aria-current="true"':'')+'><i style="background:'+TC[t]+'"></i>'+TL[t]+'</a>';}).join('')+'</div>';
+      var rows=PO.filter(function(x){return !th2||PT[x].indexOf(th2)>-1;}).map(function(x){var pr=P[x];return '<div class="pa-row"><a class="pa-t" href="#'+pr.slug+(th2?'~'+th2:'')+'"><span class="pa-n">'+PN[x]+'</span><span><b>'+pr.short+'</b>'+(pr.title.replace(' · '+pr.short,'')!==pr.short?' <i>'+pr.title.replace(' · '+pr.short,'')+'</i>':'')+'</span></a><span class="pa-y">'+pr.year+'</span><span class="pa-tags">'+tags(x,true)+'</span></div>';}).join('');
+      s.innerHTML='<div class="pa-opt"><span>Pr\u00e9sentation de l\u2019index :</span><a href="#p-index" aria-current="true">Liste</a><a href="#galerie-3">Table</a><a href="#table-2">Table 2</a><a href="#galerie">Galerie</a><a href="#portfolio">Index magazine</a></div><div class="pa-idx">'+f+rows+'</div>';}
+    if(v==='index-court'){var G3=[['people','01'],['things','02'],['places','03']];
+      s.innerHTML='<div class="ic">'+G3.map(function(g){var ks=PO.filter(function(k){return PT[k].indexOf(g[0])>-1;});
+        return '<div class="ov-th"><button type="button" class="ov-thh" data-t="'+g[0]+'" aria-expanded="false"><span class="ov-thn">'+g[1]+'<i style="background:'+TC[g[0]]+'"></i></span><span class="ov-thl">'+TL[g[0]]+'</span><span class="ov-thc">'+ks.length+'</span></button><div class="ov-thl2">'+ks.map(function(k){var pr=P[k];return '<a href="#'+pr.slug+'~'+g[0]+'"><span>'+pr.title+'</span><span>'+pr.year+'</span></a>';}).join('')+'</div></div>';}).join('')+'</div>';
+      [].forEach.call(s.querySelectorAll('.ov-thh'),function(h){h.onclick=function(){h.setAttribute('aria-expanded',h.getAttribute('aria-expanded')==='true'?'false':'true');};});}
+    if(v==='theme'){var tk=window.__th,keys=PO.filter(function(k){return PT[k].indexOf(tk)>-1;});s.innerHTML='';
+      var st3=document.createElement('div');st3.className='hstrip swap';buildStrip(st3,null,keys);
+      [].forEach.call(st3.querySelectorAll('figcaption a'),function(a){a.href=a.getAttribute('href')+'~'+tk;});
+      st3.addEventListener('wheel',function(e){if(window.innerWidth<=760)return;if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){e.preventDefault();st3.scrollLeft+=e.deltaY;}},{passive:false});
+      s.appendChild(st3);s.insertAdjacentHTML('beforeend','<div class="th-lab"><b>'+({people:'01',things:'02',places:'03'})[tk]+'<i style="background:'+TC[tk]+'"></i></b> '+TL[tk]+'</div>');}
+    if(v==='cadre'){s.innerHTML='';
+      var CL={melissa:['Manon Delaune pour Noo Paris et Axel Chay','Portrait Primaire n\u00b002 \u2014 Melissa Chay','L\u2019Estaque, Marseille, 2022'],
+              things:['Manon Delaune, nature morte','Objets trouv\u00e9s \u2014 Studio Primaire','Marseille, 2025'],
+              places:['Manon Delaune, int\u00e9rieur','Maison d\u2019Axel Chay \u2014 Design et mobilier','L\u2019Estaque, Marseille, 2022'],
+              edito:['Manon Delaune, \u00e9dito','Portrait \u00e9ditorial \u2014 Projet provisoire','Marseille, 2025']};
+      var order=['melissa','things','places','edito'],cur='melissa',ci=0;if(window.__cadreStart){cur=window.__cadreStart.k;ci=window.__cadreStart.i;window.__cadreStart=null;}
+      var box=document.createElement('div');box.className='cadre';
+      box.innerHTML='<div class="c-stage"><button type="button" aria-label="Photo suivante"><img alt=""></button><div class="c-cap"></div></div><button class="c-lab c-l" type="button"></button><button class="c-lab c-r" type="button"></button><button class="c-lab c-bl" type="button"></button><button class="c-lab c-br" type="button"></button>';
+      s.appendChild(box);var img=box.querySelector('img'),cap=box.querySelector('.c-cap');
+      function paint(fade){var p=P[cur],k=p.imgs[ci];var go=function(){img.src=src(k);img.alt=ALT[k]||'';img.style.opacity=1;};
+        if(fade){img.style.opacity=0;var pre=new Image();pre.onload=pre.onerror=go;pre.src=src(k);}else go();
+        var l=CL[cur];cap.innerHTML='<a href="#'+p.slug+'">'+l[0]+'<br>'+l[1]+' ('+(ci+1)+'/'+p.imgs.length+')<br>'+l[2]+'</a>';
+        var others=order.filter(function(x){return x!==cur;});
+        var lab=box.querySelectorAll('.c-lab');lab[0].textContent=p.short;lab[0].onclick=function(){location.hash=p.slug;};
+        var n=order.length,pos=order.indexOf(cur),nx=order[(pos+1)%n],pv=order[(pos-1+n)%n];
+        lab[1].textContent='Projet '+('00'+((pos+1)%n+1)).slice(-3);lab[1].title=P[nx].short;lab[1].onclick=function(){location.hash=P[nx].slug;};
+        lab[2].innerHTML='<svg class="c-arr" viewBox="0 0 60 14" aria-hidden="true"><path d="M59 7H2M8 1L2 7l6 6"/></svg>';lab[2].setAttribute('aria-label','Projet précédent : '+P[pv].short);lab[2].onclick=function(){cur=pv;ci=0;paint(true);};
+        lab[3].innerHTML='<svg class="c-arr" viewBox="0 0 60 14" aria-hidden="true"><path d="M1 7h57M52 1l6 6-6 6"/></svg>';lab[3].setAttribute('aria-label','Projet suivant : '+P[nx].short);lab[3].onclick=function(){cur=nx;ci=0;paint(true);};}
+      box.querySelector('.c-stage button').onclick=function(){ci=(ci+1)%P[cur].imgs.length;paint(true);};
+      paint(false);}
+    if(v==='info'&&!s.dataset.built){s.dataset.built=1;s.innerHTML=document.querySelector('[data-view="a-propos"]').innerHTML+'<div style="height:110px"></div>'+document.querySelector('[data-view="sur-mesure"]').innerHTML+'<div style="height:110px"></div>'+document.querySelector('[data-view="contact"]').innerHTML;}
+    if(v==='portfolio'||v==='index-photos'||v==='index-texte'){s.innerHTML='';var noCap=v==='index-photos',txtOnly=v==='index-texte';
+      var TX={melissa:'Melissa chez elle, à L’Estaque. La maison d’Axel, ses courbes, ses objets, et elle au milieu.',edito:'Texte à écrire : la rencontre, le lieu, la lumière, en deux ou trois lignes.',things:'Texte à écrire : les objets, leur matière, pourquoi ceux-là.',places:'Texte à écrire : le lieu, ce qu’il raconte, à quelle heure.'};
+      var COLS3=[['People.',['melissa','edito']],['Things. & Places.',['things','places']]];
+      var grid=document.createElement('div');grid.className='ix3';
+      function fig(pk,j,ecru){var id=P[pk].imgs[j];return '<figure class="ix3-f'+(ecru?' ecru':'')+'"><button type="button" data-p="'+pk+'" data-j="'+j+'"><img src="'+src(id)+'" alt="'+(ALT[id]||'')+'" loading="'+(j<1?'eager':'lazy')+'"></button></figure>';}
+      var num=0;
+      (txtOnly?[]:COLS3).forEach(function(c,ci){var col=document.createElement('div');col.className='ix3-col';col.tabIndex=0;var h='';var PAT=[0,1,0,0,1,0,0,0,1,0,1,0,0,0],sq=0,E=function(){var e=PAT[(sq+ci*5)%PAT.length];sq++;return !!e;};
+        c[1].forEach(function(pk,pi){var pr=P[pk],im=pr.imgs,n=im.length;num++;
+          h+=fig(pk,0,E());
+          if(!noCap)h+='<div class="ix3-t ix3-main"><div class="ix3-n">'+num+'. '+pr.short+'</div><div class="ix3-d"><div>'+pr.short+' — <i>'+pr.title.replace(' · '+pr.short,'')+'</i></div><div>'+pr.credits+'</div><div>'+pr.year+'</div><p>'+(TX[pk]||'')+'</p><a href="#'+pr.slug+'">[Plus…]</a></div></div>';
+          var j=1,step=0,sub=1;function cap(a,b){sub++;var t=pr.title.replace(' \u00b7 '+pr.short,'');var d=ALT[im[a]]||'';return '<div class="ix3-t"><div class="ix3-n">'+num+'.'+sub+'</div><div class="ix3-d"><div><i>'+t+'</i></div><div>'+d+'</div><div>'+pr.year+' \u00a0<a href="#'+pr.slug+'">[Plus\u2026]</a></div></div></div>';}
+          while(j<n){h+=fig(pk,j,E())+(noCap?'':cap(j));j++;}
+          h+='<hr class="ix3-hr">';});
+        col.innerHTML=h;
+        [].forEach.call(col.querySelectorAll('button[data-p]'),function(b){b.onclick=function(){var pr=P[b.dataset.p];open(pr.imgs,+b.dataset.j,pr.title);};});
+        var w=document.createElement('div');w.className='ix3-wrap';w.appendChild(col);var lab=document.createElement('div');lab.className='ix3-lab';lab.innerHTML='<span>'+c[0]+'</span><span>'+c[1].map(function(k){return P[k].imgs.length;}).reduce(function(a,b){return a+b;},0)+' photos</span>';w.appendChild(lab);grid.appendChild(w);});
+      if(txtOnly){grid.insertAdjacentHTML('beforeend','<div class="ix3-wrap ix3-empty"></div><div class="ix3-wrap ix3-empty"></div>');}
+      var tc=document.createElement('div');tc.className='ix3-col ix3-txt';tc.tabIndex=0;
+      var ser=Object.keys(P).map(function(k,n){var pr=P[k];return '<a href="#'+pr.slug+'">'+String(n+2).padStart(2,'0')+' — '+pr.short+', '+pr.year.replace(/^.*?(\d{4})$/,'$1')+'</a>';}).join('');
+      var SEC=[['Séries','<div>01 — Kiama Sophia</div>'+ser],
+        ['Profil','<p>Je suis photographe et visual director, installée à Marseille. Mon regard s’est forgé par mon métier de designer de mode.</p><p>Je photographie des personnes, des lieux et des objets, et souvent les trois ensemble, entre instinct et mise en scène. En numérique et en argentique.</p>'],
+        ['Clients','Les Airelles, Netflix, American Vintage, Archik, Bernard Orcel, Le Tanneur, Fer à Cheval, Valentine Witmeur, Rhodee'],
+        ['Expositions','<i>L’(Œil) Objectif</i><br>Musée Cantini, Marseille<br>2024<br><br><i>Topless</i><br>Archik<br>2024'],
+        ['Formation','ENSP Arles<br>Commande photographique<br>2022<br><br>Atelier Chardon Savard<br>Créateur de mode &amp; modélisme<br>2006–2009'],
+        ['Contact','<a href="mailto:contact@manondelaune.com">contact@manondelaune.com</a><a href="https://instagram.com/primaire___" target="_blank" rel="noopener">@primaire___</a>Marseille']];
+      var THM=[['people','01'],['things','02'],['places','03']].map(function(g){var ks=PO.filter(function(k){return PT[k].indexOf(g[0])>-1;});
+        return '<div class="ov-th ix3-th"><button type="button" class="ov-thh" aria-expanded="false"><span class="ov-thn">'+g[1]+'<i style="background:'+TC[g[0]]+'"></i></span><span class="ov-thl">'+TL[g[0]]+'</span><span class="ov-thc">'+ks.length+'</span></button><div class="ov-thl2">'+ks.map(function(k){var pr=P[k];return '<a href="#'+pr.slug+'~'+g[0]+'"><span>'+pr.title+'</span><span>'+pr.year+'</span></a>';}).join('')+'</div></div>';}).join('');
+      tc.innerHTML=(txtOnly?'':'<div class="ix3-thw">'+THM+'</div>')+SEC.slice(1).map(function(x){return '<div class="ix3-row"><div class="ix3-k">'+x[0]+'</div><div class="ix3-v">'+x[1]+'</div></div>';}).join('');
+      [].forEach.call(tc.querySelectorAll('.ov-thh'),function(h){h.onclick=function(){h.setAttribute('aria-expanded',h.getAttribute('aria-expanded')==='true'?'false':'true');};});
+      var w3=document.createElement('div');w3.className='ix3-wrap';w3.appendChild(tc);var l3=document.createElement('div');l3.className='ix3-lab';l3.innerHTML='<span><i>Index.</i></span><span>Manon Delaune</span>';w3.appendChild(l3);grid.appendChild(w3);
+      s.appendChild(grid);
+      var eq=function(){var ts=grid.querySelectorAll('.ix3-t:not(.ix3-main)');[].forEach.call(ts,function(t){t.style.height='';});if(window.innerWidth<=760)return;var m=0;[].forEach.call(ts,function(t){m=Math.max(m,t.offsetHeight);});[].forEach.call(ts,function(t){t.style.height=m+'px';});};
+      setTimeout(eq,60);setTimeout(eq,800);window.__ixeq=eq;}
+    if(v==='prints'){var PR=[['m06','Tube rose, L\u2019Estaque','40 × 50 cm'],['m01','Palmier et bateau','30 × 40 cm'],['m10','Vase blanc, ombres','40 × 50 cm'],['m03','Salon face au port','50 × 70 cm'],['m12','Applique chromée','30 × 40 cm'],['m02','Fauteuil vert','40 × 50 cm']];
+      s.innerHTML='<div class="h-intro"><h1>Prints.</h1>Tirages photographiques en édition limitée, numérotés et signés. Prix et disponibilités sur demande.</div>';
+      var g=document.createElement('div');g.className='shop';
+      PR.forEach(function(x,i){var f=document.createElement('figure');f.innerHTML='<button type="button" style="all:unset;cursor:zoom-in;display:block;width:100%"><div class="pimg"><img src="'+src(x[0])+'" alt="'+(ALT[x[0]]||'')+'" loading="lazy"></div></button><figcaption><span style="color:var(--ink)">'+(i+1)+'. '+x[1]+'</span><span>'+x[2]+'</span></figcaption><p style="margin:6px 0 0"><a href="mailto:contact@manondelaune.com?subject=Tirage%20'+encodeURIComponent(x[1])+'">Demander ce tirage \u2192</a></p>';
+        f.querySelector('button').onclick=function(){open(PR.map(function(y){return y[0];}),i,'Prints.');};g.appendChild(f);});
+      s.appendChild(g);}
+    if(v==='cat'){s.innerHTML='<div class="h-intro"><h1>'+SEO[cat][0].split(' · ')[0]+'</h1>'+SEO[cat][2]+'</div>';s.appendChild(projList(cat));}
+    seo(v==='cat'?cat:v,proj);
+    if(v==='project'){var p=proj,pk=Object.keys(P).filter(function(k){return P[k]===p;})[0];
+      var th=window.__pt,dot=TC[PT[pk][0]];
+      s.innerHTML=(th?'<div class="pa-crumb"><a href="#p-index~'+th+'">\u2190 Index \u00b7 '+TL[th]+'</a></div>':'')+'<section class="ch-sec ch-only bd-head pa-head"><div class="ch-head"><div class="ch-no">'+PN[pk]+'<i style="background:'+dot+'"></i></div><div class="ch-t"><b>'+p.short+'</b><span class="pa-tags">'+tags(pk,true)+'</span></div><div class="ch-m">'+p.year+'<br>'+p.credits+'</div></div></section>';
+      var md2=document.createElement('div');md2.className='modes pj-modes';md2.setAttribute('role','group');md2.setAttribute('aria-label','Affichage');
+      var body=document.createElement('div');window.__pjKey=null;
+      function draw(m,start){MODE=m;try{localStorage.setItem('md-mode3',m);}catch(e){}
+        [].forEach.call(md2.querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',b.dataset.m===m?'true':'false');});
+        body.innerHTML='';window.__pjKey=null;document.body.classList.toggle('pj-full',m==='serie'||m==='cadre');
+        s.classList.toggle('pj-nohead',m!=='bandeau');document.body.classList.toggle('v-couv',m==='couverture');window.__couv=null;
+        var RI='<div class="r-intro"><h1>'+p.short+'</h1><span>'+p.title.replace(' \u00b7 '+p.short,'')+'</span><span>'+p.year+'</span><span class="ri-q">'+p.credits+'</span></div>';
+        if(m==='rythme'){body.innerHTML=RI;rythme(body,true,pk);}
+        else if(m==='couverture'){var wrap=document.createElement('div');wrap.className='cv-wrap';var stk=document.createElement('div');stk.className='cv-sticky';var tr=document.createElement('div');tr.className='hstrip swap cv-track';stk.appendChild(tr);wrap.appendChild(stk);body.appendChild(wrap);
+          var below=document.createElement('div');below.className='cv-below';below.innerHTML=RI;body.appendChild(below);rythme(below,true,pk);[].forEach.call(below.querySelectorAll('.ft'),function(f,j){var bt=f.querySelector('button');if(bt){bt.onclick=function(e){e.stopImmediatePropagation();window.__cadreStart={k:pk,i:j};location.hash='cadre';};bt.setAttribute('aria-label','Voir la photo en grand');}var a=f.querySelector('.cap a');if(a){a.onclick=function(e){e.preventDefault();window.__cadreStart={k:pk,i:j};location.hash='cadre';};}});
+          var couv=function(){document.body.classList.toggle('cv-past',window.scrollY>window.innerHeight*0.5);};wrap.style.marginTop=(-document.querySelector('main').offsetTop)+'px';buildStrip(tr,couv,pk);window.__couv=couv;setTimeout(couv,50);window.scrollTo(0,0);}
+        else if(m==='oldrythme'){var w=document.createElement('div');w.className='wall cargo';var CP=[['w-l','d1'],['w-m','d3'],['w-m','d2'],['w-l','d4'],['w-s','d3'],['w-l','d1'],['w-l','d2'],['w-m','d4']];
+          p.imgs.forEach(function(id,j){var pt=CP[j%CP.length];var t=ftile(pk,j,'tile '+pt[0]+' '+pt[1]);var num=document.createElement('span');num.className='num';num.textContent=(j+1)+'.';var cp=t.querySelector('.cap');if(cp)cp.prepend(num);w.appendChild(t);});
+          body.appendChild(w);}
+        else if(m==='bandeau'){body.appendChild(strip(p.imgs,function(i){open(p.imgs,i,p.title);}));}
+        else if(m==='serie'){var st=document.createElement('div');st.className='hstrip swap';buildStrip(st,null,pk);st.addEventListener('wheel',function(e){if(window.innerWidth<=760)return;if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){e.preventDefault();st.scrollLeft+=e.deltaY;}},{passive:false});body.appendChild(st);}
+        else{var at=start||0,cd=document.createElement('div');cd.className='pj-cadre';var bk=document.createElement('a');bk.href='#';bk.className='pj-back';bk.textContent='\u2190 Retour \u00e0 la s\u00e9rie';bk.onclick=function(e){e.preventDefault();draw('couverture');};
+          cd.innerHTML='<button type="button" class="pj-stage" aria-label="Photo suivante"><img alt=""></button><div class="gl-t gl-bl">'+p.short+'</div><div class="gl-t gl-bc"></div><div class="gl-t gl-br">'+(CATS[p.cat]||'')+'</div>';
+          var ci2=cd.querySelector('img'),cc=cd.querySelector('.gl-bc');
+          function sh(f){var k=p.imgs[at];var go=function(){ci2.src=src(k);ci2.alt=ALT[k]||'';ci2.style.opacity=1;};if(f){ci2.style.opacity=0;var pre=new Image();pre.onload=pre.onerror=function(){setTimeout(go,120);};pre.src=src(k);}else go();cc.textContent=(at+1)+' / '+p.imgs.length;}
+          cd.querySelector('.pj-stage').onclick=function(e){var r=this.getBoundingClientRect();at=(at+(e.clientX<r.left+r.width*.3?-1:1)+p.imgs.length)%p.imgs.length;sh(true);};
+          window.__pjKey=function(e){if(e.key==='Escape'){draw('couverture');return;}if(e.key==='ArrowRight'){at=(at+1)%p.imgs.length;sh(true);}if(e.key==='ArrowLeft'){at=(at-1+p.imgs.length)%p.imgs.length;sh(true);}};
+          body.appendChild(cd);cd.appendChild(bk);sh(false);}}
+      md2.insertAdjacentHTML('beforeend','<span class="pj-voir">Pr\u00e9sentation :</span>');[['rythme','Rythme'],['serie','S\u00e9rie'],['cadre','Cadre']].forEach(function(o){var b=document.createElement('button');b.type='button';b.dataset.m=o[0];b.textContent=o[1];b.onclick=function(){draw(o[0]);};md2.appendChild(b);});
+      MODE='couverture';window.__keepMode=false;
+
+      s.appendChild(md2);s.appendChild(body);
+      var list=th?PO.filter(function(x){return PT[x].indexOf(th)>-1;}):PO,ix=list.indexOf(pk),nx=list[(ix+1)%list.length],np=P[nx];var pv=list[(ix-1+list.length)%list.length],ppv=P[pv];s.insertAdjacentHTML('beforeend','<nav class="pj-arrows"><a class="pj-prev" onclick="window.__keepMode=true" href="#'+ppv.slug+(th?'~'+th:'')+'" aria-label="S\u00e9rie pr\u00e9c\u00e9dente">\u2190 <span>'+ppv.short+'</span></a><a class="pj-next" onclick="window.__keepMode=true" href="#'+np.slug+(th?'~'+th:'')+'" aria-label="S\u00e9rie suivante"><span>'+np.short+'</span> \u2192</a></nav>');
+      s.insertAdjacentHTML('beforeend','<nav class="pa-next"><a href="#p-index'+(th?'~'+th:'')+'">\u2190 Index'+(th?' \u00b7 '+TL[th]:'')+'</a><a class="pa-nx" href="#'+np.slug+(th?'~'+th:'')+'"><span>S\u00e9rie suivante'+(th?' \u00b7 '+TL[th]:'')+'</span><b>'+PN[nx]+'<i style="background:'+TC[PT[nx][0]]+'"></i> '+np.short+' \u2192</b></a></nav>');
+      draw(MODE);}
+    if(v!=='project'){document.body.classList.remove('pj-full');window.__pjKey=null;}
+    window.scrollTo(0,0);
+  }
+  (function(){var mode='primaire';
+    function setLogo(m){document.body.classList.toggle('logo-primaire',m==='primaire');[].forEach.call(document.querySelectorAll('[data-logo]'),function(b){b.setAttribute('aria-pressed',b.dataset.logo===m?'true':'false');});try{localStorage.setItem('md-logo2',m);}catch(e){}}
+    [].forEach.call(document.querySelectorAll('[data-logo]'),function(b){b.onclick=function(){setLogo(b.dataset.logo);};});setLogo(mode);})();
+  // le logo passe en jaune quand la photo dessous est sombre
+  var COLS={"argentique-profil":"b7bbc0b3b7bcb2b6bbb2b7bcb6b9bea7a9ab9a9c9d979a9a969a999296948e93908d929081858694999bacafb3bbbfc5564c4aad8974ada8a69fa3a59ba0a1949a9a8d939389908f272e2e2e36333f464260625e2c1c18905944c7b4acadb1b3a8acaea1a6a8999fa0959a9c232c2e444d4a5e635e5e6361403f40c89f85bda698bdbfc0b3b7baaeb2b5a6aaaba9acae293639515a576a6e69343b3f566167525d61857d768f908fbabfc2b4b9bc5c696c455458313f415a625f6f726d3e474c353d423c464b8587877a7b7cb1b6bbb9bdc16d797c4c5d623746486067636a6f6b4f595d434c5349555b515a5e50575892999dacb2b68e868362686b3f4a495e6460555956212b304c5c6479858c434d514f595c666b6a68666079726a7a77703746485a615e5d605b6c6866283238586268434d51414c5291928c90918b8f918b959690334246545b58665d559b6e5e2c353c58656d3742495e75817d807c8b8d87898c8790928c2e3c3e4e55525c5f593e3a3923313a3c5664111c2325374242494d838680818580878a852b3638434b4755595333393a0b1116121d260c1c240f191f1d2c36727773767c787b807c","argentique":"b7bbc0b2b7bcb2b6bbb2b7bcb6babfa6a8ab999b9c969a9a969a999296948e93908d91907f838593989aabafb2bbbfc4554c4aa6826da09b98999d9f9ba0a194999a8d9393898f8f252c2c2c34313f454160625e2c1c1888533fb9a59ca1a5a6a8acaea1a6a8999fa1959a9c212a2c444d4a5f655f5f63613f3e3ebd9379ae9688b4b6b7b3b8baaeb3b5a6aaaca9adaf283437525a576b706a333a3e545f65505b5f7f76708c8c8cbabec1b4b9bc5b676a4352562f3d405c636070746e3d464a343c413b45497e7f80737374acb2b6b8bdc16c787b4b5c613645476168656b706c4e585c424b52455157485054484c4e8b9195abb1b58d868361686c3e49475f6661555956212a2f4b5a637380863a4346464e526166656968627b756d7c7b763745475c63605e615c6b676528323857636740494c3b464d91948f939794939897999e9f324245565e5b6961599e71613b4149798386545f62809398838c8d92989a8f989b969ea2304043555f5d666b68544d4c464d5676858b3239494a5362545f6f8b94988993978e989d314146505d5e666f6f494f562021322f32453d4b5a3038463e495b7e888e808c90859095","canape-mer":"9e9689b9b7a9b5b5a0b9b5abbdbcb08d937da1a493beb9aec2bdb1c5beb5ccc5bcbbb7ac9e9788b3b3a5ecebe9e6e6e4dde0df818e788d9a81b5bea88e907ac3c3b8ecedecbdbab09c9687aeafa4dadad5e5e6e3dee1dc89a069818f62727f5f7b886bbcc4aff3f3f3bebab09c9486c6c4bac0c5bcc3cdd3dadfdea1b37187986485956c90a279dadee0e8ebeebbb7ab9a9283c1c0b1a1a98857717dacb9bcbac69ba3ae759eab719aa483b0bdbccad0d6b8b2a6958a7cc1bfb493907b9a9c91a9aa9faba99b8e715cab9e889b948b6f6e6e7c7875b5b1a68c8072b5b3a9606046696b6253534d775749835c4f97786d95807a6b5f5f4e4646aea99f908577b2afa36966586751457061586532215f25137f4f3d734537af8f8ab79a95b89b97918678794f3d7a47378c5c4f9c6e6297675a7e4b3c7c4c3b8f63589e74699e73699f756aa39e965e311e55230f75473792625492605395675b966a5e95665a96695c96695da78274928a7f7d5f5285584a8656478757488b5e51895b4d88584988584a88594a88594ab2978a7e574979493a7a49397c4c3c8255487f4f407d4c3d7c4a3a7d4b3b7d4c3c8f6757b39a8d","canape-soleil":"7365584e47375f5a4f5f5b50605b5159544b4f4035231b17342e28474139110f0d0d0a0984706140362927251926241f4c39306e594f947f74a9978bb7a99ca69a8f8c7f766e5d53977f6d413b3136332f3523193b1e1433110834150c31150d9c877bbfaa9bb6a294ac988aa58972543e3580736e70605a5840373b1c125431234f2c1f795d51c1aa9bbda798c0aa9b4d2b214b29205b3a307f5f52826255896858613727805c4ca58879ae9383b09586b19687200d062e160e4a261c6e4839a5816e865e4eb39482a47a666641336e493a8c645192695627140d4022194d24175323147649395d3b30623f32a78370a8826f6e493a6742347e57454f2c2250291d592d1e5c342749271c432015442216593527a17965a87e6a6f46376d44324622174d281c4c2a1f411f14401e123f1d113f1d11401e12502b1e8b604e774a3883604c45251a4323193b1b0f3b1a0e3c1b0f3d1b0f3e1c103e1c103d1b0f4d26187b554281604d381b1137190f38190f38180e39190e3a190d39180c39180d3d1a0e6c43307e5c497c5b4832160d33160d34160d33160c34160c35160c34160c35160c552c1c78513e795744765544","canape":"6d6b6a625d5d6463636565656666666767676a69696d6c6b6e6a676d67636159505a51489c9da3988f8aacabaa999997908f8e8786857b7b7a77777670706f767573675f58584f45b8c1c8a69b96caccd1c9c9caaaaaa965463a64574e8f9587515e3e80836f4f513641392a545a56877972d1d4dacfd0d19798946b482f4834263d4629414d2a394523323b192d30135355518f7a6ccaced4d0d2d36c72696c5d5636303231372340462b51583c62614f655b5069645f8573689ca8aa7d92926d645e362a292b252552524e727660949a88928d845e564c7372706766644e51524c565a403e421f191a4945465e5c5d868278b9b8b5857f785e5a528f7c7589766d7e6a647b68636f5e5975615b8b756e89645998847abfb1a8a798908d7e7447190944180a44180b4b1d106433257e4b3cb98271c68773d5947edc957dae6b57a46e5d471c0f54210e5822105e24115f220e502519a2614da66854b06f5a97533d68291abe7a647d5a4e8b6254886052855d4f865e51987265b07f6eb57e6cca8169874732502015682d1c5b393158362e59362f613d366640386b443d673a306b3c316d3a3069392f69392f69372c","couverture":"5a5957514d4c5252525353535454545555555756565a59585a56555954514f48414a413a8b8e96887f7b9c9b9a8887867e7d7b7473726868676363635c5c5b61605e534d46473f37aab4bc958b86bcbfc4bbbcbd9b9b9a543c32534b447f8377424c3470716240402d322b20454947746761c5c9cec4c6c6898a875b3e2b3c2b21303623343c232d361e272d162224104344427d695cbec2c8c9cbcc62676160524c2b2628262b1c323724414632504f4151483f57524e726156909a9c7a8d8e6a625c2d2424221d1e454643606350858a7a807b734c453d605f5d555554404445444d5139383c1a15173d3a3c4f4f51716d65a8a8a4726e684b49447f6e687968616e5d586e5e5a6757526957517b666076564d85726aaea09695867d7b6d6432120a30120a30120a36160e4c281f673e33a37160b07561c1826bc88269975c498e5e4f33150d3d180d401a0e441b0f45190d3c1c148a513f8f5846995e4b7e4433502116a96b56674a42745348725146704f447150468463589b6e5e9e6b5bb36f576f3a2a3c1a134f2419472c27442a25452b254c302b50322d553631512d26542e26552d25522c25512b23502921","cuisine":"726d6a7773706765635857575b5a5a686665797674817e7b827f7c817e7b7c7a77777572a19a9284776f7b6f685f565455514f7f7c7aa09b97b0ada6b3b0a9b1aea7aeaaa4a7a49d9d968f6e5f578d817b7e716a594f4a84807c908c89b3b0a9b7b4adb6b2acb2ada9aba6a196908962554b8f8a8950484739312c70493921130f847f7abcb9b2bab6b1b6b1adafa9a65e54437a695e7c695a816a5d54453e70463840231943403ebebab5bfbcb6bab7b3b5b1aea9a39bbdb9b0bebab1c1bdb4ada8a0472f269e6a504537326e6e6cc6c3bcc2bfb9bbb7b27d7773b9b3adbfbbb5a19d96868582634d445a4d491d202413171c4a4b4ca09b96bcb8b124231f3734337e7268625b555c575543464a373c4113141771706d4e4f501516186e6c69777674abaaa6bbb9b57370706e63614a403d181819555555aaa9a77071712d2e30888684878684bbbab7bcbbb9686b6d454a50525d641e20233a2b274e423e2d2c2c5f5b57605b58696969969695a1a09f5f646731373d2123261213164842443837352424221f201e192722807e7aafaca69493901e202333393f282c3113161a3e3d3f2d2e2e010504010705011510","debout":"523a2e777068847e77847e78847d76847d75827b74837c7587817c6b645e534c4245422a4b4b3b6a6b5d84817b89847f87827c85807a7e78727d7872827d77625c573f372f413b2c4f563a707a607c80709a96938e898689848090786c61524a85827e68635f4139323e352d605a455c6748787e6cbbb8b5a8a39d96918c876f654f413a8c8a87625f5b3c362f2b281e8a76688b9480b8bbb4babab86d6b6983807ca9918470635c8c8d885051452324181c1d118f796cd2d3d3dedee0b6b6b63535356464645a5b6130363c7b7e751a1f0e12140911160a8f786bdedee3dfdfe2b9b9b94949486665645b53542a2c2f747a6b2f351f2e33201e2512877165dedee2dedee2b5b5b43231314945474c555e3033387e847442492d828376303025776254d9d9ddcbd3d482918a3d4f483f3d31353b422b2d2f918f897a7c70b5b4b2403d36685a51d4d4d8b2c3c1b6b7b729483c4342384850596c58518d8985a2a2a2b8b7b758514c60564faeadaea0b2afbcbcbc8c8a6f8161463f454d51403eb1afadb0b0b0b9b8b7615a555d554f77716e84958ea9a8a88277546d5c4d32383f3e3b3cb7b5b4afafafc4c4c469625e","entree":"433026635d576e69636f6a646e69636d68626c67616d6862716d6858534e433e36373521424236595a4f706d6875706b726e68706c666a655f69665f6d6964514c47322c25333022454a34626b556c6f6386827f7a7572746f6c7d675c51443e706d6a57524f342d28312b23544d3b4f583f6c7263aba8a595908a817c77745f55413631777573524f4c2f2b2522201779675a808777aeb1abaeadac5f5e5b74706c9b83766458517b7b764243391c1d1316170e7e695dc9cacbd5d6d8acacab2b2b2a5b5b5b55575d2a303570726b15180b0e10070e11087d685dd5d5dad6d7daafafaf3d3d3c5f5e5e5a535425272a6b6f64272b1a262a1c181d0f756258d4d5d9d5d6daababaa2828274440424f57602a2e3274786b373d2674756b27271e665447cfd0d4c2cacb7a868034433c36342a373c4324272981807b6a6b61a6a6a335312b584c44c9c9cea9b9b7abacac223d3339382f454c555f4d467b7873939393a9a9a848433e5048419e9d9e95a5a2afafaf7a7a626f533b383f48453735a2a09fa2a2a2aaaaa9504a464d464165605c75847f9999986f66465f51442d3239353335aaa9a7a1a1a1b6b6b658524e","fauteuil-pieds":"98999ccccccdc1c0c08887874948474a49494d444052403aa5a09dc2bdbaa19e9d9b9a98b0b1b7d0d0d2c7c6c68c8b8a32323335363641342f7445365954527e7f7c8283819b9b9ab8b9bdc3c4c8c1c1c2918e8a4546453c3c3d584d4c7d6a662f3136373c33292a20706f69cacaccbbbdc3b4b5b98e8d8b1e1e1e2a2c307265674d4b502628261619121d1e182d251b8e9099758e9075838464666451505364666f43494e2f33355252518a87847a736e817d7a4766615e686c7578807071765d645a50695e454942302d2e4e5955776564391f1b62535131594c4f4f505e5d605c5b5e68684cac834bd3934f9966373c5144685b5731190e746d6e224a3a3b373443403e54463a5c5f3bd08f4bcd8b496c492e3e5651574b463b291d716f6f2e544349453f4e443a996738706c40cc8b4888582d2622213147403f37333a312a423c394f463aa5815790683d4c381f313b246c4a2d62483b6a4d3c384439524b425f554b5e564e56695e2d56484849455b574f5b58536a645a4c473e383c323f433a423c3747413c49444175746e748e7d417264394e49313c3826302b2b322d3f3d39403d3c4b46444a4543595250","fauteuil-vert":"7a7b7b6e6f6f5d605a58604c3c483232402186918699b2a25f6d339e9f8be7e7e27b7a5d5354553d3e3f3d3f2d4953412658391f472e436c526d887d789b80c3c2beefefeea6a39c4c4d4f3132333b3f39436f5b7a7d746288738b74638b7f7991bfb1dadadae8e8e8bbb9b6b0b0b4adadb19095915374679c9c9a8eaea0816254735e4f8eb396d4d4d4e9e9e9b1afacacadb4bdbec3b3b5b77d9d95aaa5a4747f70745e58443b3687976cbdbdbee1e1e1c1c0bea0a2adacadb5b8bbc38caba7abaaab5371694c505a49423d89a991a5a5a5dcdcddb3b1ae9497a28b8f9b3f444d4853578077793e676027272c62503f80aca0adacabe2e2e2c2c1c08a8c966568722c353f252e372730381d4d47302d2e9e7471b7999caa9798ddddddadaba984848c595d66222b3334404d353528112f28644e3fb17c82b57b82bba5a7c7c7c8afadad6d6c705a5c613139411b202765574b754c27717165b5a0a1f2b5c1b9a3a8aeafaf8e8d8d7575787c7d80847876504e44574d453b463a7a7671aa9598edb1beb3a1a7a8aaaebbbcbf8080838a8a8c736664696e67645f554468583e6053878686e2a3b4937f8197999dbfbbbb","lampe":"8686868181817f7f808080828787889090909898989f9e9fa4a3a3a7a5a5acaaa8867d7a8e8e8e8a8a8a8b8b8b9090919898986f6f6f7878787979797a797a8a898aafadab6a5b579292929191919292939797989f9fa0868485636363a3a3a39493936e6d6fa4a2a0695c558e8e8e88888a86868988888b9292948282846463639f9f9fa7a6a5a3a09b938f8b61544c87878885858785858787878a8f8f92878689666364a2a2a2b1afadb3ad98736b5b8477708b8b8b8c8c8c8b8b8c8b8b8d9191925658534a4c45a0a0a0969493a7a6a4b5b3b1b8b6b36f716d565a5441463c6f716e83848233352c4d5047aba8a8977a747670709b9b9ab6b6b5545751373d30494f4264605b5f6158455036535946363b2e49493b1a1c112e30285b5857494f3e464e3e6a6f667d7b763f402f39443122271a2d2e2835392c4b494437383243433f6568583e4a33555a4931361a2120112126182b3320343731a0a0a09493949696979c9c9d4747411114095a5a561a210d191f0e0d12072a31205753517070716f6f71888789b2b2b253524f201f182927210a0c052224151e1c11202315433c396e6d6e7b7a7d8383868c8c8f","m01":"6868663d312b594c456a68667171716968675f5e5c6362616868676a6a6a6b6b6b6a6a6a686766463b378f8783604d425e4c436864616362606b6b6b7070707171717070706e6e6e6867654d4542c5cccdb0b6b587827d684a3b746b679393939292929292929090908f8f8e686865453d36a4a9a3918a7e867868a88a6ea99c8fcdcececacaccbfc0c0b4b4b4adadad6767614c443c81897948543345502e7f7452808064868e7ab0b4add3d3d4d2d2d3c5c4c4656660473e3780887a4750334a4a2e64613d5b663d576341727b67d2d3d5d9dadbcdcdce6867625046409ea29c706a5c675a4ea4876a7f7a5d8a927fbcc0bdd7d8dcd9daddcccdce686662504742b8babda59b966d5f55b08268918176c8cbcbdadbe0d8dadedbdcdfcecfd16865614c413db9bbbfaca8a5736a62ab7c60896f5cd0d1d6d7d8ded7d9ddd9daddcccdd06763603f332e8077706e665f50473f86655475625ababdc4c2c5cec7cad1cbccd2c2c2c765605d382b256150455e48374a4038645f5b55514e6464677d7f898e929ea0a3aea5a7b0625d59524a46615b576b656459524e4e49454b46424e49485352525e5f636c6e77777982","m02":"4c51335d625061675f8488807779756b74735058525b5f573835223234253b3e312e2f26545c3653533f606761666d68464d3a242b16191d0f15180c13150833332817190e1013096d6458544d3d8b908f7e8385323b222a32161d220b2b2d1b3333263d3a3336372a30351d6d6359645b4c686159717467504f3756592e383d27454a31868476908c8151513a49462876685e6a5d545553466a6e605d74627373667f7b699a978c868377746f637a786b786d617b675b65473d393425776e6463746471502a71492498867599968d948f83a19d958881787e5c559059578656516654425861456b5438624f3a949089948f87999387868076615b4f695a51a26769866760506b5a466a56595c4f595b50a5a59eafaba27d756a80786e8780769f9289a6938cb0a5a0bbbab3abb2abafaca3adaba3a7a59fa8a59d786e65171617090d14c6c1bec6c2bfbfbebbb6b5b3b5b4b1b4b2afb4b2aeb8b7b2b7b5b0b6b4ae9c968ea19d96b0aba7b5b0adc2bebbc3c1bec3c1bec4c3bfc6c4c1c9c6c3c8c5c2c5c1bdaaa49db0aaa3ada7a2b9b4b0b1ada9b2adaab0aca9aeaaa6b1aca9b7b2aebab4afbdb5ae9b918880766b","m03":"9e9689b9b7a9b5b5a0b9b5abbdbcb08e937da1a493beb9aec2bdb1c5beb5ccc5bcbbb7ac9e9788b3b3a5ecebe9e6e6e4dde0df818e788d9a81b5bea88e907ac3c3b8ecedecbdbab09d9687aeafa4dadad5e5e6e3dee1dc89a069818f62727f5e7b886bbcc4aff3f3f3bebab09c9486c6c4bac0c5bcc3cdd3dadfdea1b37287986485956c90a279dadee0e8ebeebbb7ab9a9283c1c0b1a1a98857717dacb9bcbac69ba3ae759dab719aa483b0bdbccad0d6b8b2a6958a7cc1bfb493907b9a9c91a9aa9faba99b8e715cab9d889b948b6f6e6e7c7875b5b1a68c8072b5b3a9606046696b6253534d775749835c4f97786d95807a6b5f5f4e4646aea99f908577b2afa36966586751457061586532215f25137f4f3d734537af8f8ab79a95b89b9791867879503d7a47378c5c4f9c6e6297675a7e4c3c7c4c3c8f63589e74699e73699f756aa39e965e311e55230f75473792625492605395675b966a5e95665a96695c96695da78274928a7f7d5f5285584a8656478757488b5e51895b4d88584988584a88594a88594ab2978a7e574979493a7a49397c4c3d8255487f4f407d4c3d7c4a3a7d4b3b7d4c3c8f6757b39a8d","m04":"32311e6e6f5b97988d6a6c6052554146571f475825262e1637432110110b0c0d09100f0e4c493967645cb4b4aeb4b4ae38362f1010093d45192b301526291811110d0908070c0c0c534d46a6a49ec9cac4d1d1cc568170554f453a332a3e362f3431242220191a1816443e382b2622918f889e9f99bbbcb70a7856ccc8bc71695e463d333c332b211e1c928b817f776d29190c8659336d4a2d8c653c148b669c9a8f706b63676055524b43524e49958e8448433e2413096c411e623b1c8d5f311a967183817b554e46746e63837d734d4b47605e5b383737231208583417663e1d8b6233199772adaaa39d9a958f8884877c7888817ba09c968f8e8a2211083d230e794b25735a3414906b86827a8a67679d696ea86f75a4676d9964688e6e702212082615094c351b37725556aa915e59545c5752775457a16a70d0898fb08f8f8f817b271e16493f336d61527c75694a7a65686255454139845a5ec78b91e29da3927e7cbab5b02b241c352f287a7163706b5e41675460594e4e453b694547ba7e85cf8d9286777180766d161c151820181e2820253f313d4036413b34392f2b4e39356c4c4a7b54535b47447a695d","m05":"7a7b7b6e6f6f5d605a58604c3c483232402186918699b2a25f6d339e9f8be7e7e27b7a5d5354553d3e3f3d3f2d4953412658391f472e436c526d887d789b80c3c2beefefeea6a39c4c4d4f3132333b3f39436f5b7a7d746288738b74638b7f7991bfb1dadadae8e8e8bbb9b6b0b0b4adadb19095915374679c9c9a8eaea0816254735e4f8eb396d4d4d4e9e9e9b1afacacadb4bdbec3b3b5b77d9d95aaa5a4747f70745e58443b3687976cbdbdbee1e1e1c1c0bea0a2adacadb5b8bbc38caba7abaaab5371694c505a49423d89a991a5a5a5dcdcddb3b1ae9497a28b8f9b3f444d4853578077793e676027272c62503f80aca0adacabe2e2e2c2c1c08a8c966568722c353f252e372730381d4d47302d2e9e7471b7999caa9798ddddddadaba984848c595d66222b3334404d353528112f28644e3fb17c82b57b82bba5a7c7c7c8afadad6d6c705a5c613139411b202765574b754c27717165b5a0a1f2b5c1b9a3a8aeafaf8e8d8d7575787c7d80847876504e44574d453b463a7a7671aa9598edb1beb3a1a7a8aaaebbbcbf8080838a8a8c736664696e67645f554468583e6053878686e2a3b4937f8197999dbfbbbb","m06":"0f0704040202736d646c70622e805b757267aeaaa1bdbab3c2bfb9b6b2a99f9b8f797164100b090907077d5d3da8743b208a5c7a75699f9c959e9d97d7d6d4cdc9c6b1ada3645d5208090b181c1e5b3a18ac7131268860777166958f88868279c3c1bcc3bfb9aeaaa08780730f131621252894602976664f2c8f6a645c51554e44656057afaea8c3c0baa5a0964d473e1012155838189a8063666156288d67645c515d554b949089d0cecccbc8c5b9b5ad8780734e2a28a36d56a6736c9e80779f837992797187726b9e968db9b6afc1bdb6a09b90423c34a5665d985a559d5755a26763945554a0706ba3928d9b978fc6c4c1cac6c2bab5ad867e7287796c907368e3a4a1e07f82e0a19f965d5db8b4ada8a49a8a867b5e5850524b4257514663584b7d625ae5a5a3e48688e6a8a5986161aeaca7a29d96726a607b7469848077837f774f5848646155e3a09fe38587e5a7a49d6b6ba29e9288857f4a4642908f8cb6afa7a0968d292a243a2d2a844951dc7e80b473778a5b5a7b72656e65596d6556aaa8a2cdcbc8b2aaa1827266564440522a2f743f416c3c4060403c938575968b7b9a9081968d80b5ada4c3beb9","m07":"d6dadcd5dae0a6a8a8777068746e6a9fa2a4a0a3a1acb1b1bbbfbbd0d5d7c4c8c6a4a8a5c0c7ced2dae5a8abad6868546665568484768e928d7a7d71757a6a63665490958eabb3b6e8ebf1eef2f8bbbdbc52602d535942565e49464a30484d3251583f2d331b1c2009343a24dfe6eedee5eea0ab926a6f4a555d323e481f2c3213202410232a0f1d250b232712313821a29c9cafb0ae8c946d6d7535414d1642481c36371b3e3d2d3634252c2c1a3436212d3317b6a89abcb1a0a5a19272784654593e454a1c605e46918d81908c817e7a6c5652433b3d1f7e8078ada0859c96905c6648505b455a592d8e887f949083726d5e726d607a7166676151706d69827b728078715c5e49383a2866461f7f674b9f9a8e8f8a7e85807467433665473ba49193956968996c6d706760465745624c307364506d64567d7669868175866951614c39aeabaf9465658c706f6b6e694b5b4d574b3c544839524638564b3d7c766a76614c706454b4afaaac9995a196908b8780858378a39a8eada59a9f978ca0978cada498aca49aa2988bcac9c6cbc6c3b8b1a7a0978c8b83798881789e958baea59bb0a79daea49aaca398a99f93","m08":"4a4846aaa4a0625d5d5f5a59645f5e6f6969807c7c5855533c3a3428282017170a0e1207474645b2adaa676565636160706d6b868080cac6c674746d1d2017181d0e252813222a15363433aeaaa8585955363830363b2b75726ea4a19e4246362529162c2f1e5d5f4d465126423f364a4b432e30271a1f121e231437392667625e5a594e494a365753499b9a959b9d87292a2635372f2727212e4a3b3f493b41524578746e7c8c847989816f706eb9b9b7c4c2be73736d64646138584c575c58885d4d624f42394f3b6e615485766a4b6e5e8f8e8dc6c4c15857567776756e96886561609a5a3e5a321a312e1840240d67401f436a546b6865bfbdba4a48474e4d4e4162585a575670543c4c37193126103e230c665241426e5d9c9894b9b6b23c3732433e39484a41675037432c172024122c1e0c413224805d5c91656796686b736965423d36403c37524d4723332a2b2a223930263e362f443d366b4d4bcb7982b473795c525347423c4d47403e3a3538352f27322a232c252f322b2e302b4b3e3c9254619c6a705b5249393531453f3938342f36312c3c3630413a33312c29473e3a4c3f3d482f345a4241584e48","m09":"948c87605a57363231322f2d3633327c77759d969368625f605955605a5424251a1c2507b9b2ad66625f3230303a3736423c3952382d2f1f1a140d0a443d396a665f3334273c3d29a9a29d79757126252521202053443ca7735a190d090e08062019153936282f301f23260f7a7471605b5632302f2e2d2c1c1c169676614d382e1007051208051a160f4b4438524e407d787569645f3534331e342c314a3f7c685f514b4c956f5a37251f0d0c0e342b246e655c817d798a848058625d1f493b525856625a5c6a5b583c3b3f0d0a0c1412134a574b867d75514b494d4642355d4f213227494b4e564b4e665b5c5b595d1716181a15133170578d847e48413c463e391f54423037302f2c30645d635551572d2f330c0b0c1a161435745e756b69433a33423a34275044323533645e5d5e5f66323236282b312d30350f0d0e2f6f596b615e393b3e313438393b402f262684594918171b474d54272b301b1b1c1918192b5a47594d4613111416141819141770282c944a4658343d2b2e341e1e1f1c1818462e2c40483a4e42382625290e0b0d1c211c3627205b34335b464b27272b2016164f2c2a302d242456403b3027","m10":"1d1e1020230d3338183b3a2c494d24a9a891a09c90675f51413b2b22220e1e1f0b1c1f0a3d382e32301e494d295e5c4e6d6b59b1ae9fafaa9e696257342c222921162920141d1a10453d3360595057534c5c5a56cdc9bec4c0b5bfbaaea39d915c5549342c212a20152c2218554c439a9289b9b2aa625c579f9b91bbb7ab9c988c726b61534b403329202b20162d2319625b52a39b938881794f4c49807c75938d83625c524d463b41392d2f261c2b20152c2218575049726b63676059443e386f69603e362e40362e473e34595045372d23281f142a2016474039463e37877f76575048403a33655f553b3229433b3041382d261d15271d12281e14413a334a423a544d44433c33645d55362d24372e2540372d554b40342b2222180e2219103f362f575048b9b0a74d463d5f574e777066453c33463c32483e34282017271f162820172b231c504840564f47463f37625a514a4137362c233b31284b413742392e3a3127382f252f271e332c22403932433c357870665951483e342b372e243c332941372d43392f443a3028211a322b214740385a52496a63597f776c655d52372e25362d24362e243930263c332a","m11":"726d6a7773706765635857575b5a5a686665797674817e7b827f7c817e7b7c7a77777572a19a9284776f7b6f685f565455514f7f7c7aa09b97b0ada6b3b0a9b1aea7aeaaa4a7a49d9d968f6e5f578d817b7e716a594f4a84807c908c89b3b0a9b7b4adb6b2acb2ada9aba6a196908962554b8f8a8950484739312c70493921130f847f7abcb9b2bab6b1b6b1adafa9a65e54437a695e7c695a816a5d54453e70463840231943403ebebab5bfbcb6bab7b3b5b1aea9a39bbdb9b0bebab1c1bdb4ada8a0472f269e6a504537326e6e6cc6c3bcc2bfb9bbb7b27d7773b9b3adbfbbb5a19d96868582634d445a4d491d202413171c4a4b4ca09b96bcb8b124231f3734337e7268625b555c575543464a373c4113141771706d4e4f501516186e6c69777674abaaa6bbb9b57370706e63614a403d181819555555aaa9a77071712d2e30888684878684bbbab7bcbbb9686b6d454a50525d641e20233a2b274e423e2d2c2c5f5b57605b58696969969695a1a09f5f646731373d2123261213164842443837352424221f201e192722807e7aafaca69493901e202333393f282c3113161a3e3d3f2d2e2e010504010705011510","m12":"8686868181817f7f808080828787889090909898989f9e9fa4a3a3a7a5a5acaaa8867d7a8e8e8e8a8a8a8b8b8b9090919898986f6f6f7878787979797a797a8a898aafadab6a5b579292929191919292939797989f9fa0868485636363a3a3a39493936e6d6fa4a2a0695c558e8e8e88888a86868988888b9292948282846463639f9f9fa7a6a5a3a09b938f8b61544c87878885858785858787878a8f8f92878689666364a2a2a2b1afadb3ad98736b5b8477708b8b8b8c8c8c8b8b8c8b8b8d9191925658534a4c45a0a0a0969493a7a6a4b5b3b1b8b6b36f716d565a5441463c6f716e83848233352c4d5047aba8a8977a747670709b9b9ab6b6b5545751373d30494f4264605b5f6158455036535946363b2e49493b1a1c112e30285b5857494f3e464e3e6a6f667d7b763f402f39443122271a2d2e2835392c4b494437383243433f6568583e4a33555a4931361a2120112126182b3320343731a0a0a09493949696979c9c9d4747411114095a5a561a210d191f0e0d12072a31205753517070716f6f71888789b2b2b253524f201f182927210a0c052224151e1c11202315433c396e6d6e7b7a7d8383868c8c8f","main-ventre":"76707078737377727275706f75727174727175706f73706e716f6e716e6d727070737171706b68726c6a726d6b736d6c726d6c726c6c726c6c706c6b6f6b6a716f6d757373767475706b68726d6a726d6a726d6a726d6a726c6a726c6c716c6c706c6b7371717777776f6b6a736e6b736e6b736e6b736e6c736d6d726c6c726c6c726d6d716f6d7574736d6a695d5855777473767372757271747170706e6c4d423f312b2a6a67657372707473725d57565752519a9896908d8a8785837f7e7c7876749872635f3a2d382f2d7675757c7c7b5f5d5d5c5958abaaa98c8a88878482807d7a918d8a796e6a885e4d775a4e55555989898956575346473facacac2c2c2c3131313232329d9d9c767578776a6a4a525b383c43535755282c201e2214aaaaaa3c3d3d3e3e3e3c3c3ca8a19fa7938d403b3e2a2e332b2d32333535212811262b169b9a98393939403f3e45403e59585e494a5242495231373e46484b898b873e462c393c25747d7919201d284137352d24343c332f343a5b656f25282d191a1e8885838384827e7d7ba2a2a24f73685e5f4e6e5e4c635a4b3d444d4b515b30353d1314189392929c9c9c989898","main-visage":"948c87605a57363231322f2d3633327c77759d969368625f605955605a5424261a1c2507b9b2ad66625f3230303a3736423c3852382d2f201a140d0a443d396a665f3435273c3d29a9a29d79757126252521202053443da7735a190d090e08062019153936282f301f23260f7a7471605b5632302f2e2d2c1c1c169676614d382e1007051208051a16104b4438524e407d787569645f3534331e342c314a3f7c685f514b4c956f5a37251f0e0c0e342b246e655c817d798a848058625d1f493b525856625a5c6a5b583c3b3f0d0a0c1412134a574b867d75514b494d4642355d4f213227494b4e564b4e665b5c5b595d1716181a15133170578d847e48413c463e391f54423037302f2c30645d635551572e2f330c0b0c19161435745e756b69433a33423a34275044323533645e5d5e5f66333236282b312d30350e0d0e306f596b615e393b3e313438393b402f262684594919171b474d54272a301b1b1c1918192b5a47594d4613111416141819141770282c944a4658343d2b2e341e1e1f1c1818462e2c40483a4e42382625290f0b0d1c211c3627205b34335b464b27272b2016174f2c2a302d242456403b3027","palmier":"6868663d312b594c456a68667171716968675f5e5c6362616868676a6a6a6b6b6b6a6a6a686766463b378f8783604d425e4c436864616362606b6b6b7070707171717070706e6e6e6867654d4542c5cccdb0b6b587827d684a3b746b679393939292929292929090908f8f8e686865453d36a4a9a3918a7e867868a88a6ea99c8fcdcececacaccbfc0c0b4b4b4adadad6767614c443c81897948543345502e7f7452808064868e7ab0b4add3d3d4d2d2d3c5c4c4656660473e3780887a4750334a4a2e64613d5b663d576341727b67d2d3d5d9dadbcdcdce6867625046409ea29c706a5c675a4ea4876a7f7a5d8a927fbcc0bdd7d8dcd9daddcccdce686662504742b8babda59b966d5f55b08268918176c8cbcbdadbe0d8dadedbdcdfcecfd16865614c413db9bbbfaca8a5736a62ab7c60896f5cd0d1d6d7d8ded7d9ddd9daddcccdd06763603f332e8077706e665f50473f86655475625ababdc4c2c5cec7cad1cbccd2c2c2c765605d382b256150455e48374a4038645f5b55514e6464677d7f898e929ea0a3aea5a7b0625d59524a46615b576b656459524e4e49454b46424e49485352525e5f636c6e77777982","profil-soleil":"41291d3e2c2257473c66564c6e5d547863574430261b13103127237f6f648e7f738b7b6f858a9c8f644b9d8b7dd4c8bbded2c5d7bfac5f38270c0504080202afa294c2b3a4b9ab9c877c78af856baa9b8fccc3b8c8beb3aa9d937e503b1d0b070d0503695f55a39789988e7f807671b98f747c6d63bfb6adc4bbb2cbc1b7a78d7cd29e79a274553e363349453e7973657b716ca7846d6b5e55beb6afe3dbd4b8b2ab91715b756457201d1c2a2625131212726e62868893ac8b7476685dbeb7b0bcb5af6f6665534d4d2a2727100e0e1b1b1e15131347443c8c95a1ba9c8675675dc3bcb5b2a197a085743d2d26221c1b0a090a403d372d2a2a3b38325d6059ceab8e766559b3aaa27c716f3832311f1e1e1110100d0b0c423f3a393636312f28162b192d3a27444735c8c0b75d55543531313f3e3d1d1b1b0e0c0d171616464444312e296d5c4b6663442938274854455e4e47545051423c3b393635131010352d29462d22534f48715e4f6c5b4c6c59404b4e38454e454e4b4b564f4f444344100c0c593a2c4c2b1e615b546d5f526b5c4bcd9d644d4027091c0f050405191718110f0f171312492a1e3e231a59514d","regard-bas":"aba29a8d847d736a63716861685f586158525f55505c524e5c534d5d554e5c554e4c473e968f8976706a6e67626d67628b837d9d948d8e857f625c57635d58514e45363728494c387a75703e3b3a3c393745413f5f5b58a39a948f88836a65606e69635e5c51242716232e067b77733d3b3a43403e454240523e3335211910080649423e75706b69675b484a363034177a76713332312b2a2a3432319d705885533d412116190e0a534d4542422c3d41272a2e0f645f5a3e3c3b3b39382b2922472a1e834f3c60301e25130c3728194941325856434d4d366d68633b393827322e1840285b5c59cd9b79cf9674ce9a78af907c3834365950486a6158827d79656864376a58263c305a5a60b3886fe2ad8cba98823530334240444c47447b716856514f3f695b2a453a64626257555b625d636863694d474c4f5b66515156464242938a835049462e5d4c243c3048474a4e4f546d5f5f6863653a383a1313164442463d38377b726f48413c245b462b392f3d3c3e646166544c505f6067201e212b2a2f272426414742685e5c3d38362c403d2d2f30826a602f2a2d413d423e3c3f3d3d41313237131111465f515f5551","salon":"9e9689b9b7a9b5b5a0b9b5abbdbcb08e937da1a493beb9aec2bdb1c5beb5ccc5bcbbb7ac9e9788b3b3a5ecebe9e6e6e4dde0df818e788d9a81b5bea88e907ac3c3b8ecedecbdbab09d9687aeafa4dadad5e5e6e3dee1dc89a069818f62727f5e7b886bbcc4aff3f3f3bebab09c9486c6c4bac0c5bcc3cdd3dadfdea1b37287986485956c90a279dadee0e8ebeebbb7ab9a9283c1c0b1a1a98857717dacb9bcbac69ba3ae759dab719aa483b0bdbccad0d6b8b2a6958a7cc1bfb493907b9a9c91a9aa9faba99b8e715cab9d889b948b6f6e6e7c7875b5b1a68c8072b5b3a9606046696b6253534d775749835c4f97786d95807a6b5f5f4e4646aea99f908577b2afa36966586751457061586532215f25137f4f3d734537af8f8ab79a95b89b9791867879503d7a47378c5c4f9c6e6297675a7e4c3c7c4c3c8f63589e74699e73699f756aa39e965e311e55230f75473792625492605395675b966a5e95665a96695c96695da78274928a7f7d5f5285584a8656478757488b5e51895b4d88584988584a88594a88594ab2978a7e574979493a7a49397c4c3d8255487f4f407d4c3d7c4a3a7d4b3b7d4c3c8f6757b39a8d","texture":"7465584e46385f594f5f5b50605b5159544b503f36231b17342e28474039110f0d0d0a09846f6140352a27251926241f4c38326f5851947f75a9978bb7a99ca69a8f8c7f766e5c54987d6e413a3236332f36221b3b1c1833100d34130f3214109c867dbfaa9cb6a295ac978ba68774543d3780736f705f5b583e3a3b1a16542f274f2a23795b54c2aa9bbda798c0aa9c4c29254a27245b38347f5e5582615789665b61342d815950a6877aaf9284b19486b19587200d072e15104a241f6f463ea57f72875c53b39285a5786b663e376f473f8d615792665c27130d40201b4e211d53201c76463f5d3933633d36a78173a880726e463e6840397f544b4f2a25512621592a255c312d482520431f1945201a5a322ba27669a97b6e6f443c6e413946201b4d25204c2824411e183f1c163f1b16401b15411c165129238c5d5377473e845c5245231f43211e3c19153c19153c19153c19153e1a153e1a153d19144e241d7c5248835d523819163816143817143816133a17133a17133916123916123d18136c3f377f584e7d574d32141133151134141134141035151035141035140f361410552922794e457a5449765348","tubes":"1007040402027770686f73642f835e787569b2afa6c3c0b9c8c5bebbb7aea49f947c7467110b09090807806040ac773d208d5f7d786ca3a099a2a19bdcdbd9d2cecbb6b2a8676055080a0b191d1f5d3b19af7433278b637a746998948c8a857dc8c6c2c8c5bfb3afa68b83770f131722272997632b7969522d936c665e5357504668635ab4b2adc9c5c0aaa59b4f49401013155a39199d846668635829906a665e535f574c98948dd5d4d2d1cecbbebab28b8377502b2aa77059aa766fa1837ba3867d957c748a756ea29a91bebbb4c6c2bba49f95433d36a969609b5d58a05a58a66a66975756a3736ea796919f9b93cbc9c6d0ccc8bfbbb38981768a7d6f93766be7a9a7e58486e4a7a49a6060bdb9b2ada89e8e897e615a52544d44595347665a4d80655deaaba9e98b8deaaeab9b6464b3b0aca7a29b756d627e786c88847a87837a515a4a666458e7a7a5e88b8deaacaba06f6ea7a2978c89834c484494938fbbb4aca49b912a2b243c2e2b874c53e08285b8777b8d5d5c7e756870685b706859afaca6d2d0cdb7aea6857569584641542b307741436e3d4163413e968878998f7e9e94859a9185bab2a9c8c3bf","vase":"1d1e1020230d3338183b3a2c494d24a9a891a09c90675f51413b2b22220e1e1f0b1c1f0a3d382e32301e494d295e5c4e6d6b59b1ae9fafaa9e696257342c222921172820141d1a10453d3360595057534c5c5a56cdc9bec4c0b5bfbaaea39d915c5549342c212a20162c2218554c439a9289b9b2aa625c579f9b91bbb7ab9c988c726b61534b403229202b21162d2319625b52a39b938881794f4c49807c75938d83625c514d463b41392d2f261c2a20152d2319575049726b63676059443e386f69603e362e40362e473e34595045372d24281f142a2016474039463e37877f76575048403a33655f553b3229433b3041382d261d15271d13281e14413a334a423a544d44433c33645d55362d24382e2540372d554b40342b2222180f2219103e362f575048b9b0a74d453d5f574e777066453c33463c32483e34282017271f162820172b231c504840564f47463f37625a514a4137362c233b31284b413742392e3a3127382f252f271e342c22403932433c357870665951483e342b372e243c332941372d43392f443a3028211a332b214740385a52496a63597f776c655d52372f25362d24372e243930263c332a","ventre-gros-plan":"bdc7dca1a1a3827c7c8b7c778f7162696561cbc5c0b0aca98b6a55634e42333334100f10a7acb79c9ea69aa2b78a8081a68671726d6aa09c9b5d595a6564641914132423240d0b0c595c5b626462878f9c9791938c6f5f797470c4b3a87b5f523026212120210a090a0807084a4a444c4c46433d34a6998fbb9d8660544f776a63443b39160f0e130d0b0f0b0b0b0a0b4849424c4b4842382fa48e7cb2917a6559576b68671916161614151514140e0c0d0806070d21152632273e32209b7f67bc987d625a592d29293333342f2f302625270b090a131212423d332b372b0c241771614ba075585547411e1b1b3f3d3c211d1d242122110f0f0806075b4f4361554a4c4e430822155d4b3b62443848494a5d5e5e2b2726363435110e0e121112665c52675e53675e5359553f122618473b334644444a48493f3d3d4143450e0d0e1211115e544a5d54496a5c4b91724e0324151b1d150302031d1c1e2220201e1c1d0b0809131213554b415a4e41a78057815f3c0322140e130b040203080607040203100f0f0706061c1b1b4b41367f6040bd91634f36200321130d130b0605050503040d0c0c0c0b0b0b0a0b0c0a0b","ventre":"86807e888383878181857f7f868180858180857f7f847e7e837d7d827c7c82807f8381807f7a76817c78827d7a827d7a827d7b817c7b817c7a807b7a7f7a79817e7d8483838684857f7a77817c78827d7a827d79817c79817c79817c7a817b7b807a7a8381808786877e7a79827d7a827d7a827d7a827d7a827d7a817c7a817b7b827c7c827e7d8584837c79786b666386828185818084817f84807f807c7b584c4938313079747383817f8482816b6563655f5da6a4a29c99979492908c8c89868482a57e6e6d43344037348483838a8a8a6d6b6b6a6666b4b3b1969392928f8c8b88859c98958478739265547d5f535c5c6093949462655f52524ab2b2b23535353b3b3b3b3b3b9e9e9d77767a7c6e6f4e565f3c4048585d5a2f3425242917afafaf464646484848424242a19a989e8a84403b3e2e31372e30363739382830132d341ba1a09d4242424948474b464355555b42444d404750343a414a4c508e908c46503043472c78837e1f27232e4b403c332a353d33292e3557616d292b311e1f2392908e8e8f8c898986a8a8a7537b6f6768557a68546a60503a424c4e535e33384017181d9b9a99a5a5a4a1a0a1"};
+  (function(){
+    function bgUnder(b){var r=b.getBoundingClientRect();var x=r.left+r.width/2,y=r.top+r.height/2;
+      var hid=[],im=null,el,guard=0;
+      while((el=document.elementFromPoint(x,y))&&guard++<12){if(el.tagName==='IMG'&&!b.contains(el)){im=el;break;}if(el===document.documentElement||el===document.body)break;hid.push([el,el.style.pointerEvents]);el.style.pointerEvents='none';}
+      hid.forEach(function(p){p[0].style.pointerEvents=p[1];});
+      if(!im)return null;var m=(im.getAttribute('src')||'').match(/([^\/]+)\.jpg/);var g=m&&COLS[m[1]];if(!g)return null;
+      var ir=im.getBoundingClientRect();var x0=Math.floor(Math.max(0,(r.left-ir.left)/ir.width)*12),x1=Math.ceil(Math.min(1,(r.right-ir.left)/ir.width)*12),
+        y0=Math.floor(Math.max(0,(r.top-ir.top)/ir.height)*12),y1=Math.ceil(Math.min(1,(r.bottom-ir.top)/ir.height)*12),R=0,G=0,B=0,n=0;
+      for(var yy=y0;yy<Math.max(y1,y0+1)&&yy<12;yy++)for(var xx=x0;xx<Math.max(x1,x0+1)&&xx<12;xx++){var o=(yy*12+xx)*6;R+=parseInt(g.substr(o,2),16);G+=parseInt(g.substr(o+2,2),16);B+=parseInt(g.substr(o+4,2),16);n++;}
+      return n?[R/n,G/n,B/n]:null;}
+    function lum(c){return c.map(function(v){v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4);}).reduce(function(s,v,i){return s+v*[.2126,.7152,.0722][i];},0);}
+    function contrast(a,b){var l1=lum(a),l2=lum(b);return (Math.max(l1,l2)+.05)/(Math.min(l1,l2)+.05);}
+    var PAL={noir:[17,17,17],rouge:[224,38,43],bleu:[18,56,255],jaune:[255,245,110]};
+    function check(){var b=document.querySelector('.top .brand');if(!b)return;var bg=bgUnder(b),pick='noir';
+      if(bg&&contrast(bg,PAL.noir)<4){var best=0;['jaune','rouge','bleu'].forEach(function(k){var c=contrast(bg,PAL[k]);if(c>best){best=c;pick=k;}});}
+      window.__pick=pick;var col=pick==='noir'?'':'rgb('+PAL[pick].join(',')+')';
+      window.__bgc=bg?Math.round(contrast(bg,PAL.noir)*10)/10:null;
+      }
+    window.addEventListener('scroll',check,{passive:true});document.addEventListener('scroll',function(e){if(e.target!==document)check();},{capture:true,passive:true});window.addEventListener('hashchange',function(){setTimeout(check,400);setTimeout(check,1200);});window.addEventListener('resize',check);document.addEventListener('click',function(){setTimeout(check,520);});
+    window.addEventListener('hashchange',function(){setTimeout(check,400);});setInterval(check,900);setTimeout(check,600);})();
+  window.addEventListener('hashchange',render);render();
+  document.addEventListener('keydown',function(e){if(window.__vavKey)window.__vavKey(e);});
+  document.addEventListener('keydown',function(e){if(window.__glKey)window.__glKey(e);if(window.__pjKey&&document.getElementById('lb').hidden)window.__pjKey(e);});
+  window.addEventListener('scroll',function(){if(window.__g3al&&window.__g3on)window.__g3al();if(!window.__g3on){document.body.classList.remove('g3-sc');document.body.classList.remove('g3-top');document.body.classList.remove('g3-hide');}if(window.__couv)window.__couv();},{passive:true});
+  window.addEventListener('resize',function(){if(window.__ixeq&&!document.querySelector('[data-view=portfolio]').hidden)window.__ixeq();if(window.__g3al&&window.__g3on)window.__g3al();if(window.__couv)window.__couv();if(window.__fitBand&&!document.querySelector('[data-view=diptyque]').hidden)window.__fitBand();});
+
+  var cp=document.getElementById('copy');cp.onclick=function(){var t='contact@manondelaune.com';
+    try{navigator.clipboard.writeText(t).then(function(){cp.textContent='copié';},function(){sel();});}catch(e){sel();}
+    function sel(){var r=document.createRange();r.selectNodeContents(document.getElementById('mail'));var g=getSelection();g.removeAllRanges();g.addRange(r);}};
+})();
+</script>
+
+<script>(function(){
+  var ov=document.getElementById('ov'),bd=ov.querySelector('.ov-body'),ab=document.querySelector('.top a[data-nav="info"]');
+  var PO=['melissa','things','places','edito'],PN={melissa:'02',edito:'03',things:'04',places:'05'},PT={melissa:['people','places'],edito:['people'],things:['things'],places:['places']},
+      TL={people:'People.',things:'Things.',places:'Places.'},TC={people:'var(--p-yellow)',things:'var(--p-red)',places:'var(--p-blue)'};
+  var filt=null;
+  function draw(t){[].forEach.call(ov.querySelectorAll('.ov-tabs button'),function(b){b.toggleAttribute('aria-current',b.dataset.t===t);});
+    var pp=window.__P||{};
+    if(t==='themes'){var G=[['people','01'],['things','02'],['places','03']];
+      bd.innerHTML=G.map(function(g){var ks=PO.filter(function(k){return pp[k]&&PT[k].indexOf(g[0])>-1;});
+        return '<div class="ov-th"><button type="button" class="ov-thh" aria-expanded="false"><span class="ov-thn">'+g[1]+'<i style="background:'+TC[g[0]]+'"></i></span><span class="ov-thl">'+TL[g[0]]+'</span><span class="ov-thc">'+ks.length+'</span></button><div class="ov-thl2">'+ks.map(function(k){var pr=pp[k];return '<a data-close href="#'+pr.slug+'~'+g[0]+'"><span>'+pr.title+'</span><span>'+pr.year+'</span></a>';}).join('')+'</div></div>';}).join('');
+      [].forEach.call(bd.querySelectorAll('.ov-thh'),function(h){h.onclick=function(){h.setAttribute('aria-expanded',h.getAttribute('aria-expanded')==='true'?'false':'true');};});
+      [].forEach.call(bd.querySelectorAll('[data-close]'),function(a){a.addEventListener('click',function(){setTimeout(close,0);});});return;}
+    if(t==='portraits'){var PRT=[['01','Kiama Sophia',null],['02','Melissa Chay','#livre'],['03','À venir',null]];
+      bd.innerHTML='<p class="ov-intro">Portraits Primaire : une personne, son espace, ses objets. Chaque portrait se feuillette comme un livre.</p>'+PRT.map(function(x){return x[2]?'<a class="ov-row" data-close href="'+x[2]+'"><span class="ov-no">'+x[0]+'</span><span class="ov-nm">'+x[1]+' <i class="it">Livre</i></span><span></span></a>':'<div class="ov-row ov-dim"><span class="ov-no">'+x[0]+'</span><span class="ov-nm">'+x[1]+'</span><span></span></div>';}).join('')+'<p class="ov-more"><a data-close href="#portraits">Voir tous les portraits →</a></p>';
+      [].forEach.call(bd.querySelectorAll('[data-close]'),function(a){a.addEventListener('click',function(){setTimeout(close,0);});});return;}
+    if(t==='about'){bd.innerHTML='<div class="ov-ab"><p>Je suis photographe et visual director, installée à Marseille. Mon regard s’est forgé par mon métier de designer de mode.</p><p>Je photographie des personnes, des lieux et des objets, et souvent les trois ensemble. Entre instinct et mise en scène, en numérique et en argentique.</p><p>Clients : Les Airelles, Netflix, American Vintage, Archik, Bernard Orcel, Le Tanneur, Fer à Cheval.</p><p><a href="mailto:contact@manondelaune.com">contact@manondelaune.com</a><br><a href="https://instagram.com/primaire___" target="_blank" rel="noopener">@primaire___</a></p><p><a href="#info" data-close>Sur-mesure, tirages et contact →</a></p></div>';}
+    else{var f='<div class="ov-filt"><button type="button" data-f=""'+(!filt?' aria-current="true"':'')+'>Tout</button>'+['people','things','places'].map(function(k){return '<button type="button" data-f="'+k+'"'+(filt===k?' aria-current="true"':'')+'><i style="background:'+TC[k]+'"></i>'+TL[k]+'</button>';}).join('')+'</div>';
+      var rows=PO.filter(function(k){return pp[k]&&(!filt||PT[k].indexOf(filt)>-1);}).map(function(k){var pr=pp[k],tt=pr.title.replace(' · '+pr.short,'');
+        return '<a class="ov-row" data-close href="#'+pr.slug+(filt?'~'+filt:'')+'"><span class="ov-no">'+PN[k]+'</span><span class="ov-nm">'+pr.short+(tt!==pr.short?' <i class="it">'+tt+'</i>':'')+', '+pr.year+'</span><span class="ov-tg">'+PT[k].map(function(x){return '<span><i style="background:'+TC[x]+'"></i>'+TL[x]+'</span>';}).join('')+'</span></a>';}).join('');
+      bd.innerHTML=f+rows;
+      [].forEach.call(bd.querySelectorAll('[data-f]'),function(b){b.onclick=function(){filt=b.dataset.f||null;draw('index');};});}
+    [].forEach.call(bd.querySelectorAll('[data-close]'),function(a){a.addEventListener('click',function(){setTimeout(close,0);});});}
+  function openOv(){ov.hidden=false;document.body.classList.add('ov-open');ab.textContent='fermer';draw('themes');[].forEach.call(document.querySelectorAll('.stabs [data-s]'),function(a){a.toggleAttribute('aria-current',a.dataset.s==='index');});}
+  function close(){ov.hidden=true;document.body.classList.remove('ov-open');ab.textContent='about';var v=location.hash.slice(1);[].forEach.call(document.querySelectorAll('.stabs [data-s]'),function(a){a.toggleAttribute('aria-current',(a.dataset.s==='portraits'&&(v==='portraits'||v==='livre'))||(a.dataset.s==='about'&&(v==='info'||v==='index-texte')));});}
+  window.__openOv=openOv;
+  var sIdx=document.querySelector('.stabs [data-s="index"]');sIdx.onclick=function(){if(!ov.hidden)close();location.hash='index-court';};
+  [].forEach.call(document.querySelectorAll('.stabs a'),function(a){a.addEventListener('click',function(){if(!ov.hidden)setTimeout(close,0);});});[].forEach.call(document.querySelectorAll('[data-ov]'),function(a){a.addEventListener('click',function(e){e.preventDefault();location.hash='index-court';});});
+  [].forEach.call(ov.querySelectorAll('.ov-tabs button'),function(b){b.onclick=function(){if(b.dataset.t==='portraits'){close();location.hash='portraits';return;}draw(b.dataset.t);};});
+  ab.addEventListener('click',function(e){e.preventDefault();e.stopImmediatePropagation();if(!ov.hidden){close();return;}location.hash='index-texte';},true);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!ov.hidden)close();});
+  window.addEventListener('hashchange',function(){if(!ov.hidden)close();});
+})();</script>
+<script>(function(){function f(){var t=document.querySelector('.tbar'),b=document.querySelector('.sbar');if(!t||!b)return;var tb=parseFloat(getComputedStyle(t).bottom)||0;b.style.bottom=(tb+t.offsetHeight+8)+'px';}window.addEventListener('resize',f);window.addEventListener('load',f);setTimeout(f,50);setTimeout(f,800);})();</script>
