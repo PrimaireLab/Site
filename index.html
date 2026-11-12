@@ -1383,3 +1383,5 @@ html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmln
   window.addEventListener('hashchange',function(){if(!ov.hidden)close();});
 })();</script>
 <script>(function(){function f(){var t=document.querySelector('.tbar'),b=document.querySelector('.sbar');if(!t||!b)return;var tb=parseFloat(getComputedStyle(t).bottom)||0;b.style.bottom=(tb+t.offsetHeight+8)+'px';}window.addEventListener('resize',f);window.addEventListener('load',f);setTimeout(f,50);setTimeout(f,800);})();</script>
+
+<script>/* primaire. ramene toujours a l accueil, en haut */document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".top .brand");if(!a)return;e.preventDefault();var ov=document.getElementById("ov");if(ov&&!ov.hidden){ov.hidden=true;document.body.classList.remove("ov-open");}document.body.classList.remove("lb-open");if(location.hash!=="#rythme-2"){location.hash="rythme-2";}else{window.dispatchEvent(new HashChangeEvent("hashchange"));}setTimeout(function(){window.scrollTo(0,0);},30);},true);</script>
