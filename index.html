@@ -864,9 +864,9 @@ body.cyc-on .cyc-tabs{display:none}.cyc-tabs a{color:#111;text-decoration:none}.
 /* Page about (infos) */
 .inf{position:absolute;padding-bottom:90px}.inf-t{font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:20px;line-height:1.2;color:#111;margin:0 0 12px}.inf .ab2-p b{font-weight:600}
 .inf .ab2-p{font-family:var(--mono);font-size:12.5px;line-height:1.5;color:#111;text-align:justify;hyphens:auto;-webkit-hyphens:auto;margin:0 0 28px}.inf .ab2-p p{margin:0 0 .7em}
-.inf-rows{border-top:1px solid #111}.inf-r{border-bottom:1px solid #111}
+.inf-rows{border-top:1px solid #111}.inf-b .ab2-p{margin:0!important}.inf-b .of-ct{border:0;padding:0}.inf-r{border-bottom:1px solid #111}
 .inf-h{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;width:100%;padding:12px 0 10px;font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:20px;color:#111}
-.inf-h:hover{color:var(--cyc)}.inf-b{display:none;padding:0 0 14px;font-family:var(--mono);font-size:12.5px;line-height:1.5;color:#111}.inf-h[aria-expanded=true]+.inf-b{display:block}.inf-b p{margin:0 0 4px}.inf-b a{color:#111;text-decoration:none}.inf-b a:hover{color:var(--p-blue)}
+.inf-r:nth-child(1) .inf-h:hover{color:#111}.inf-r:nth-child(2) .inf-h:hover{color:var(--p-yellow)}.inf-r:nth-child(3) .inf-h:hover{color:var(--p-red)}.inf-r:nth-child(4) .inf-h:hover{color:var(--p-blue)}.inf-b{display:none;padding:0 0 14px;font-family:var(--mono);font-size:12.5px;line-height:1.5;color:#111}.inf-h[aria-expanded=true]+.inf-b{display:block}.inf-b p{margin:0 0 4px}.inf-b a{color:#111;text-decoration:none}.inf-b a:hover{color:var(--p-blue)}
 /* Services : bloc contact / rendez-vous */
 .inf-ct{margin-top:0;border-top:0!important;padding-top:0!important}.inf-ct .of-ct-h{font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:20px;line-height:1.2;padding:12px 0 10px;margin:0}
 .of-ct{border-top:1px solid #111;padding:14px 0 30px}.of-ct-h{font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:900;font-size:28px;line-height:1.1;margin:0 0 10px;color:#111}
@@ -883,6 +883,79 @@ body.sf-home .sfoot .sf-r a[href^="mailto"]{display:none}
 .icl-list{columns:2;column-gap:28px;align-self:start;font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;line-height:1.55}.icl-list a{display:block;color:#111;text-decoration:none;break-inside:avoid}.icl-list a:hover{color:var(--cyc)}
 .icl-pv{margin:0;height:100%;display:flex;justify-content:flex-end;align-items:flex-start;opacity:0;transition:opacity .25s}.icl-pv.on{opacity:1}.icl-pv img{max-width:100%;max-height:calc(100vh - 170px);width:auto;height:auto;object-fit:contain;display:block}
 @media (max-width:760px){.icl{position:static;display:block;margin-top:20px}.icl-pv{display:none}}
+/* Index mix (hybrides) */
+.imx{--edge:calc(max(16px,2.2vw) + 17.6px);position:fixed;left:var(--edge);right:var(--edge);top:calc(env(safe-area-inset-top,0px) + 92px);bottom:60px;display:grid;grid-template-columns:170px 1fr calc(48vw - var(--edge));z-index:5}
+.imx-l{display:flex;flex-direction:column;gap:22px}.imx-v,.imx-g{display:flex;flex-direction:column;gap:3px}
+.imx-v button,.imx-g button{all:unset;cursor:pointer;font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:#111;opacity:.45}.imx-v button[aria-current]{opacity:1;color:var(--p-red)}.imx-g button[aria-current],.imx-v button:hover,.imx-g button:hover{opacity:1}
+.imx-g button i{display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:7px;vertical-align:1px}
+.imx-list{align-self:start;padding-right:40px;font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;line-height:1.6;max-height:100%;overflow:auto;scrollbar-width:none}
+.imx-list a{display:flex;justify-content:space-between;gap:12px;color:#111;text-decoration:none;border-bottom:.5px solid #d9d5cd;padding:3px 0}.imx-list a:hover{color:var(--cyc)}.imx-empty{opacity:.4}
+.imx2 .imx-grp{margin-bottom:18px}.imx2 .imx-gh{display:flex;align-items:baseline;gap:12px;font-size:28px;border-bottom:1px solid #111;padding:0 0 4px;margin-bottom:4px;cursor:default}
+.imx2 .imx-gh .ov-thn b{display:inline-block;width:.66em;text-align:center}.imx2 .imx-gh{color:#111}.imx2 .imx-gl{color:#111;font-family:"Figtree","Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:17px;text-transform:none;letter-spacing:0}
+.aix{position:absolute;padding-bottom:90px}.aix .ov-thh{grid-template-columns:1.72em 1fr auto}.aix .ov-thl2{padding-left:calc(1.72 * 40px + 18px)}
+.aix .ab2-p,.aix .aix-p{font-family:var(--mono);font-size:12.5px;line-height:1.5;color:#111;text-align:justify;hyphens:auto;margin:0 0 6px}.aix .ab2-p p{margin:0 0 .7em}.aix .ab2-p b{font-weight:600}
+.aix .inf-ct{padding:0!important}
+.aix .ov-thl2 a.of-btn{display:inline-block;padding:10px 16px;border-bottom:0;font-size:15px}.aix .ov-thl2 a.of-btn2{padding:9px 15px;border:1px solid #111}.aix .ov-thl2 .of-ct-b{gap:10px}
+/* Series client : client a gauche, une photo a droite, clic = suite de la serie */
+.scl{--edge:calc(max(16px,2.2vw) + 17.6px);width:calc(100vw - 2*var(--edge));margin:-40px 0 0 calc(50% - 50vw + var(--edge))}
+.scl-s{display:grid;grid-template-columns:calc(52vw - var(--edge)) 1fr;min-height:calc(100vh - 140px);padding:0 0 40px;align-items:start}
+.scl-l{display:flex;flex-direction:column;gap:2px;font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:#111;position:sticky;top:96px}.scl-l b{font-weight:500}.scl-n{margin-top:10px;opacity:.5}
+.scl-f{margin:0}.scl-f img{display:block;width:100%;height:calc(100vh - 160px);object-fit:contain;object-position:left top;cursor:pointer}
+@media (max-width:760px){.scl-s{grid-template-columns:1fr;min-height:0;gap:10px}.scl-l{position:static}.scl-f img{height:auto}}
+/* Index plein ecran */
+body.v-ixfull{overflow:hidden}body.v-ixfull .sfoot{display:none}
+.ixf{--edge:calc(max(16px,2.2vw) + 17.6px);position:fixed;inset:0;display:grid;grid-template-columns:1fr 48vw;z-index:5;background:var(--paper)}
+.ixf-txt{padding:calc(env(safe-area-inset-top,0px) + 92px) 24px 30px var(--edge);display:grid;grid-template-columns:110px 150px 1fr;column-gap:20px;align-content:start;font-size:13px;letter-spacing:.04em;text-transform:uppercase;line-height:1.55;overflow:hidden}
+.ixf button{all:unset;cursor:pointer;display:block;color:#111}.ixf-txt [aria-current],.ixf-txt button:hover,.ixf-l a:hover{color:var(--cyc)!important}
+.ixf-l a{display:block;color:#111;text-decoration:none}.ixf-l em{font-style:normal;opacity:.4}
+.ixf-pv{margin:0;position:relative;height:100vh;overflow:hidden;background:#eee}.ixf-pv button{width:100%;height:100%;cursor:pointer}.ixf-pv img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .25s}
+.ixf-pv figcaption{position:absolute;left:14px;bottom:14px;font-size:12px;color:#fff;mix-blend-mode:difference;letter-spacing:.04em;text-transform:uppercase}.ixf-pv figcaption a{color:inherit;text-decoration:none}
+body.v-ixfull .top{z-index:50}body.v-ixfull .top a[data-nav="info"]{z-index:50;mix-blend-mode:normal;color:var(--cyc)!important}
+@media (max-width:760px){.ixf{position:static;display:block}.ixf-txt{grid-template-columns:1fr}.ixf-pv{height:70vh}body.v-ixfull{overflow:auto}}
+/* Index defilant */
+body.v-ixdef .sfoot{display:none}
+.ixd{--edge:calc(max(16px,2.2vw) + 17.6px);margin-top:calc(-1 * (env(safe-area-inset-top,0px) + 96px));width:100vw;margin-left:calc(50% - 50vw)}
+.ixd-r{display:grid;grid-template-columns:1fr 48vw;height:100vh;scroll-snap-align:start}
+.ixd-t{padding:calc(env(safe-area-inset-top,0px) + 92px) 24px 0 calc((100vw - 48vw) * .43);font-size:13px;letter-spacing:.04em;text-transform:uppercase;display:flex;gap:14px;align-items:baseline}
+.ixd-t a{color:#111;text-decoration:none}.ixd-t a:hover{color:var(--cyc)}.ixd-c{font-size:11px;opacity:.5}
+.ixd-f{margin:0;height:100vh;overflow:hidden;background:#eee}.ixd-f button{all:unset;display:block;width:100%;height:100%;cursor:pointer}.ixd-f img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .25s}
+html:has(body.v-ixdef){scroll-snap-type:y mandatory}
+body.v-ixdef .top{z-index:50}body.v-ixdef .top a[data-nav="info"]{z-index:50;mix-blend-mode:normal;color:var(--cyc)!important}
+@media (max-width:760px){.ixd-r{display:block;height:auto}.ixd-t{padding:20px 24px 10px}.ixd-f{height:80vh}html:has(body.v-ixdef){scroll-snap-type:none}}
+/* Index plein ecran 2 : typo du site, sans capitales, points discrets */
+.ixf2 .ixf-txt{text-transform:none;letter-spacing:0;font-size:13px;line-height:1.6;grid-template-columns:90px 170px 1fr}
+.ixf2 .ixf-txt,.ixf2 .ixf-txt button,.ixf2 .ixf-txt a{font-family:var(--mono)!important;font-weight:400!important;font-size:13px!important;line-height:1.6!important;text-transform:lowercase!important}
+.ixf2 .ixf-pv figcaption{text-transform:lowercase}
+.ixf2 .ixf-g button{display:flex;align-items:center;gap:8px}.ixf2 .ixf-g i{display:inline-block;width:6px;height:6px;border-radius:50%;opacity:0;transition:opacity .2s}.ixf2 .ixf-g button[aria-current] i,.ixf2 .ixf-g button:hover i{opacity:1}
+.ixf2 .ixf-txt [aria-current]{color:var(--cyc)!important;opacity:1!important;transition:color .6s ease}.ixf2 .ixf-txt button:hover,.ixf2 .ixf-l a:hover{color:#111!important}
+.ixf2 .ixf-g i{display:none!important}
+.ixf2 .ixf-v button,.ixf2 .ixf-g button,.ixf2 .ixf-l a{position:relative;padding-left:12px}
+.ixf2 .ixf-v [aria-current]::before,.ixf2 .ixf-g [aria-current]::before,.ixf2 .ixf-l [aria-current]::before{content:"";position:absolute;left:0;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--cyc);transition:background .6s ease}.ixf2 .ixf-v button:not([aria-current]),.ixf2 .ixf-g button:not([aria-current]),.ixf2 .ixf-l a:not([aria-current]){opacity:.45}.ixf2 .ixf-txt button:hover,.ixf2 .ixf-l a:hover{opacity:1}
+.ixf2 .ixf-pv figcaption{text-transform:none;letter-spacing:0;font-size:13px}
+/* Index clients v2 : liste fixe, photos pleine hauteur qui defilent */
+body.v-icl2{overflow:hidden}body.v-icl2 .sfoot{display:none}
+.icl2{--edge:calc(max(16px,2.2vw) + 17.6px);position:fixed;inset:0;display:grid;grid-template-columns:1fr 48vw;z-index:5;background:var(--paper)}
+.icl2-l{padding:calc(env(safe-area-inset-top,0px) + 92px) 24px 30px var(--edge);display:grid;grid-template-columns:150px 1fr;align-content:start}
+.icl2-l .icl-list{columns:1}
+.icl2-l .icl-list a[aria-current]{color:var(--cyc)}
+.icl2-r{height:100vh;overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none}.icl2-r::-webkit-scrollbar{display:none}
+.icl2-f{margin:0;height:100vh;position:relative;scroll-snap-align:start;background:#eee}.icl2-f button{all:unset;display:block;width:100%;height:100%;cursor:pointer}.icl2-f img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .25s}
+.icl2-f figcaption{position:absolute;left:14px;bottom:14px;font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;color:#fff;mix-blend-mode:difference}.icl2-f figcaption a{color:inherit;text-decoration:none}
+body.v-icl2 .top a[data-nav="info"]{mix-blend-mode:difference;color:#fff!important}
+@media (max-width:760px){.icl2{position:static;display:block}.icl2-r{height:auto;overflow:visible}.icl2-f{height:80vh}body.v-icl2{overflow:auto}}
+.ixf2 .ixf-v [aria-current]::before,.ixf2 .ixf-g [aria-current]::before{display:none}.ixf2 .ixf-v button,.ixf2 .ixf-g button{padding-left:0!important}
+
+.ixf2 .ixf-l [aria-current]::before{display:none}
+.ixf2 .ixf-txt [aria-current]{color:var(--cyc2,var(--p-red))!important}
+.ixf2 .ixf-v button,.ixf2 .ixf-g button,.ixf2 .ixf-l a{padding-left:12px!important}
+.ixf2 .ixf-txt .dot::after{content:"";position:absolute;left:0;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--cyc2,var(--p-red));transition:background .6s ease}
+/* Index plein ecran 2 (v3) : meme principe que l'original, typo du site, colonnes egales */
+.ixf3 .ixf-txt{grid-template-columns:auto auto auto;justify-content:start;column-gap:56px;text-transform:none;letter-spacing:0;font-family:var(--mono);font-size:13px;line-height:1.6}
+.ixf3 .ixf-txt [aria-current]{color:var(--abc,var(--p-red))!important;transition:none}
+.ixf3 .ixf-txt{padding-top:calc(env(safe-area-inset-top,0px) + max(16px,2.2vw));padding-left:calc(var(--edge) + 122px + 56px)}
+@media (max-width:760px){.ixf3 .ixf-txt{padding:calc(env(safe-area-inset-top,0px) + 92px) 24px 30px var(--edge);grid-template-columns:1fr}}
+.ixd-c,.scl-n{display:none!important}
+.ixf3 .ixf-pv figcaption{text-transform:none;letter-spacing:0;font-size:13px}
 .ic{position:fixed;left:52%;right:calc(max(16px,2.2vw) + 17.6px);top:calc(env(safe-area-inset-top,0px) + 110px);font-size:13px;line-height:1.5;color:#111;z-index:5}
 @media (max-width:760px){.ic{position:static;margin-top:20px}}
 /* Livre : couverture centrée et sans ombre tant que le livre est fermé */
@@ -963,6 +1036,38 @@ html[data-c="2"],html[data-c="2"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmln
 html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='18'%20height='18'%20viewBox='0%200%2018%2018'%3E%3Ccircle%20cx='9'%20cy='9'%20r='6.5'%20fill='%23111111'/%3E%3C/svg%3E") 9 9,default!important}
 /* Séries : légendes visibles seulement au survol de la photo */
 @media (hover:hover){.hstrip figcaption{opacity:0;transition:opacity .2s}.hstrip figure:hover figcaption{opacity:1}}
+/* photos affichees tout de suite : pas de fondu (sauf diaporama d accueil) */
+.ft img,.vav-pg img,.c-stage img,.hstrip.swap img,.gl-stage img,.pj-stage img,.fi-ph img,.ixf-pv img,.ixd-f img,.icl2-f img{transition:none!important}
+.lb-stage img{transition:transform .25s ease}
+.inf-t{display:flex;align-items:baseline;gap:18px}.inf-n{color:inherit;flex:none}.inf-n i{width:.28em;height:.28em}
+/* Index mix 3 : textes de l index a gauche, photo pleine hauteur a droite (comme Index plein ecran) */
+body.isv-m3 .isv-pv,body.isv-m4 .isv-pv{top:0;height:100vh;width:48vw;opacity:1!important;z-index:4;background:#eee}
+body.isv-m3 .isv-pv img,body.isv-m4 .isv-pv img{object-fit:cover;object-position:center}
+body.isv-m3 .isv-pv{left:auto;right:0}
+body.isv-m3 section[data-view="index-survol"] .ic{left:calc(max(16px,2.2vw) + 17.6px);right:calc(48vw + 56px)}
+/* Index mix 4 : textes de l index comme aujourd hui, photo pleine hauteur a gauche */
+body.isv-m4 .isv-pv{left:0;right:auto}
+body.isv-m3 .sfoot,body.isv-m4 .sfoot{display:none}
+body.isv-m3 .top,body.isv-m4 .top{z-index:50}
+body.isv-m3 .top a[data-nav="info"],body.isv-m4 .top a[data-nav="info"]{z-index:50;mix-blend-mode:normal;color:var(--cyc)!important}
+body.isv-m4 .top a:not([data-nav="info"]){z-index:50}
+@media (max-width:760px){body.isv-m3 .isv-pv,body.isv-m4 .isv-pv{display:none}body.isv-m3 section[data-view="index-survol"] .ic{left:auto;right:auto}}
+/* Index defilant : titre ecrit et place comme dans Index plein ecran 2 */
+.ixd-t{padding:calc(env(safe-area-inset-top,0px) + max(16px,2.2vw)) 24px 0 var(--ixdx,calc(var(--edge) + 420px));font-family:var(--mono);font-size:13px;line-height:1.6;letter-spacing:0;text-transform:none}
+@media (max-width:760px){.ixd-t{padding:20px 24px 10px}}
+body.pj-novb .pj-vb{display:none!important}
+body.sf-home .r-intro{display:none!important}
+@media (min-width:761px){section[data-view="rythme-2"] .wall{padding-inline:0;width:calc(100vw - 2 * (max(16px,2.2vw) + 17.6px));margin-left:calc(50% - 50vw + max(16px,2.2vw) + 17.6px)}}
+/* logo : noir par-dessus les photos, effet transparent seulement sur les zones foncees */
+body.logo-solid .top a.brand:not(.brand-dots):not(.brand-tint){mix-blend-mode:normal}
+body.logo-solid .top a.brand:not(.brand-dots) .b-logo{color:#111!important}
+/* Index plein ecran 2 : colonnes dans l ordre Commissions/Personal, puis Type/Theme/Subject, puis le reste */
+
+/* Index defilant : les deux premieres colonnes restent fixes */
+.ixd-nav{position:fixed;left:0;top:0;width:52vw;z-index:6;pointer-events:none;--edge:calc(max(16px,2.2vw) + 17.6px)}
+.ixd-nav .ixf-txt{pointer-events:none}.ixd-nav button{all:unset;cursor:pointer;display:block;color:#111;pointer-events:auto}
+.ixd-nav .ixf-txt button:hover{color:var(--abc,var(--p-red))!important}
+@media (max-width:760px){.ixd-nav{display:none}}
 </style>
 
 <header class="top">
@@ -981,27 +1086,23 @@ html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmln
   <a href="#rythme-2" data-nav="rythme-2">Rythme</a>
   <a href="#melissa-chay" data-nav="rythme-2b" onclick="window.__pjMode='rythme'">Rythme 2</a>
   <a href="#couverture" data-nav="couverture">Couverture</a>
-  <a href="#portfolio" data-nav="portfolio">Index</a>
   <a href="#index-court" data-nav="index-court">Index court</a>
-  <a href="#index-survol" data-nav="index-survol">Index survol</a>
-  <a href="#index-photos" data-nav="index-photos">Index photos</a>
   <a href="#index-texte" data-nav="index-texte">Index texte</a>
-  <a href="#about-2" data-nav="about-2">About 2</a>
-  <a href="#offres" data-nav="offres">Offres</a>
   <a href="#offres-mag" data-nav="offres-mag">Offres 2</a>
-  <a href="#about-3" data-nav="about-3">About 3</a>
-  <a href="#about-4" data-nav="about-4">About 4</a>
   <a href="#offres-mag" data-nav="offres-mag">About Offres</a>
   <a href="#infos" data-nav="infos">Infos</a>
-  <a href="#index-clients" data-nav="index-clients">Index clients</a>
+  <a href="#ix-full" data-nav="ix-full">Index plein écran</a>
+  <a href="#ix-full2" data-nav="ix-full2">Index plein écran 2</a>
+  <a href="#ix-defile" data-nav="ix-defile">Index défilant</a>
+  <a href="#index-survol~type" data-nav="ix-type">Index Type</a>
+  <a href="#index-mix3" data-nav="index-mix3">Index mix 3</a>
+  <a href="#about-ix" data-nav="about-ix">About index</a>
   <a href="#bandeau" data-nav="bandeau">Bandeau</a>
   <a href="#series-2" data-nav="series-2">Séries</a>
   <a href="#melissa-chay" data-nav="series-2b" onclick="window.__pjMode='serie'">Séries 2</a>
-  <a href="#series-3" data-nav="series-3">Séries + index</a>
   <a href="#series-4" data-nav="series-4">Séries + index jaune</a>
     <a href="#cadre-2" data-nav="cadre-2">Cadre 2</a>
   <a href="#cadre-3" data-nav="cadre-3">Cadre 3</a>
-  <a href="#galerie-2" data-nav="galerie-2">Sommaire</a>
   <a href="#galerie-2b" data-nav="galerie-2b">Sommaire 2</a>
   <a href="#livre" data-nav="livre">Livre</a>
   <a href="#portraits" data-nav="portraits">Portraits</a>
@@ -1042,6 +1143,13 @@ html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmln
   <section class="view" data-view="about-4"></section>
   <section class="view" data-view="infos"></section>
   <section class="view" data-view="index-clients"></section>
+  <section class="view" data-view="ix-full"></section>
+  <section class="view" data-view="ix-full2"></section>
+  <section class="view" data-view="ix-defile"></section>
+  <section class="view" data-view="index-mix"></section>
+  <section class="view" data-view="index-mix2"></section>
+  <section class="view" data-view="about-ix"></section>
+  <section class="view" data-view="series-client"></section>
   <section class="view" data-view="offres-mag"></section>
   <section class="view" data-view="offre-commande"></section>
   <section class="view" data-view="offre-marques"></section>
@@ -1150,7 +1258,7 @@ html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmln
 ,
     villa:{slug:'villa-ben-kamoun',short:'Villa Ben Kamoun',title:'Villa Ben Kamoun',year:'',cat:'places',credits:'',imgs:['villa-ben-kamoun/01','villa-ben-kamoun/02','villa-ben-kamoun/03','villa-ben-kamoun/04','villa-ben-kamoun/05','villa-ben-kamoun/06','villa-ben-kamoun/07','villa-ben-kamoun/08','villa-ben-kamoun/09','villa-ben-kamoun/10','villa-ben-kamoun/11','villa-ben-kamoun/12','villa-ben-kamoun/13','villa-ben-kamoun/14','villa-ben-kamoun/15','villa-ben-kamoun/16']}
   };
-  window.__cycPage=function(h){h=(h||'').split('~')[0];if(h==='index-court'||h==='index-survol')return 'index';if(h==='offres-mag'||h==='offre-commande'||h==='offre-marques')return 'services';if(h==='infos')return 'about';return null;};window.__cycLast='rythme-2';window.__abNext=function(h){var c=window.__cycPage(h);if(c)return [c,({about:'index-survol',index:'offres-mag',services:'infos'})[c]];return ['about','infos'];};
+  window.__cycPage=function(h){h=(h||'').split('~')[0];if(h==='index-court'||h==='index-survol'||h==='ix-full'||h==='ix-full2'||h==='ix-defile'||h==='index-mix3')return 'index';if(h==='offres-mag'||h==='offre-commande'||h==='offre-marques')return 'services';if(h==='infos')return 'about';return null;};window.__cycLast='rythme-2';window.__abNext=function(h){var c=window.__cycPage(h);if(c)return [c,({about:'ix-full2',index:'offres-mag',services:'infos'})[c]];return ['about','infos'];};
   window.__PO=['melissa','things','places','edito','villa'];
   window.__PTY={melissa:'personal',villa:'personal',edito:'commission',things:'commission',places:'commission'};
   window.__SJ=[['fashion','Fashion.'],['interiors','Architecture &amp; Interiors.'],['kids','Family &amp; Kids.'],['places','Places.'],['maternity','Maternity.'],['still','Still life.'],['hospitality','Hospitality &amp; Travel.']];
@@ -1186,7 +1294,7 @@ html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmln
     keys.forEach(function(k,i){var p=PATTERN[i%PATTERN.length];
       var f=document.createElement('figure');f.className='tile '+p[0]+' '+p[1];
       var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Agrandir la photo '+(i+1));
-      var im=document.createElement('img');im.src=src(k);im.alt=ALT[k]||'';im.loading='lazy';b.appendChild(im);
+      var im=document.createElement('img');im.src=src(k);im.alt=ALT[k]||'';im.loading='eager';b.appendChild(im);
       b.onclick=function(){onclick(i);};f.appendChild(b);
       var c=document.createElement('figcaption');c.innerHTML=caps?caps(i):(i+1)+'.';f.appendChild(c);w.appendChild(f);});
     return w;
@@ -1194,12 +1302,12 @@ html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmln
   // Sheet : planche contact
   function sheet(keys,onclick){var g=document.createElement('div');g.className='sheet';
     keys.forEach(function(k,i){var f=document.createElement('figure');var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Agrandir la photo '+(i+1));
-      var c=document.createElement('div');c.className='cell';var im=document.createElement('img');im.src=src(k);im.alt=ALT[k]||'';im.loading='lazy';c.appendChild(im);b.appendChild(c);b.onclick=function(){onclick(i);};
+      var c=document.createElement('div');c.className='cell';var im=document.createElement('img');im.src=src(k);im.alt=ALT[k]||'';im.loading='eager';c.appendChild(im);b.appendChild(c);b.onclick=function(){onclick(i);};
       f.appendChild(b);var cap=document.createElement('figcaption');cap.textContent=(i+1)+'.';f.appendChild(cap);g.appendChild(f);});return g;}
   // Défilé horizontal
   function strip(keys,onclick){var wrap=document.createElement('div');var g=document.createElement('div');g.className='strip';
     keys.forEach(function(k,i){var f=document.createElement('figure');var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Agrandir la photo '+(i+1));
-      var im=document.createElement('img');im.src=src(k);im.alt=ALT[k]||'';im.loading=i<3?'eager':'lazy';b.appendChild(im);b.onclick=function(){onclick(i);};f.appendChild(b);
+      var im=document.createElement('img');im.src=src(k);im.alt=ALT[k]||'';im.loading=i<3?'eager':'eager';b.appendChild(im);b.onclick=function(){onclick(i);};f.appendChild(b);
       var cap=document.createElement('figcaption');cap.textContent=(i+1)+'.';f.appendChild(cap);g.appendChild(f);});
     g.addEventListener('wheel',function(e){if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){var max=g.scrollWidth-g.clientWidth;if((e.deltaY>0&&g.scrollLeft<max-1)||(e.deltaY<0&&g.scrollLeft>0)){g.scrollLeft+=e.deltaY;e.preventDefault();}}},{passive:false});
     wrap.appendChild(g);var hnt=document.createElement('div');hnt.className='strip-hint';hnt.textContent='Faites défiler vers la droite →';wrap.appendChild(hnt);return wrap;}
@@ -1208,10 +1316,10 @@ html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmln
   // Feuilletage : un clic fait défiler la série sur place ; la légende ouvre le projet
   function ftile(pid,idx,cls){var p=P[pid],n=p.imgs.length,i=idx%n;
     var f=document.createElement('figure');f.className='ft '+(cls||'');
-    var b=document.createElement('button');b.type='button';var im=document.createElement('img');im.src=src(p.imgs[i]);im.alt=ALT[p.imgs[i]]||'';im.loading='lazy';b.appendChild(im);
+    var b=document.createElement('button');b.type='button';var im=document.createElement('img');im.src=src(p.imgs[i]);im.alt=ALT[p.imgs[i]]||'';im.loading='eager';b.appendChild(im);
     var cap=document.createElement('div');cap.className='cap';
     var a=document.createElement('a');a.href='#'+p.slug;var cnt=document.createElement('span');
-    function txt(){a.textContent=p.short+' ('+(i+1)+'/'+n+') \u2192';cnt.textContent='';}
+    function txt(){a.textContent=p.short;cnt.textContent='';}
     txt();b.setAttribute('aria-label','Photo suivante de la série '+p.short);
     b.onclick=function(){i=(i+1)%n;im.style.opacity=0;var nk=p.imgs[i];var pre=new Image();pre.onload=pre.onerror=function(){im.src=src(nk);im.alt=ALT[nk]||'';im.style.opacity=1;};pre.src=src(nk);txt();};
     cap.appendChild(a);cap.appendChild(cnt);f.appendChild(b);f.appendChild(cap);return f;}
@@ -1227,7 +1335,7 @@ html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmln
     var g=document.createElement('div');g.className='projects';
     Object.keys(P).forEach(function(id){var p=P[id];if(filter&&p.cat!==filter)return;
       var a=document.createElement('a');a.className='proj';a.href='#'+p.slug;
-      a.innerHTML='<img src="'+src(p.imgs[0])+'" alt="'+(ALT[p.imgs[0]]||'')+'" loading="lazy"><div class="t">'+p.title+'</div><div class="y">'+p.year+'</div>';
+      a.innerHTML='<img src="'+src(p.imgs[0])+'" alt="'+(ALT[p.imgs[0]]||'')+'" loading="eager"><div class="t">'+p.title+'</div><div class="y">'+p.year+'</div>';
       g.appendChild(a);});
     if(!g.children.length){g.innerHTML='<p style="color:var(--muted)">Les projets arrivent bientôt.</p>';}
     return g;
@@ -1271,7 +1379,8 @@ html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmln
     if(h==='diptyque'){h='series-2';}
     if(h==='cadre'){h='cadre-2';}if(h==='cadre-3'){h='cadre-2';window.__c2pure=1;}else if(h==='cadre-2'){window.__c2pure=0;}if(h!=='cadre-2'&&!Object.keys(P).some(function(k){return P[k].slug===h;}))window.__c2from=null;
     if(h==='latest'){h='rythme-2';}
-    if(['latest','portfolio','sur-mesure','a-propos','contact','prints','info','mur','bandeau','planche','diptyque','cadre','cadre-2','livre','portraits','offres','offres-mag','about-3','about-4','infos','index-clients','offre-commande','offre-marques','vis-a-vis','rythme-2','series-2','series-3','series-4','couverture','galerie','galerie-2','galerie-2b','galerie-3','chapitres','chapitre','contact-sheet','fiches','table-2','p-accueil','p-serie','p-index','index-court','index-survol','index-photos','index-texte','about-2','theme'].indexOf(h)>-1)v=h;
+    window.__isvM=0;if(h==='index-mix3'){h='index-survol';window.__isvM=3;}else if(h==='index-mix4'){h='index-survol';window.__isvM=4;}document.body.classList.toggle('isv-m3',window.__isvM===3);document.body.classList.toggle('isv-m4',window.__isvM===4);
+    if(['latest','portfolio','sur-mesure','a-propos','contact','prints','info','mur','bandeau','planche','diptyque','cadre','cadre-2','livre','portraits','offres','offres-mag','about-3','about-4','infos','index-clients','ix-full','ix-full2','ix-defile','index-mix','index-mix2','about-ix','series-client','offre-commande','offre-marques','vis-a-vis','rythme-2','series-2','series-3','series-4','couverture','galerie','galerie-2','galerie-2b','galerie-3','chapitres','chapitre','contact-sheet','fiches','table-2','p-accueil','p-serie','p-index','index-court','index-survol','index-photos','index-texte','about-2','theme'].indexOf(h)>-1)v=h;
     else if(CATS[h]){v='cat';cat=h;}
     else{Object.keys(P).forEach(function(id){if(P[id].slug===h){v='project';proj=P[id];}});}
     views.forEach(function(s){s.hidden=s.dataset.view!==v;});
@@ -1279,7 +1388,7 @@ html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmln
     [].forEach.call(document.querySelectorAll('[data-nav]'),function(a){var on=a.dataset.nav===v||(a.dataset.nav==='portfolio'&&(v==='cat'||v==='project'));a.toggleAttribute('aria-current',false);if(on)a.setAttribute('aria-current','page');});
     [].forEach.call(document.querySelectorAll('[data-cat]'),function(a){a.removeAttribute('aria-current');if((v==='portfolio'&&a.dataset.cat==='portfolio')||a.dataset.cat===cat)a.setAttribute('aria-current','page');});
     if(v!=='series-3'&&v!=='series-4')document.body.classList.remove('s3-min');document.body.classList.toggle('v-series',v==='diptyque'||v==='series-2'||v==='series-3'||v==='series-4'||v==='theme');
-    document.body.classList.toggle('v-cadre',v==='cadre');document.body.classList.toggle('v-parc',v.indexOf('p-')===0||v==='project');var fh=location.hash.slice(1);[].forEach.call(document.querySelectorAll('[data-pnav]'),function(a){a.toggleAttribute('aria-current',a.dataset.pnav===fh);});[].forEach.call(document.querySelectorAll('[data-snav]'),function(a){a.toggleAttribute('aria-current',a.dataset.snav===fh);});var SON=['index-court','index-survol','about-2','series-3','series-4','index-texte','info','theme','portraits','livre','galerie-2','galerie-2b'].indexOf(v)>-1;document.body.classList.toggle('stabs-on',SON);var abl=document.querySelector('.top a[data-nav="info"]');if(abl){var _c=window.__cycPage(fh);abl.textContent=window.__abNext(fh)[0];abl.setAttribute('aria-label',_c?'Page suivante':'about');}[].forEach.call(document.querySelectorAll('.stabs [data-s]'),function(a){a.toggleAttribute('aria-current',(a.dataset.s==='series'&&v==='project')||(a.dataset.s==='index'&&(v==='index-court'||v==='index-survol'||v==='series-3'||v==='series-4'||v==='theme'||v==='galerie-2'||v==='galerie-2b'))||(a.dataset.s==='portraits'&&(v==='portraits'||v==='livre'))||(a.dataset.s==='about'&&(v==='info'||v==='index-texte')));});document.body.classList.toggle('v-site',['rythme-2','couverture','portfolio','table-2','portraits','livre','info'].indexOf(v)>-1||v==='project');document.body.classList.toggle('v-nofoot',['index-clients','index-court','index-survol','about-2','about-3','about-4','infos','galerie-3','table-2','chapitres'].indexOf(v)>-1);document.body.classList.toggle('v-ixt',v==='index-texte');document.body.classList.toggle('v-project',v==='project');document.body.classList.toggle('v-ix2',v==='portfolio'||v==='index-photos'||v==='index-texte'||v==='offres-mag');
+    document.body.classList.toggle('v-cadre',v==='cadre');document.body.classList.toggle('v-parc',v.indexOf('p-')===0||v==='project');var fh=location.hash.slice(1);[].forEach.call(document.querySelectorAll('[data-pnav]'),function(a){a.toggleAttribute('aria-current',a.dataset.pnav===fh);});[].forEach.call(document.querySelectorAll('[data-snav]'),function(a){a.toggleAttribute('aria-current',a.dataset.snav===fh);});var SON=['index-court','index-survol','about-2','series-3','series-4','index-texte','info','theme','portraits','livre','galerie-2','galerie-2b'].indexOf(v)>-1;document.body.classList.toggle('stabs-on',SON);var abl=document.querySelector('.top a[data-nav="info"]');if(abl){var _c=window.__cycPage(fh);abl.textContent=window.__abNext(fh)[0];abl.setAttribute('aria-label',_c?'Page suivante':'about');}[].forEach.call(document.querySelectorAll('.stabs [data-s]'),function(a){a.toggleAttribute('aria-current',(a.dataset.s==='series'&&v==='project')||(a.dataset.s==='index'&&(v==='index-court'||v==='index-survol'||v==='series-3'||v==='series-4'||v==='theme'||v==='galerie-2'||v==='galerie-2b'))||(a.dataset.s==='portraits'&&(v==='portraits'||v==='livre'))||(a.dataset.s==='about'&&(v==='info'||v==='index-texte')));});document.body.classList.toggle('v-site',['rythme-2','couverture','portfolio','table-2','portraits','livre','info'].indexOf(v)>-1||v==='project');document.body.classList.toggle('v-ixfull',v==='ix-full'||v==='ix-full2');document.body.classList.toggle('v-ixdef',v==='ix-defile');document.body.classList.toggle('v-icl2',v==='index-clients');document.body.classList.toggle('v-nofoot',['ix-full2','ix-full','ix-defile','about-ix','index-clients','index-mix','index-mix2','index-court','index-survol','about-2','about-3','about-4','infos','galerie-3','table-2','chapitres'].indexOf(v)>-1);document.body.classList.toggle('v-ixt',v==='index-texte');document.body.classList.toggle('v-project',v==='project');document.body.classList.toggle('v-ix2',v==='portfolio'||v==='index-photos'||v==='index-texte'||v==='offres-mag');
     document.body.classList.toggle('v-galerie',v==='galerie');document.body.classList.toggle('v-g2',v==='galerie-2'||v==='galerie-2b'||v==='galerie-3');window.__g3on=(v==='galerie-2'||v==='galerie-2b'||v==='galerie-3');if(v!=='galerie')document.body.classList.remove('gl-menu-on');
     document.body.classList.toggle('v-couv',v==='couverture');window.__couv=null;
     document.body.classList.toggle('v-livre',v==='livre');
@@ -1294,7 +1403,7 @@ html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmln
       var oc=function(i){open(pm.imgs,i,pm.title);};s.appendChild(v==='bandeau'?strip(pm.imgs,oc):sheet(pm.imgs,oc));}
     if(v==='diptyque'){s.innerHTML='';var st=document.createElement('div');st.className='hstrip';
       window.__PO.slice().forEach(function(k){var pr=P[k];pr.imgs.forEach(function(id,n){
-        var f=document.createElement('figure');var im=document.createElement('img');im.src=src(id);im.alt=ALT[id]||'';im.loading=n<3?'eager':'lazy';
+        var f=document.createElement('figure');var im=document.createElement('img');im.src=src(id);im.alt=ALT[id]||'';im.loading=n<3?'eager':'eager';
         im.onclick=function(){location.hash='#'+pr.slug;};
         var c=document.createElement('figcaption');c.innerHTML='<a href="#'+pr.slug+'">'+pr.short+' ('+(n+1)+'/'+pr.imgs.length+')</a>';
         f.appendChild(im);f.appendChild(c);st.appendChild(f);});});
@@ -1328,7 +1437,7 @@ html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmln
     if(v==='offres'){var TR=[['Sur mesure','Plusieurs besoins, un seul regard.','Pour les jeunes marques : un appel ou un rendez-vous pour comprendre vos besoins, puis une production à taille humaine, des images en nombre et cohérentes.','#offre-marques',['things',0],'var(--p-yellow)'],
         ['Particuliers','Des photos de vous, sensibles et contrastées.','Pour les entrepreneurs, les artisans, les artistes, les familles : un portrait chez vous, dans votre lieu, et un petit livre numéroté à garder.','#portraits',['melissa',0],'var(--p-red)'],
         ['Commande','Photographe, sur commande.','Marques, magazines, agences, lieux : vous arrivez avec un brief, je le mets en images, dans le respect de votre direction artistique.','#offre-commande',['places',0],'var(--p-blue)']];
-      s.innerHTML='<div class="tri">'+TR.map(function(t,n){var id=P[t[4][0]]?P[t[4][0]].imgs[t[4][1]]:null;return '<a class="tri-c" href="'+t[3]+'"><div class="tri-img">'+(id?'<img src="'+src(id)+'" alt="'+(ALT[id]||'')+'" loading="lazy">':'')+'</div><div class="tri-h"><span class="ov-thn"><b>0</b><b>'+(n+1)+'</b><i style="background:'+t[5]+'"></i></span><span class="tri-t">'+t[0]+'.</span></div><div class="tri-l">'+t[1]+'</div><p>'+t[2]+'</p><span class="tri-more">Voir \u2192</span></a>';}).join('')+'</div>';}
+      s.innerHTML='<div class="tri">'+TR.map(function(t,n){var id=P[t[4][0]]?P[t[4][0]].imgs[t[4][1]]:null;return '<a class="tri-c" href="'+t[3]+'"><div class="tri-img">'+(id?'<img src="'+src(id)+'" alt="'+(ALT[id]||'')+'" loading="eager">':'')+'</div><div class="tri-h"><span class="ov-thn"><b>0</b><b>'+(n+1)+'</b><i style="background:'+t[5]+'"></i></span><span class="tri-t">'+t[0]+'.</span></div><div class="tri-l">'+t[1]+'</div><p>'+t[2]+'</p><span class="tri-more">Voir \u2192</span></a>';}).join('')+'</div>';}
     if(v==='offre-commande'||v==='offre-marques'){var OF={
         'offre-commande':['Photographe, sur commande.',['Marques, magazines, agences, architectes, hôtels, restaurants : vous arrivez avec un brief, je le mets en images. C’est le travail de photographe au sens simple, et c’est la base de mon métier.','Portrait, mode, nature morte, intérieur, lieu, voyage : dans l’index, vous trouvez les sujets sur lesquels j’ai déjà travaillé, rangés par thème, par type de projet et par sujet.','Je m’adapte à votre direction artistique, à votre calendrier et à l’usage des images, du site au print, en numérique ou en argentique.'],window.__PO.map(function(k){return [k,0];})],
         'offre-marques':['Plusieurs besoins, un seul regard.',['Pour les jeunes marques de mode, de produits ou de design qui ont besoin de beaucoup de visuels pour se lancer et grandir, sans le budget d’une grande production.','Tout commence par un appel ou un rendez-vous, pour comprendre vos besoins en images : ce que vous lancez, où les images seront vues, à quel rythme. On construit ensuite une offre à votre mesure, en budget comme en contenu.','Une production à taille humaine, avec une petite équipe aux savoir-faire complémentaires. Je viens de la mode et je fais plusieurs métiers à la fois : direction artistique, stylisme, décor et photographie. Le résultat : des images de qualité, en nombre et cohérentes, pour la campagne, les produits, les portraits et les réseaux sociaux.'],[['things',0],['edito',0],['things',2],['edito',1],['things',4],['edito',3]].filter(function(x){return P[x[0]]&&P[x[0]].imgs[x[1]];})]};
@@ -1339,7 +1448,7 @@ html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmln
       s.innerHTML='';
       var g=document.createElement('div');g.className='pt-grid';
       PT.forEach(function(x){var a=document.createElement('a');a.className='pt-item';a.href=x[3]||'#livre';
-        a.innerHTML='<div class="pt-cov">'+(x[2]?'<img src="'+src(x[2])+'" alt="'+(ALT[x[2]]||'')+'" loading="lazy">':'')+'</div><div class="pt-lab"><span>N\u00b0'+x[0]+'</span><span>'+x[1]+'</span></div>';
+        a.innerHTML='<div class="pt-cov">'+(x[2]?'<img src="'+src(x[2])+'" alt="'+(ALT[x[2]]||'')+'" loading="eager">':'')+'</div><div class="pt-lab"><span>N\u00b0'+x[0]+'</span><span>'+x[1]+'</span></div>';
         if(x[2]&&COLS[x[2]]){var cg=COLS[x[2]],R=0,G=0,B=0,n=0;for(var yy=4;yy<8;yy++)for(var xx=3;xx<9;xx++){var o=(yy*12+xx)*6;R+=parseInt(cg.substr(o,2),16);G+=parseInt(cg.substr(o+2,2),16);B+=parseInt(cg.substr(o+4,2),16);n++;}
 }
         (function(lab,key){var P3={jaune:[255,245,110],rouge:[224,38,43],bleu:[18,56,255]},V={jaune:'var(--p-yellow)',rouge:'var(--ink)',bleu:'var(--p-blue)'};
@@ -1387,7 +1496,7 @@ html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmln
       var CH=[['melissa','02','Melissa chez elle, à L’Estaque. La maison d’Axel, ses courbes, ses objets, et elle au milieu.'],['things','03','Des objets posés, déplacés, regardés longtemps. La forme d’abord, la matière ensuite.'],['places','04','Un lieu avant qu’on y entre. La lumière qui tombe, ce qu’elle laisse voir.'],['edito','05','Des personnes, chez elles ou en studio. Entre pose et naturel.']];if(v==='chapitre')CH=CH.slice(0,1);
       CH.forEach(function(c,ci){var pk=c[0],pr=P[pk],im=pr.imgs,sec=document.createElement('section');sec.className='ch-sec';sec.style.setProperty('--dotc',DOT[ci%3]);
         sec.innerHTML='<div class="ch-head"><div class="ch-no">'+c[1]+'<i style="background:'+DOT[ci%3]+'"></i></div><div class="ch-t"><b>'+pr.short+'</b>'+(CATS[pr.cat]||'')+'</div><div class="ch-m">'+pr.year+'<br>'+pr.credits+'</div></div>';
-        var k=0;function fig(j,cap){var id=im[j%im.length];return '<figure class="ch-tex"><img src="'+src(id)+'" alt="'+(ALT[id]||'')+'" loading="lazy" data-i="'+(j%im.length)+'">'+(cap?'<figcaption>'+cap+'</figcaption>':'')+'</figure>';}
+        var k=0;function fig(j,cap){var id=im[j%im.length];return '<figure class="ch-tex"><img src="'+src(id)+'" alt="'+(ALT[id]||'')+'" loading="eager" data-i="'+(j%im.length)+'">'+(cap?'<figcaption>'+cap+'</figcaption>':'')+'</figure>';}
         var pat=['full','duo','side','solo','duo'];var rows='';var used=0,pi=0;
         while(used<im.length){var t=pat[pi%pat.length];pi++;
           if(t==='full'){rows+='<div class="ch-row ch-full">'+fig(used,'')+'</div>';used+=1;}
@@ -1402,7 +1511,7 @@ html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmln
       window.__PO.slice().forEach(function(pk){var pr=P[pk],im=pr.imgs;roll++;
         for(var a=0;a<im.length;a+=6){var st=document.createElement('div');st.className='cs-strip';st.innerHTML='<span class="cs-lab">'+pr.short+' · rouleau '+roll+'</span>';
           for(var b=a;b<Math.min(a+6,im.length);b++){(function(b){var id=im[b],keep=(b%4===0)||(b===im.length-1),cross=(b%5===3);
-            var f=document.createElement('div');f.className='cs-f';f.innerHTML='<button type="button" aria-label="Agrandir"><img src="'+src(id)+'" alt="'+(ALT[id]||'')+'" loading="lazy"></button><span class="cs-n">'+(b+1)+'A ▸</span>'+(keep?ring(b+roll*3):'')+(cross?'<svg class="cs-x" viewBox="0 0 14 14"><path d="M2 2L12 12M12 2L2 12"/></svg>':'');
+            var f=document.createElement('div');f.className='cs-f';f.innerHTML='<button type="button" aria-label="Agrandir"><img src="'+src(id)+'" alt="'+(ALT[id]||'')+'" loading="eager"></button><span class="cs-n">'+(b+1)+'A ▸</span>'+(keep?ring(b+roll*3):'')+(cross?'<svg class="cs-x" viewBox="0 0 14 14"><path d="M2 2L12 12M12 2L2 12"/></svg>':'');
             f.querySelector('button').onclick=function(){open(im,b,pr.title);};st.appendChild(f);})(b);}
           wrap.appendChild(st);}});
       wrap.insertAdjacentHTML('beforeend','<div class="cs-note"><span>image retenue</span><em style="font-style:normal;opacity:.7">Cliquer sur une vue pour l’agrandir.</em></div>');
@@ -1412,7 +1521,7 @@ html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmln
       var g=document.createElement('div');g.className='fi-grid';
       FI.forEach(function(x,n){var pr=P[x[0]],im=pr.imgs,at=0,c=document.createElement('article');c.className='fi-card';
         c.innerHTML='<span class="fi-tape l" style="background:'+TP[n%3]+'"></span><span class="fi-tape r" style="background:'+TP[(n+1)%3]+'"></span>'+
-          '<div class="fi-ph"><button type="button" aria-label="Photo suivante"><img src="'+src(im[0])+'" alt="'+(ALT[im[0]]||'')+'" loading="lazy"></button></div>'+
+          '<div class="fi-ph"><button type="button" aria-label="Photo suivante"><img src="'+src(im[0])+'" alt="'+(ALT[im[0]]||'')+'" loading="eager"></button></div>'+
           '<div class="fi-no"><b>N°'+x[1]+'</b><span>'+(CATS[pr.cat]||'')+'</span></div>'+
           '<dl class="fi-dl"><dt>Série</dt><dd>'+pr.short+'</dd><dt>Lieu</dt><dd>'+x[2]+'</dd><dt>Date</dt><dd>'+pr.year+'</dd><dt>Matière</dt><dd>'+x[3]+'</dd><dt>Sujet</dt><dd>'+x[4]+'</dd><dt>Crédits</dt><dd>'+pr.credits+'</dd></dl>'+
           '<div class="fi-more"><span class="fi-c">1 / '+im.length+'</span><a href="#'+pr.slug+'">Voir la série →</a></div>';
@@ -1498,18 +1607,68 @@ html[data-c="3"],html[data-c="3"] *{cursor:url("data:image/svg+xml,%3Csvg%20xmln
         ['Particuliers','var(--p-blue)','Des photos de vous, sensibles et contrastées.','Pour les entrepreneurs, les artisans, les artistes, les familles : un portrait chez vous, dans votre lieu, et un petit livre numéroté.','#portraits']];
       s.innerHTML='<div class="ic ab2 ab3"><div class="ab2-p"><p>Photographe et visual director, j’ai grandi entre le nord et le sud de la France. J’ai étudié et travaillé à Paris, puis à Bruxelles, avant de m’installer à Marseille. Je travaille sur des projets éditoriaux, commerciaux et personnels, autour de la mode, du portrait, du design et de l’architecture. Mon regard s’est forgé par mon métier de designer de mode.</p><p>Je photographie des personnes, des lieux et des objets, et souvent les trois ensemble, entre instinct et mise en scène. En numérique et en argentique.</p><p>Je travaille pour des marques, des lieux, des magazines et des particuliers. J’aime arriver chez les gens, regarder ce qu’ils ont déjà autour d’eux, les couleurs, les objets, la lumière de la pièce, et construire l’image à partir de ça plutôt que d’apporter un décor tout fait.</p><p>Mon passé dans la mode me donne le goût du détail : une matière, un pli, une couleur qui répond à une autre. Avec Primaire, je photographie des familles, des femmes enceintes et des enfants chez eux, comme pour un magazine, avec un livre à la fin pour garder ces images.</p></div><div class="ab3-h">Travailler ensemble.</div>'+OF3.map(function(o,n){return '<div class="ov-th"><button type="button" class="ov-thh" aria-expanded="false"><span class="ov-thn"><b>0</b><b>'+(n+1)+'</b><i style="background:'+o[1]+'"></i></span><span class="ov-thl">'+o[0]+'.</span><span class="ov-thc">+</span></button><div class="ov-thl2"><p class="ab3-l">'+o[2]+'</p><p>'+o[3]+'</p><a class="ab3-go" href="'+o[4]+'">Voir \u2192</a></div></div>';}).join('')+'<div class="ab2-p ab3-cl"><b>Clients.</b>Les Airelles, Netflix, American Vintage, Archik, Bernard Orcel, Le Tanneur, Fer à Cheval, Valentine Witmeur, Rhodee<p class="ab2-ex">Expositions : <i>L’(Œil) Objectif</i>, Musée Cantini, Marseille, 2024 · <i>Topless</i>, Archik, 2024</p><p class="ab2-ct"><a href="mailto:contact@manondelaune.com">contact@manondelaune.com</a> · <a href="https://instagram.com/primaire___" target="_blank" rel="noopener">@primaire___</a> · Marseille</p></div></div>';
       [].forEach.call(s.querySelectorAll('.ov-thh'),function(h){h.onclick=function(){var o=h.getAttribute('aria-expanded')==='true';h.setAttribute('aria-expanded',o?'false':'true');h.querySelector('.ov-thc').textContent=o?'+':'\u2212';};});}
-        if(v==='index-clients'){var CM=PO.filter(function(k){return window.__PTY[k]==='commission';}),PE=PO.filter(function(k){return window.__PTY[k]==='personal';});
-      var CL=['Les Airelles','Netflix','American Vintage','Archik','Bernard Orcel','Le Tanneur','Fer à Cheval','Valentine Witmeur','Rhodee'].map(function(c,n){return [c,CM[n%CM.length],n];});
-      var IXM='commission';s.innerHTML='<div class="icl"><nav class="icl-v"><button type="button" data-m="commission" aria-current="true">Commissions</button><button type="button" data-m="personal">Personal</button></nav><div class="icl-list"></div><figure class="icl-pv"><img alt=""></figure></div>';
-      var L=s.querySelector('.icl-list'),im=s.querySelector('.icl-pv img'),pv=s.querySelector('.icl-pv');
-      var show=function(k,j){var pr=P[k];if(!pr)return;var id=pr.imgs[j%pr.imgs.length];im.src=src(id);im.alt=ALT[id]||pr.title;pv.classList.add('on');};
-      var draw=function(){var items=IXM==='commission'?CL.map(function(c){return [c[0],c[1],c[2]];}):PE.map(function(k,n){return [P[k].short,k,0];});
-        L.innerHTML=items.map(function(it){return '<a href="#'+P[it[1]].slug+'" data-k="'+it[1]+'" data-j="'+it[2]+'">'+it[0]+'</a>';}).join('');
-        [].forEach.call(L.querySelectorAll('a'),function(a){a.onmouseenter=function(){show(a.dataset.k,+a.dataset.j);};});
-        var f=L.querySelector('a');if(f)show(f.dataset.k,+f.dataset.j);
-        [].forEach.call(s.querySelectorAll('.icl-v button'),function(b){b.toggleAttribute('aria-current',b.dataset.m===IXM);});};
-      [].forEach.call(s.querySelectorAll('.icl-v button'),function(b){b.onclick=function(){IXM=b.dataset.m;draw();};});draw();}
-    if(v==='infos'){s.innerHTML='<div class="ic inf"><h2 class="inf-t">Qui se cache derrière primaire\u00a0?</h2><div class="ab2-p"><p><b>Manon Delaune</b>, photographe et visual director pluridisciplinaire, issue du design de mode. Elle a grandi dans le Nord, vécu à Paris, Londres et Bruxelles, et s’est installée à Marseille en 2015. Elle travaille sur des projets éditoriaux, commerciaux et personnels, autour de la mode, du portrait, du design et de l’architecture.</p><p>Elle photographie des personnes, des lieux et des objets, et souvent les trois ensemble, entre instinct et mise en scène. En numérique et en argentique.</p><p>Elle travaille pour des marques, des lieux, des magazines et des particuliers. Elle aime arriver chez les gens, regarder ce qu’ils ont déjà autour d’eux, les couleurs, les objets, la lumière de la pièce, et construire l’image à partir de ça plutôt que d’apporter un décor tout fait.</p><p>Son passé dans la mode lui donne le goût du détail : une matière, un pli, une couleur qui répond à une autre. Avec Primaire, elle photographie des familles, des femmes enceintes et des enfants chez eux, comme pour un magazine, avec un livre à la fin pour garder ces images.</p></div><div class="inf-rows"><div class="inf-r"><button type="button" class="inf-h" aria-expanded="false"><span>Clients.</span><span class="inf-pm">+</span></button><div class="inf-b"><p>Les Airelles, Netflix, American Vintage, Archik, Bernard Orcel, Le Tanneur, Fer à Cheval, Valentine Witmeur, Rhodee</p></div></div><div class="inf-r"><button type="button" class="inf-h" aria-expanded="false"><span>Expositions.</span><span class="inf-pm">+</span></button><div class="inf-b"><p><i>L’(Œil) Objectif</i>, Musée Cantini, Marseille, 2024</p><p><i>Topless</i>, Archik, 2024</p></div></div></div><div class="of-ct inf-ct"><div class="of-ct-h">Un projet\u00a0?</div><p>Vous êtes une marque, un lieu, un magazine ou un particulier, et vous avez une idée en tête\u00a0: une campagne, des images pour lancer une collection, des portraits de votre équipe\u2026 Parlons-en.</p><p>Réservez un café ou un appel, ou écrivez-moi directement.</p><div class="of-ct-b"><a class="of-btn" href="https://calendly.com/contact-manondelaune/on-en-parle-cafe-ou-appel" target="_blank" rel="noopener">Prendre rendez-vous \u2192</a><a class="of-btn of-btn2" href="mailto:contact@manondelaune.com?subject=Un%20projet">Écrire \u2192</a></div><p class="of-mail">contact@manondelaune.com</p></div></div>';[].forEach.call(s.querySelectorAll('.inf-h'),function(h){h.onclick=function(){var o=h.getAttribute('aria-expanded')==='true';h.setAttribute('aria-expanded',o?'false':'true');h.querySelector('.inf-pm').textContent=o?'+':'\u2212';};});}
+        if(v==='index-mix'||v==='index-mix2'){var M2=v==='index-mix2',MV='type',MG=0;
+      var groups=function(){if(MV==='sujet')return window.__sjGroups();if(MV==='theme')return [['people','01'],['things','02'],['places','03']].map(function(g){return {no:g[1],lab:TL[g[0]],dot:TC[g[0]],ks:window.__byYear(PO.filter(function(k){return (PT[k]||[]).indexOf(g[0])>-1;})),th:g[0]};});
+        return [['commission','Commissions.'],['personal','Personal.']].map(function(t,n){return {no:'0'+(n+1),lab:t[1],dot:['var(--p-yellow)','var(--p-red)'][n],ks:window.__byYear(PO.filter(function(k){return window.__PTY[k]===t[0];})),th:''};});};
+      s.innerHTML='<div class="imx'+(M2?' imx2':'')+'"><div class="imx-l"><nav class="imx-v"><button data-m="type">Type</button><button data-m="theme">Theme</button><button data-m="sujet">Subject</button></nav><div class="imx-g"></div></div><div class="imx-list"></div><figure class="icl-pv imx-pv"><img alt=""></figure></div>';
+      var G=s.querySelector('.imx-g'),Ls=s.querySelector('.imx-list'),pim=s.querySelector('.imx-pv img'),ppv=s.querySelector('.imx-pv');
+      var show=function(k){var pr=P[k];if(!pr)return;pim.src=src(pr.imgs[0]);pim.alt=pr.title;ppv.classList.add('on');};
+      var link=function(k,g){var pr=P[k];return '<a href="#'+pr.slug+(g.th?'~'+g.th:'')+'" data-k="'+k+'"><span>'+pr.short+'</span><span>'+((pr.year||'').match(/\d{4}/)||[''])[0]+'</span></a>';};
+      var draw=function(){var gs=groups();[].forEach.call(s.querySelectorAll('.imx-v button'),function(b){b.toggleAttribute('aria-current',b.dataset.m===MV);});
+        if(M2){G.innerHTML='';Ls.innerHTML=gs.map(function(g){return '<div class="imx-grp"><div class="imx-gh" data-k="'+(g.ks[0]||'')+'"><span class="ov-thn">'+g.no.split('').map(function(d){return '<b>'+d+'</b>';}).join('')+'<i style="background:'+g.dot+'"></i></span><span class="imx-gl">'+g.lab+'</span></div>'+g.ks.map(function(k){return link(k,g);}).join('')+'</div>';}).join('');}
+        else{if(MG>=gs.length)MG=0;G.innerHTML=gs.map(function(g,n){return '<button data-g="'+n+'"'+(n===MG?' aria-current="true"':'')+'><i style="background:'+g.dot+'"></i>'+g.lab.replace(/\.$/,'')+'</button>';}).join('');
+          var g=gs[MG];Ls.innerHTML=g.ks.length?g.ks.map(function(k){return link(k,g);}).join(''):'<span class="imx-empty">Bientôt.</span>';
+          [].forEach.call(G.querySelectorAll('button'),function(b){b.onclick=function(){MG=+b.dataset.g;draw();};});}
+        [].forEach.call(s.querySelectorAll('[data-k]'),function(a){a.onmouseenter=function(){if(a.dataset.k)show(a.dataset.k);};});
+        var f=s.querySelector('.imx-list a');if(f)show(f.dataset.k);};
+      [].forEach.call(s.querySelectorAll('.imx-v button'),function(b){b.onclick=function(){MV=b.dataset.m;MG=0;draw();};});draw();}
+    if(v==='ix-defile'){var CLN=['Les Airelles','Netflix','American Vintage','Archik','Bernard Orcel','Le Tanneur','Fer à Cheval','Valentine Witmeur','Rhodee'];
+      var CM=PO.filter(function(k){return window.__PTY[k]==='commission';}),PE=PO.filter(function(k){return window.__PTY[k]==='personal';});
+      var rows=CM.map(function(k,i){return [CLN[i]||P[k].short,k];}).concat(PE.map(function(k){return [P[k].short,k];}));var DP=window.__ixdPick||null;window.__ixdPick=null;if(DP&&DP.rows&&DP.rows.length)rows=DP.rows;
+      s.innerHTML='<div class="ixd"'+(window.__ixdX?' style="--ixdx:'+window.__ixdX+'px"':'')+'>'+rows.map(function(r,n){var pr=P[r[1]];return '<section class="ixd-r"><div class="ixd-t"><a href="#'+pr.slug+'" data-lab="'+r[0].replace(/"/g,'&quot;')+'">'+r[0]+'</a><span class="ixd-c">1/'+pr.imgs.length+'</span></div><figure class="ixd-f"><button type="button" data-k="'+r[1]+'" data-j="0" aria-label="Photo suivante de la série"><img src="'+src(pr.imgs[0])+'" alt="'+(ALT[pr.imgs[0]]||pr.title)+'" loading="'+(n<2?'eager':'eager')+'"></button></figure></section>';}).join('')+'</div>';
+      [].forEach.call(s.querySelectorAll('.ixd-f button'),function(b){b.onclick=function(){var pr=P[b.dataset.k],j=(+b.dataset.j+1)%pr.imgs.length;b.dataset.j=j;var im=b.querySelector('img'),id=pr.imgs[j];im.style.opacity=0;var pre=new Image();pre.onload=pre.onerror=function(){im.src=src(id);im.style.opacity=1;};pre.src=src(id);b.closest('.ixd-r').querySelector('.ixd-c').textContent=(j+1)+'/'+pr.imgs.length;};});
+      var NM=(DP&&DP.m)||'type',NG=DP?DP.g:-1,GL=(DP&&DP.gl)||['Commissions','Personal'];
+      var nv=document.createElement('div');nv.className='ixd-nav ixf3';nv.innerHTML='<div class="ixf-txt"><nav class="ixf-v">'+[['type','Type'],['theme','Theme'],['sujet','Subject']].map(function(m){return '<button type="button" data-m="'+m[0]+'"'+(m[0]===NM?' aria-current':'')+'>'+m[1]+'</button>';}).join('')+'</nav><nav class="ixf-g">'+GL.map(function(l,n){return '<button type="button" data-g="'+n+'"'+(n===NG?' aria-current':'')+'>'+l+'</button>';}).join('')+'</nav><div class="ixf-l"></div></div>';s.appendChild(nv);var px=Math.round(nv.querySelector('.ixf-l').getBoundingClientRect().left);if(px>0){s.querySelector('.ixd').style.setProperty('--ixdx',px+'px');window.__ixdX=px;}
+      var IG=function(m){if(m==='type')return [['Commissions','commission'],['Personal','personal']].map(function(t){var ks=PO.filter(function(k){return window.__PTY[k]===t[1];});return {lab:t[0],items:t[1]==='commission'?CLN.map(function(c,i){return [c,ks[i%ks.length]];}):ks.map(function(k){return [P[k].short,k];})};});
+        if(m==='theme')return ['people','things','places'].map(function(t){return {lab:TL[t].replace('.',''),items:window.__byYear(PO.filter(function(k){return (PT[k]||[]).indexOf(t)>-1;})).map(function(k){return [P[k].short,k];})};});
+        return window.__sjGroups().map(function(g){return {lab:g.lab.replace(/\.$/,'').replace('&amp;','&'),items:g.ks.map(function(k){return [P[k].short,k];})};});};
+      var GO=function(m,g){var gs=IG(m);if(g>=gs.length)g=0;var it=gs[g].items;if(!it.length)return;window.__ixdPick={rows:it,lab:it[0][0],m:m,g:g,gl:gs.map(function(x){return x.lab;})};window.__render();};
+      [].forEach.call(nv.querySelectorAll('.ixf-v button'),function(b){b.onclick=function(){GO(b.dataset.m,0);};});
+      [].forEach.call(nv.querySelectorAll('.ixf-g button'),function(b){b.onclick=function(){GO(NM,+b.dataset.g);};});
+      if(DP){var tg=[].filter.call(s.querySelectorAll('.ixd-t a[data-lab]'),function(a){return a.dataset.lab===DP.lab;})[0];if(tg){var sec=tg.closest('.ixd-r');var go=function(){document.documentElement.style.scrollSnapType='none';sec.scrollIntoView({block:'start'});document.documentElement.style.scrollSnapType='';};go();setTimeout(go,60);}}}
+    if(v==='ix-full'||v==='ix-full2'){var FM='type',FG=0,FK=null,FJ=0,F2=v==='ix-full2',PK=window.__ixfPick||null,FD=['var(--p-yellow)','var(--p-red)','var(--p-blue)','#111'];
+      var CLN=['Les Airelles','Netflix','American Vintage','Archik','Bernard Orcel','Le Tanneur','Fer à Cheval','Valentine Witmeur','Rhodee'];
+      var groups=function(m){if(m==='type')return [['Commissions','commission'],['Personal','personal']].map(function(t){var ks=PO.filter(function(k){return window.__PTY[k]===t[1];});return {lab:t[0],items:t[1]==='commission'?CLN.map(function(c,i){return [c,ks[i%ks.length]];}):ks.map(function(k){return [P[k].short,k];})};});
+        if(m==='theme')return ['people','things','places'].map(function(t){return {lab:TL[t].replace('.',''),items:window.__byYear(PO.filter(function(k){return (PT[k]||[]).indexOf(t)>-1;})).map(function(k){return [P[k].short,k];})};});
+        return window.__sjGroups().map(function(g){return {lab:g.lab.replace(/\.$/,'').replace('&amp;','&'),items:g.ks.map(function(k){return [P[k].short,k];})};});};
+      s.innerHTML='<div class="ixf'+(F2?' ixf3':'')+'"><div class="ixf-txt"><nav class="ixf-v"><button data-m="type">Type</button><button data-m="theme">Theme</button><button data-m="sujet">Subject</button></nav><nav class="ixf-g"></nav><div class="ixf-l"></div></div><figure class="ixf-pv"><button type="button" aria-label="Photo suivante de la série"><img alt=""></button><figcaption></figcaption></figure></div>';
+      var G=s.querySelector('.ixf-g'),Lst=s.querySelector('.ixf-l'),im=s.querySelector('.ixf-pv img'),cap=s.querySelector('.ixf-pv figcaption');
+      var show=function(k,j){var pr=P[k];if(!pr)return;FK=k;FJ=(j||0)%pr.imgs.length;var id=pr.imgs[FJ];im.style.opacity=0;var pre=new Image();pre.onload=pre.onerror=function(){im.src=src(id);im.alt=ALT[id]||pr.title;im.style.opacity=1;};pre.src=src(id);cap.innerHTML='<a href="#'+pr.slug+'">'+pr.short+'</a>';};
+      s.querySelector('.ixf-pv button').onclick=function(){if(FK)show(FK,FJ+1);};
+      var FL='v',dot=function(){return;[].forEach.call(s.querySelectorAll('.ixf-txt .dot'),function(x){x.classList.remove('dot');});var sel={v:'.ixf-v [aria-current]',g:'.ixf-g [aria-current]',l:'.ixf-l [aria-current]'}[FL];var e=s.querySelector(sel);if(e)e.classList.add('dot');};
+      var ST=window.__ixfState||null;window.__ixfState=null;if(ST){FM=ST.m||'type';FG=ST.g||0;FL='g';}window.__ixfPick=null;if(PK){groups('type').forEach(function(g,n){if(g.items.some(function(it){return it[0]===PK;}))FG=n;});FL='l';}
+      var draw=function(){var gs=groups(FM);if(FG>=gs.length)FG=0;var SEL=0;if(PK){gs[FG].items.forEach(function(it,n){if(it[0]===PK)SEL=n;});PK=null;}[].forEach.call(s.querySelectorAll('.ixf-v button'),function(b){b.toggleAttribute('aria-current',b.dataset.m===FM);});
+        G.innerHTML=gs.map(function(g,n){return '<button data-g="'+n+'"'+(n===FG?' aria-current':'')+'>'+g.lab+'</button>';}).join('');
+        Lst.innerHTML=gs[FG].items.map(function(it,n){return '<a href="#'+(F2?'ix-defile':P[it[1]].slug)+'" data-n="'+n+'" data-k="'+it[1]+'"'+(n===SEL?' aria-current':'')+'>'+it[0]+'</a>';}).join('')||'<em>—</em>';
+        [].forEach.call(G.querySelectorAll('button'),function(b){b.onclick=function(){FG=+b.dataset.g;FL='g';draw();};});
+        [].forEach.call(Lst.querySelectorAll('a'),function(a){a.onmouseenter=function(){[].forEach.call(Lst.querySelectorAll('a'),function(x){x.toggleAttribute('aria-current',x===a);});show(a.dataset.k,0);FL='l';dot();};if(F2)a.onclick=function(){window.__ixdX=Math.round(a.getBoundingClientRect().left);window.__ixdPick={rows:gs[FG].items,lab:gs[FG].items[+a.dataset.n][0],m:FM,g:FG,gl:gs.map(function(x){return x.lab;})};};});
+        var f=Lst.querySelector('a[aria-current]')||Lst.querySelector('a');if(f)show(f.dataset.k,0);if(F2&&f)window.__ixdX=Math.round(f.getBoundingClientRect().left);dot();};
+      [].forEach.call(s.querySelectorAll('.ixf-v button'),function(b){b.onclick=function(){FM=b.dataset.m;FG=0;FL='v';draw();};});draw();}
+    if(v==='index-clients'){var CM=PO.filter(function(k){return window.__PTY[k]==='commission';}),PE=PO.filter(function(k){return window.__PTY[k]==='personal';});
+      var CLN=['Les Airelles','Netflix','American Vintage','Archik','Bernard Orcel','Le Tanneur','Fer à Cheval','Valentine Witmeur','Rhodee'];
+      var IXM='commission';
+      var draw=function(){var items=IXM==='commission'?CLN.map(function(c,n){return [c,CM[n%CM.length],n];}):PE.map(function(k){return [P[k].short,k,0];});
+        s.innerHTML='<div class="icl2"><div class="icl2-l"><nav class="icl-v"><button type="button" data-m="commission">Commissions</button><button type="button" data-m="personal">Personal</button></nav><div class="icl-list">'+items.map(function(it,n){return '<a href="#icl-'+n+'" data-n="'+n+'">'+it[0]+'</a>';}).join('')+'</div></div><div class="icl2-r">'+items.map(function(it,n){var pr=P[it[1]],j=it[2]%pr.imgs.length;return '<figure class="icl2-f" id="icl-'+n+'" data-n="'+n+'"><button type="button" data-k="'+it[1]+'" data-j="'+j+'" aria-label="Photo suivante de la série"><img src="'+src(pr.imgs[j])+'" alt="'+(ALT[pr.imgs[j]]||pr.title)+'" loading="'+(n<2?'eager':'eager')+'"></button><figcaption><a href="#'+pr.slug+'">'+it[0]+'</a> <span>'+(j+1)+'/'+pr.imgs.length+'</span></figcaption></figure>';}).join('')+'</div></div>';
+        [].forEach.call(s.querySelectorAll('.icl-v button'),function(b){b.toggleAttribute('aria-current',b.dataset.m===IXM);b.onclick=function(){IXM=b.dataset.m;draw();};});
+        var R=s.querySelector('.icl2-r'),links=s.querySelectorAll('.icl-list a');
+        [].forEach.call(links,function(a){a.onclick=function(e){e.preventDefault();var f=s.querySelector('#icl-'+a.dataset.n);R.scrollTo({top:f.offsetTop,behavior:'smooth'});};a.onmouseenter=a.onclick;});
+        var mark=function(){var n=Math.round(R.scrollTop/R.clientHeight);[].forEach.call(links,function(a){a.toggleAttribute('aria-current',+a.dataset.n===n);});};R.addEventListener('scroll',mark,{passive:true});mark();
+        [].forEach.call(s.querySelectorAll('.icl2-f button'),function(b){b.onclick=function(){var pr=P[b.dataset.k],j=(+b.dataset.j+1)%pr.imgs.length;b.dataset.j=j;var im=b.querySelector('img'),id=pr.imgs[j];im.style.opacity=0;var pre=new Image();pre.onload=pre.onerror=function(){im.src=src(id);im.style.opacity=1;};pre.src=src(id);b.parentNode.querySelector('figcaption span').textContent=(j+1)+'/'+pr.imgs.length;};});};
+      draw();}
+    if(v==='series-client'){s.innerHTML='<div class="scl">'+PO.map(function(k){var pr=P[k];return '<section class="scl-s" data-k="'+k+'"><div class="scl-l"><b>'+pr.short+'</b><span>'+(pr.year||'')+'</span><span>'+(pr.credits||'')+'</span><span class="scl-n">1/'+pr.imgs.length+'</span></div><figure class="scl-f"><img src="'+src(pr.imgs[0])+'" alt="'+(ALT[pr.imgs[0]]||pr.title)+'" loading="eager"></figure></section>';}).join('')+'</div>';
+      [].forEach.call(s.querySelectorAll('.scl-s'),function(sec){var k=sec.dataset.k,pr=P[k],i=0,im=sec.querySelector('img'),n=sec.querySelector('.scl-n');im.onclick=function(){i=(i+1)%pr.imgs.length;im.src=src(pr.imgs[i]);im.alt=ALT[pr.imgs[i]]||pr.title;n.textContent=(i+1)+'/'+pr.imgs.length;};});}
+    if(v==='about-ix'){s.innerHTML='<div class="ic aix"><div class="ov-th"><button type="button" class="ov-thh" aria-expanded="true"><span class="ov-thn"><b>0</b><b>1</b><i style="background:var(--p-yellow)"></i></span><span class="ov-thl">Qui se cache derrière primaire\u00a0?</span><span class="ov-thc">\u2212</span></button><div class="ov-thl2 aix-b"><div class="ab2-p"><p><b>Manon Delaune</b>, photographe et visual director pluridisciplinaire, issue du design de mode. Elle a grandi dans le Nord, vécu à Paris, Londres et Bruxelles, et s’est installée à Marseille en 2015. Elle travaille sur des projets éditoriaux, commerciaux et personnels, autour de la mode, du portrait, du design et de l’architecture.</p><p>Elle photographie des personnes, des lieux et des objets, et souvent les trois ensemble, entre instinct et mise en scène. En numérique et en argentique.</p><p>Elle travaille pour des marques, des lieux, des magazines et des particuliers. Elle aime arriver chez les gens, regarder ce qu’ils ont déjà autour d’eux, les couleurs, les objets, la lumière de la pièce, et construire l’image à partir de ça plutôt que d’apporter un décor tout fait.</p><p>Son passé dans la mode lui donne le goût du détail : une matière, un pli, une couleur qui répond à une autre. Avec Primaire, elle photographie des familles, des femmes enceintes et des enfants chez eux, comme pour un magazine, avec un livre à la fin pour garder ces images.</p></div></div></div><div class="ov-th"><button type="button" class="ov-thh" aria-expanded="false"><span class="ov-thn"><b>0</b><b>2</b><i style="background:var(--p-red)"></i></span><span class="ov-thl">Clients.</span><span class="ov-thc">+</span></button><div class="ov-thl2 aix-b"><p class="aix-p">Les Airelles, Netflix, American Vintage, Archik, Bernard Orcel, Le Tanneur, Fer à Cheval, Valentine Witmeur, Rhodee</p></div></div><div class="ov-th"><button type="button" class="ov-thh" aria-expanded="false"><span class="ov-thn"><b>0</b><b>3</b><i style="background:var(--p-blue)"></i></span><span class="ov-thl">Expositions.</span><span class="ov-thc">+</span></button><div class="ov-thl2 aix-b"><p class="aix-p"><i>L’(Œil) Objectif</i>, Musée Cantini, Marseille, 2024<br><i>Topless</i>, Archik, 2024</p></div></div><div class="ov-th"><button type="button" class="ov-thh" aria-expanded="false"><span class="ov-thn"><b>0</b><b>4</b><i style="background:#111"></i></span><span class="ov-thl">Un projet\u00a0?</span><span class="ov-thc">+</span></button><div class="ov-thl2 aix-b"><div class="of-ct inf-ct"><p>Vous êtes une marque, un lieu, un magazine ou un particulier, et vous avez une idée en tête\u00a0: une campagne, des images pour lancer une collection, des portraits de votre équipe\u2026 Parlons-en.</p><p>Réservez un café ou un appel, ou écrivez-moi directement.</p><div class="of-ct-b"><a class="of-btn" href="https://calendly.com/contact-manondelaune/on-en-parle-cafe-ou-appel" target="_blank" rel="noopener">Prendre rendez-vous \u2192</a><a class="of-btn of-btn2" href="mailto:contact@manondelaune.com?subject=Un%20projet">Écrire \u2192</a></div><p class="of-mail">contact@manondelaune.com</p></div></div></div></div>';[].forEach.call(s.querySelectorAll('.ov-thh'),function(b){b.onclick=function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',o?'false':'true');b.querySelector('.ov-thc').textContent=o?'+':'\u2212';};});}
+    if(v==='infos'){s.innerHTML='<div class="ic inf"><div class="inf-rows"><div class="inf-r"><button type="button" class="inf-h" aria-expanded="false"><span>Qui se cache derrière primaire\u00a0?</span><span class="inf-pm">+</span></button><div class="inf-b"><div class="ab2-p"><p><b>Manon Delaune</b>, photographe et visual director pluridisciplinaire, issue du design de mode. Elle a grandi dans le Nord, vécu à Paris, Londres et Bruxelles, et s’est installée à Marseille en 2015. Elle travaille sur des projets éditoriaux, commerciaux et personnels, autour de la mode, du portrait, du design et de l’architecture.</p><p>Elle photographie des personnes, des lieux et des objets, et souvent les trois ensemble, entre instinct et mise en scène. En numérique et en argentique.</p><p>Elle travaille pour des marques, des lieux, des magazines et des particuliers. Elle aime arriver chez les gens, regarder ce qu’ils ont déjà autour d’eux, les couleurs, les objets, la lumière de la pièce, et construire l’image à partir de ça plutôt que d’apporter un décor tout fait.</p><p>Son passé dans la mode lui donne le goût du détail : une matière, un pli, une couleur qui répond à une autre. Avec Primaire, elle photographie des familles, des femmes enceintes et des enfants chez eux, comme pour un magazine, avec un livre à la fin pour garder ces images.</p></div></div></div><div class="inf-r"><button type="button" class="inf-h" aria-expanded="false"><span>Clients.</span><span class="inf-pm">+</span></button><div class="inf-b"><p>Les Airelles, Netflix, American Vintage, Archik, Bernard Orcel, Le Tanneur, Fer à Cheval, Valentine Witmeur, Rhodee</p></div></div><div class="inf-r"><button type="button" class="inf-h" aria-expanded="false"><span>Expositions.</span><span class="inf-pm">+</span></button><div class="inf-b"><p><i>L’(Œil) Objectif</i>, Musée Cantini, Marseille, 2024</p><p><i>Topless</i>, Archik, 2024</p></div></div><div class="inf-r"><button type="button" class="inf-h" aria-expanded="false"><span>Un projet\u00a0?</span><span class="inf-pm">+</span></button><div class="inf-b"><p>Vous êtes une marque, un lieu, un magazine ou un particulier, et vous avez une idée en tête\u00a0: une campagne, des images pour lancer une collection, des portraits de votre équipe\u2026 Parlons-en.</p><p>Réservez un café ou un appel, ou écrivez-moi directement.</p><div class="of-ct-b"><a class="of-btn" href="https://calendly.com/contact-manondelaune/on-en-parle-cafe-ou-appel" target="_blank" rel="noopener">Prendre rendez-vous \u2192</a><a class="of-btn of-btn2" href="mailto:contact@manondelaune.com?subject=Un%20projet">Écrire \u2192</a></div><p class="of-mail">contact@manondelaune.com</p></div></div></div></div>';[].forEach.call(s.querySelectorAll('.inf-h'),function(h){h.onclick=function(){var o=h.getAttribute('aria-expanded')==='true';h.setAttribute('aria-expanded',o?'false':'true');h.querySelector('.inf-pm').textContent=o?'+':'\u2212';};});}
 if(v==='about-2'){var AB=[['Index','var(--p-yellow)',null,'#index-survol'],['Offres','var(--p-red)',null,'#offres-mag'],
         ['Clients','var(--p-blue)',['Les Airelles','Netflix','American Vintage','Archik','Bernard Orcel','Le Tanneur','Fer à Cheval','Valentine Witmeur','Rhodee']]];
       s.innerHTML='<div class="ic ab2">'+AB.map(function(g,n){return '<div class="ov-th"><button type="button" class="ov-thh" aria-expanded="false"><span class="ov-thn">'+('0'+(n+1)).split('').map(function(d){return '<b>'+d+'</b>';}).join('')+'<i style="background:'+g[1]+'"></i></span><span class="ov-thl">'+g[0]+'.</span><span class="ov-thc">'+(g[3]?'\u2192':g[2].length)+'</span></button><div class="ov-thl2">'+(g[2]?'<p class="ab2-cl">'+g[2].join(', ')+'</p>':'')+'</div></div>';}).join('')+'<div class="ab2-p"><p>Photographe et visual director, j’ai grandi entre le nord et le sud de la France. J’ai étudié et travaillé à Paris, puis à Bruxelles, avant de m’installer à Marseille. Je travaille sur des projets éditoriaux, commerciaux et personnels, autour de la mode, du portrait, du design et de l’architecture. Mon regard s’est forgé par mon métier de designer de mode.</p><p>Je photographie des personnes, des lieux et des objets, et souvent les trois ensemble, entre instinct et mise en scène. En numérique et en argentique.</p><p>Je travaille pour des marques, des lieux, des magazines et des particuliers. J’aime arriver chez les gens, regarder ce qu’ils ont déjà autour d’eux, les couleurs, les objets, la lumière de la pièce, et construire l’image à partir de ça plutôt que d’apporter un décor tout fait.</p><p>Mon passé dans la mode me donne le goût du détail : une matière, un pli, une couleur qui répond à une autre. Avec Primaire, je photographie des familles, des femmes enceintes et des enfants chez eux, comme pour un magazine, avec un livre à la fin pour garder ces images.</p><p class="ab2-ex">Expositions : <i>L’(Œil) Objectif</i>, Musée Cantini, Marseille, 2024 · <i>Topless</i>, Archik, 2024</p><p class="ab2-ct"><a href="mailto:contact@manondelaune.com">contact@manondelaune.com</a> · <a href="https://instagram.com/primaire___" target="_blank" rel="noopener">@primaire___</a> · Marseille</p></div></div>';
@@ -1521,7 +1680,7 @@ if(v==='about-2'){var AB=[['Index','var(--p-yellow)',null,'#index-survol'],['Off
         var unfold=function(){ovh.classList.remove('min');tab.classList.remove('on');document.body.classList.remove('s3-min');};
         window.__s3toggle=function(){if(ovh.classList.contains('min'))unfold();else fold();};tab.onclick=window.__s3toggle;window.__s3unfold=unfold;fold();
 
-        }var IV='type';try{IV=localStorage.getItem('md-ixv2')||'type';}catch(e){}
+        }var IV='type';try{IV=localStorage.getItem('md-ixv2')||'type';}catch(e){}if(['type','theme','sujet'].indexOf(window.__pt)>-1)IV=window.__pt;
       var TY=[['commission','Commissions.'],['personal','Personal.']];
       var drawIc=function(){var groups=IV==='sujet'?window.__sjGroups():IV==='type'?TY.map(function(t,n){return {key:t[0],no:String(n+1).padStart(2,'0'),lab:t[1],dot:['var(--p-yellow)','var(--p-red)','var(--p-blue)'][n],ks:PO.filter(function(k){return (window.__PTY[k]||'')===t[0];}),th:'c-'+t[0]};}).filter(function(g){return g.ks.length;}):[['people','01'],['things','02'],['places','03']].map(function(g){return {key:g[0],no:g[1],lab:TL[g[0]],dot:TC[g[0]],ks:PO.filter(function(k){return PT[k].indexOf(g[0])>-1;}),th:g[0]};});
       host.innerHTML='<div class="ic'+(IV==='sujet'?' ic-sm':'')+'"><div class="ic-v"><span>View by</span><button type="button" data-iv="type"'+(IV==='type'?' aria-current="true"':'')+'>Type</button><button type="button" data-iv="theme"'+(IV==='theme'?' aria-current="true"':'')+'>Theme</button><button type="button" data-iv="sujet"'+(IV==='sujet'?' aria-current="true"':'')+'>Subject</button></div>'+groups.map(function(g){g.ks=window.__byYear(g.ks);
@@ -1532,7 +1691,7 @@ if(v==='about-2'){var AB=[['Index','var(--p-yellow)',null,'#index-survol'],['Off
       drawIc();
       if(v==='index-survol'||v==='index-court'){var pv=document.createElement('figure');pv.className='isv-pv';pv.innerHTML='<img alt="">';s.appendChild(pv);var _d2=drawIc;drawIc=function(){_d2();s.appendChild(pv);};var pimg=pv.querySelector('img'),pt=null;
         var showP=function(k){var pr=P[k];if(!pr)return;clearTimeout(pt);pimg.src=src(pr.imgs[0]);pimg.alt=pr.title;pv.classList.add('on');};
-        var hideP=function(){};
+        var hideP=function(){};if(window.__isvM)showP(PO[0]);
         s.addEventListener('mouseover',function(e){var hh=e.target.closest&&e.target.closest('.ov-thh[data-k]');if(hh&&hh.dataset.k){showP(hh.dataset.k);return;}var a=e.target.closest&&e.target.closest('.ov-thl2 a');if(a){var sl=a.getAttribute('href').slice(1).split('~')[0];if(sl.indexOf('t-')===0){var tk=sl.slice(2),fk=PO.filter(function(k){return (PT[k]||[]).indexOf(tk)>-1;})[0];if(fk)showP(fk);return;}Object.keys(P).forEach(function(k){if(P[k].slug===sl)showP(k);});}});
         s.addEventListener('mouseout',function(e){var a=e.target.closest&&e.target.closest('.ov-thl2 a');if(a&&!(e.relatedTarget&&a.contains(e.relatedTarget)))hideP();});}}
     if(v==='theme'){var tk=window.__th,keys=window.__byYear(PO.filter(function(k){return (PT[k]||[]).indexOf(tk)>-1;}));s.innerHTML='';
@@ -1569,7 +1728,7 @@ if(v==='about-2'){var AB=[['Index','var(--p-yellow)',null,'#index-survol'],['Off
       var TX={melissa:'Melissa chez elle, à L’Estaque. La maison d’Axel, ses courbes, ses objets, et elle au milieu.',edito:'Texte à écrire : la rencontre, le lieu, la lumière, en deux ou trois lignes.',things:'Texte à écrire : les objets, leur matière, pourquoi ceux-là.',places:'Texte à écrire : le lieu, ce qu’il raconte, à quelle heure.',villa:''};
       var COLS3=[['People.',['melissa','edito']],['Things. & Places.',['things','places','villa']]];
       var grid=document.createElement('div');grid.className='ix3';
-      function fig(pk,j,ecru){var id=P[pk].imgs[j];return '<figure class="ix3-f'+(ecru?' ecru':'')+'"><button type="button" data-p="'+pk+'" data-j="'+j+'"><img src="'+src(id)+'" alt="'+(ALT[id]||'')+'" loading="'+(j<1?'eager':'lazy')+'"></button></figure>';}
+      function fig(pk,j,ecru){var id=P[pk].imgs[j];return '<figure class="ix3-f'+(ecru?' ecru':'')+'"><button type="button" data-p="'+pk+'" data-j="'+j+'"><img src="'+src(id)+'" alt="'+(ALT[id]||'')+'" loading="'+(j<1?'eager':'eager')+'"></button></figure>';}
       var num=0;
       if(OFM){var OFCOM=['commande','03','var(--p-blue)','Commande','Photographe, sur commande.','Marques, magazines, agences, architectes, hôtels, restaurants : vous arrivez avec un brief, je le mets en images, dans le respect de votre direction artistique.','#offre-commande',[['places',0],['edito',1]]];var OFC=[[['marques','01','var(--p-yellow)','Sur mesure','Plusieurs besoins, un seul regard.','Pour les jeunes marques de mode, de produits ou de design. Un appel ou un rendez-vous pour comprendre vos besoins, puis une production à taille humaine, avec une petite équipe aux savoir-faire complémentaires. Des images en nombre et cohérentes.','#offre-marques',[['things',0],['edito',0],['things',2]]]],
          [['portraits','02','var(--p-red)','Particuliers','Des photos de vous, sensibles et contrastées.','Pour les entrepreneurs, les artisans qui ouvrent un café, les artistes, les architectes dans leur lieu, une femme enceinte, une famille. Je fais le lien entre les personnes, leur espace et les marques. Chaque portrait devient un petit livre numéroté.','#portraits',[['melissa',0],['melissa',3],['melissa',8]]]]];
@@ -1614,7 +1773,7 @@ if(v==='about-2'){var AB=[['Index','var(--p-yellow)',null,'#index-survol'],['Off
     if(v==='prints'){var PR=[['m06','Tube rose, L\u2019Estaque','40 × 50 cm'],['m01','Palmier et bateau','30 × 40 cm'],['m10','Vase blanc, ombres','40 × 50 cm'],['m03','Salon face au port','50 × 70 cm'],['m12','Applique chromée','30 × 40 cm'],['m02','Fauteuil vert','40 × 50 cm']];
       s.innerHTML='<div class="h-intro"><h1>Prints.</h1>Tirages photographiques en édition limitée, numérotés et signés. Prix et disponibilités sur demande.</div>';
       var g=document.createElement('div');g.className='shop';
-      PR.forEach(function(x,i){var f=document.createElement('figure');f.innerHTML='<button type="button" style="all:unset;cursor:zoom-in;display:block;width:100%"><div class="pimg"><img src="'+src(x[0])+'" alt="'+(ALT[x[0]]||'')+'" loading="lazy"></div></button><figcaption><span style="color:var(--ink)">'+(i+1)+'. '+x[1]+'</span><span>'+x[2]+'</span></figcaption><p style="margin:6px 0 0"><a href="mailto:contact@manondelaune.com?subject=Tirage%20'+encodeURIComponent(x[1])+'">Demander ce tirage \u2192</a></p>';
+      PR.forEach(function(x,i){var f=document.createElement('figure');f.innerHTML='<button type="button" style="all:unset;cursor:zoom-in;display:block;width:100%"><div class="pimg"><img src="'+src(x[0])+'" alt="'+(ALT[x[0]]||'')+'" loading="eager"></div></button><figcaption><span style="color:var(--ink)">'+(i+1)+'. '+x[1]+'</span><span>'+x[2]+'</span></figcaption><p style="margin:6px 0 0"><a href="mailto:contact@manondelaune.com?subject=Tirage%20'+encodeURIComponent(x[1])+'">Demander ce tirage \u2192</a></p>';
         f.querySelector('button').onclick=function(){open(PR.map(function(y){return y[0];}),i,'Prints.');};g.appendChild(f);});
       s.appendChild(g);}
     if(v==='cat'){s.innerHTML='<div class="h-intro"><h1>'+SEO[cat][0].split(' · ')[0]+'</h1>'+SEO[cat][2]+'</div>';s.appendChild(projList(cat));}
@@ -1685,7 +1844,7 @@ if(v==='about-2'){var AB=[['Index','var(--p-yellow)',null,'#index-survol'],['Off
       }
     window.addEventListener('scroll',check,{passive:true});document.addEventListener('scroll',function(e){if(e.target!==document)check();},{capture:true,passive:true});window.addEventListener('hashchange',function(){setTimeout(check,400);setTimeout(check,1200);});window.addEventListener('resize',check);document.addEventListener('click',function(){setTimeout(check,520);});
     window.addEventListener('hashchange',function(){setTimeout(check,400);});setInterval(check,900);setTimeout(check,600);})();
-  window.addEventListener('hashchange',render);render();
+  window.__render=render;window.addEventListener('hashchange',render);render();
   document.addEventListener('keydown',function(e){if(window.__vavKey)window.__vavKey(e);});
   document.addEventListener('keydown',function(e){if(window.__glKey)window.__glKey(e);if(window.__pjKey&&document.getElementById('lb').hidden)window.__pjKey(e);});
   window.addEventListener('scroll',function(){if(window.__g3al&&window.__g3on)window.__g3al();if(!window.__g3on){document.body.classList.remove('g3-sc');document.body.classList.remove('g3-top');document.body.classList.remove('g3-hide');}if(window.__couv)window.__couv();},{passive:true});
@@ -1746,4 +1905,12 @@ document.addEventListener('scroll',upd,true);document.addEventListener('click',f
 <nav class="cyc-tabs" aria-label="About"><a href="#infos" data-c="about">about</a><a href="#index-court" data-c="index">index</a><a href="#offres-mag" data-c="services">services</a></nav>
 <script>/* petits onglets sous about : les deux autres pages */(function(){var n=document.querySelector('.cyc-tabs');function u(){var h=location.hash.slice(1);var c=window.__cycPage(h);if(!c){var hh=(h||'rythme-2').split('~')[0];window.__cycLast=hh||'rythme-2';}document.body.classList.toggle('cyc-on',!!c);[].forEach.call(n.querySelectorAll('a'),function(a){a.hidden=a.dataset.c===c;});}window.addEventListener('hashchange',u);u();})();</script>
 <nav class="cyc-ar" aria-label="Pages"><a class="cyc-p" href="#" aria-label="Page précédente">←</a><a class="cyc-n" href="#" aria-label="Page suivante">→</a></nav>
-<script>/* fleches precedent / suivant sous le grand mot */(function(){var n=document.querySelector('.cyc-ar'),O=['infos','index-survol','offres-mag'],N={about:0,index:1,services:2};function u(){var c=window.__cycPage(location.hash.slice(1));document.body.classList.toggle('cyc-ar-on',!!c);if(!c)return;var i=N[c];n.querySelector('.cyc-p').href='#'+O[(i+2)%3];n.querySelector('.cyc-n').href='#'+O[(i+1)%3];setTimeout(w,0);}function w(){var a=document.querySelector('.top a[data-nav="info"]');if(a)n.style.width=a.getBoundingClientRect().width+'px';}window.addEventListener('hashchange',u);window.addEventListener('resize',w);u();})();</script>
+<script>/* fleches precedent / suivant sous le grand mot */(function(){var n=document.querySelector('.cyc-ar'),O=['infos','ix-full2','offres-mag'],N={about:0,index:1,services:2};function u(){var c=window.__cycPage(location.hash.slice(1));document.body.classList.toggle('cyc-ar-on',!!c);if(!c)return;var i=N[c];n.querySelector('.cyc-p').href='#'+O[(i+2)%3];n.querySelector('.cyc-n').href='#'+O[(i+1)%3];setTimeout(w,0);}function w(){var a=document.querySelector('.top a[data-nav="info"]');if(a)n.style.width=a.getBoundingClientRect().width+'px';}window.addEventListener('hashchange',u);window.addEventListener('resize',w);u();})();</script>
+<script>/* --cyc2 : suit la couleur de about, sauf le noir (garde la couleur d'avant) */(function(){var C={'0':'var(--p-red)','1':'var(--p-blue)','2':'var(--p-yellow)'},h=document.documentElement;function u(){var c=h.getAttribute('data-c');if(C[c])h.style.setProperty('--cyc2',C[c]);}new MutationObserver(u).observe(h,{attributes:true,attributeFilter:['data-c']});u();})();</script>
+<script>/* depuis les index : arriver directement sur la serie, sans le choix Vue 1 2 3 */(function(){document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.ixf a, .ixd a, .isv-pv a');if(a&&!/#(ix-|index)/.test(a.getAttribute('href')||'')){window.__pjNoVb=(a.getAttribute('href')||'').split('~')[0];window.__pjMode='serie';}},true);function u(){var h=location.hash.split('~')[0];if(window.__pjNoVb&&h!==window.__pjNoVb&&h!=='#cadre-3')window.__pjNoVb=0;document.body.classList.toggle('pj-novb',!!window.__pjNoVb);}window.addEventListener('hashchange',u);})();</script>
+<script>/* precharge toutes les photos des l ouverture du site */(function(){var L=["argentique-profil", "argentique", "canape-mer", "canape-soleil", "canape", "couverture", "cuisine", "debout", "entree", "fauteuil-pieds", "fauteuil-vert", "lampe", "m01", "m02", "m03", "m04", "m05", "m06", "m07", "m08", "m09", "m10", "m11", "m12", "main-ventre", "main-visage", "palmier", "profil-soleil", "regard-bas", "salon", "texture", "tubes", "vase", "ventre-gros-plan", "ventre", "villa-ben-kamoun"],K=window.__preImgs=[];function go(){L.forEach(function(k){var i=new Image();i.src="img/"+k+".jpg";K.push(i);});}if(document.readyState==="complete")go();else window.addEventListener("load",go);})();</script>
+<script>/* en haut a droite, hors about/index/services : alterne about (bleu), index (noir), services (rouge) */(function(){var W=[['about','infos','#fff56e'],['about','infos','#111'],['index','ix-full2','#1238ff'],['services','offres-mag','#e0262b']],i=0;function a(){return document.querySelector('.top a[data-nav="info"]');}function on(){return true;}function start(){var c=window.__cycPage(location.hash.slice(1));var k={about:2,index:3,services:0}[c];return k===undefined?0:k;}function paint(){var l=a();if(!l)return;if(!on()){l.style.removeProperty('color');l.style.removeProperty('mix-blend-mode');return;}l.textContent=W[i][0];l.style.setProperty('color',W[i][2],'important');if(W[i][2]!=='#111')document.documentElement.style.setProperty('--abc',W[i][2]);l.style.setProperty('mix-blend-mode','normal','important');}window.__abNext=function(h){return [W[i][0],W[i][1]];};setInterval(function(){if(!on())return;i=(i+1)%W.length;paint();},2000);window.addEventListener('hashchange',function(){i=start();setTimeout(paint,0);});i=start();paint();})();</script>
+<script>/* logo : regarde si la photo sous primaire est foncee */(function(){var cv=document.createElement('canvas');cv.width=cv.height=4;var cx=cv.getContext('2d',{willReadFrequently:true});var pend=false;
+function lum(im,x,y){var r=im.getBoundingClientRect();if(!im.naturalWidth||!r.width)return null;var fit=getComputedStyle(im).objectFit,nw=im.naturalWidth,nh=im.naturalHeight,sx,sy,sc;if(fit==='cover'||fit==='contain'){sc=fit==='cover'?Math.max(r.width/nw,r.height/nh):Math.min(r.width/nw,r.height/nh);var ox=(r.width-nw*sc)/2,oy=(r.height-nh*sc)/2;var pos=getComputedStyle(im).objectPosition;if(/left/.test(pos)||/^0/.test(pos))ox=0;if(/top/.test(pos))oy=0;sx=(x-r.left-ox)/sc;sy=(y-r.top-oy)/sc;}else{sx=(x-r.left)*nw/r.width;sy=(y-r.top)*nh/r.height;}if(sx<0||sy<0||sx>nw||sy>nh)return null;try{cx.clearRect(0,0,4,4);cx.drawImage(im,Math.max(0,sx-6),Math.max(0,sy-6),12,12,0,0,4,4);var d=cx.getImageData(0,0,4,4).data,t=0;for(var i=0;i<d.length;i+=4)t+=0.2126*d[i]+0.7152*d[i+1]+0.0722*d[i+2];return t/(d.length/4)/255;}catch(e){return null;}}
+function check(){pend=false;var lg=document.querySelector('.top a.brand:not(.brand-dots):not(.brand-tint):not(.brand-sat) .b-logo');if(!lg)return;var r=lg.getBoundingClientRect(),dark=0,n=0;for(var i=0;i<6;i++){for(var j=0;j<2;j++){var x=r.left+r.width*(i+.5)/6,y=r.top+r.height*(j+1)/3;n++;var els=document.elementsFromPoint(x,y),im=null;for(var k=0;k<els.length;k++){if(els[k].tagName==='IMG'&&!els[k].closest('.top')){im=els[k];break;}}if(!im)continue;var v=lum(im,x,y);if(v!==null&&v<0.33)dark++;}}document.body.classList.toggle('logo-solid',dark*2<n);}
+function q(){if(!pend){pend=true;requestAnimationFrame(check);}}window.addEventListener('scroll',q,{passive:true});document.addEventListener('scroll',q,{passive:true,capture:true});window.addEventListener('resize',q);window.addEventListener('hashchange',function(){setTimeout(q,60);setTimeout(q,400);});window.addEventListener('load',q);document.addEventListener('load',function(e){if(e.target.tagName==='IMG')q();},true);q();setInterval(q,1500);})();</script>
