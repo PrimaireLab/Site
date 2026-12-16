@@ -2970,9 +2970,8 @@ addEventListener('hashchange',function(){setTimeout(put,80);setTimeout(put,400);
 })();</script><script>/* on montre le site seulement quand il est pret (pas de flash des anciens elements) */(function(){function go(){requestAnimationFrame(function(){requestAnimationFrame(function(){var t0=Date.now();(function ck(){var h0=window.__h0||'';var home=!h0||h0==='#latest'||h0==='#couverture'||h0==='#rythme-2';var im=document.querySelector('.acc-track img');var ok=document.documentElement.classList.contains('cve-w')&&im&&im.complete;if(home&&!ok&&Date.now()-t0<2500)return setTimeout(ck,50);setTimeout(function(){document.documentElement.classList.remove('pr-wait');},120);})();});});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
 <style>/* livre : fleches = tourner les pages ; textes en bas = portrait precedent / suivant */
 .lv-cap{align-self:stretch;position:relative;justify-content:center;padding:0 24px}
-.lv-cap .lv-pp,.lv-cap .lv-pn{position:absolute;top:50%;transform:translateY(-50%);font:400 14px/1.4 Inter,sans-serif;letter-spacing:-.005em;color:#111;text-decoration:none;cursor:pointer;white-space:nowrap;transition:color .25s}
+.lv-cap .lv-pp,.lv-cap .lv-pn{position:absolute;top:50%;transform:translateY(-50%);font:400 14px/1.4 Inter,sans-serif;letter-spacing:-.005em;color:#111;text-decoration:none;cursor:pointer;white-space:nowrap}
 .lv-cap .lv-pp{left:24px}.lv-cap .lv-pn{right:24px}
-.lv-cap .lv-pp:hover,.lv-cap .lv-pn:hover{color:var(--p-red)}
 @media(max-width:700px){.lv-cap .lv-pp,.lv-cap .lv-pn{font-size:12px}}
 </style>
 </body></html>
