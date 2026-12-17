@@ -847,7 +847,7 @@ window.addEventListener('resize',function(){if(une.classList.contains('vue-bande
 function ouvre(lien){var k=lien.dataset.serie;if(!k||!SERIES[k])return false;var src=document.querySelector('.une-liens a[data-serie="'+k+'"]')||(window.__tousLiens||[]).filter(function(x){return x.dataset.serie===k;})[0]||lien;
 h2.textContent=src.querySelector('span').textContent;var g=src.querySelector('em.g'),d=src.querySelector('em.d');sous.textContent=[g&&g.textContent,d&&d.textContent].filter(Boolean).join(' · ');
 pile.innerHTML='';((window.__nmCtx&&window.__nmCtx()&&window.__NM[k])||SERIES[k]).forEach(function(f){var fig=document.createElement('figure');fig.className='sv-ph';var im=new Image();im.src=window.__SI['series/'+f+'.jpg']||('series/'+f+'.jpg');im.alt=h2.textContent;im.decoding='async';fig.appendChild(im);pile.appendChild(fig);});
-dernier=lien;sv.hidden=false;sv.scrollTop=0;document.documentElement.classList.add('sv-ouvert');requestAnimationFrame(function(){sv.classList.add('on');});sv.querySelector('.sv-fermer').focus({preventScroll:true});return true;}
+dernier=lien;sv.hidden=false;sv.scrollTop=0;if(window.__svPrep)window.__svPrep();document.documentElement.classList.add('sv-ouvert');requestAnimationFrame(function(){sv.classList.add('on');});sv.querySelector('.sv-fermer').focus({preventScroll:true});return true;}
 function ferme(){sv.classList.remove('on');document.documentElement.classList.remove('sv-ouvert');setTimeout(function(){if(!sv.classList.contains('on'))sv.hidden=true;},320);if(dernier)dernier.focus({preventScroll:true});}
 document.addEventListener('click',function(e){var a=e.target.closest('.une-liens a[data-serie], .bd-it[data-serie], .cel[data-serie]');if(a&&ouvre(a))e.preventDefault();});
 sv.querySelector('.sv-fermer').addEventListener('click',ferme);sv.querySelector('.sv-fin button').addEventListener('click',ferme);
@@ -951,6 +951,93 @@ bar.querySelector('button').addEventListener('click',toutVoir);
 <script>/* ajuste la taille de la ligne du bas pour qu'elle tienne sur une ligne (téléphone) */
 (function(){var q=document.querySelector('.une-qui');if(!q)return;function fit(){if(window.innerWidth>700){q.style.removeProperty('--qui-fs');return;}var fs=13;q.style.setProperty('--qui-fs',fs+'px');while(fs>7&&q.scrollWidth>q.clientWidth+1){fs-=.25;q.style.setProperty('--qui-fs',fs+'px');}}
 fit();window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);})();</script>
+
+<style>/* === présentation des séries : bandeau (téléphone + option A), diaporama (B), planche (C) === */
+.sv-cpt{font-family:var(--texte);font-size:12px;color:var(--mute);text-align:center;margin:0 0 14px;min-height:15px}
+.sv-mini{display:none}
+.sv.l-bande .sv-tete,.sv.l-diapo .sv-tete,.sv.l-planche .sv-tete{padding:0 24px 3vh}
+.sv.l-bande .sv-tete h2,.sv.l-diapo .sv-tete h2,.sv.l-planche .sv-tete h2{font-size:clamp(30px,4.2vw,58px)}
+/* A — bandeau : les photos côte à côte, on fait défiler de gauche à droite */
+.sv.l-bande .sv-pile{width:auto;height:min(66vh,760px);display:flex;gap:18px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;padding:0 max(28px,calc(50vw - 260px));margin:0;scrollbar-width:none;cursor:grab}
+.sv.l-bande .sv-pile::-webkit-scrollbar{display:none}
+.sv.l-bande .sv-ph{position:static;margin:0;flex:0 0 auto;height:100%;scroll-snap-align:center}
+.sv.l-bande .sv-ph img{height:100%;width:auto;max-width:none}
+/* B — diaporama : une grande photo à la fois, clic à droite / à gauche, vignettes dessous */
+.sv.l-diapo .sv-pile{position:relative;width:auto;height:min(58vh,700px);margin:0 28px;padding:0}
+.sv.l-diapo .sv-ph{position:absolute;inset:0;margin:0;display:flex;justify-content:center;opacity:0;transition:opacity .35s;pointer-events:none}
+.sv.l-diapo .sv-ph.on{opacity:1}
+.sv.l-diapo .sv-ph img{height:100%;width:auto;max-width:100%;object-fit:contain}
+.sv.l-diapo .sv-pile{cursor:e-resize}
+.sv.l-diapo .sv-pile.g{cursor:w-resize}
+.sv.l-diapo .sv-mini{display:flex;justify-content:center;gap:8px;margin:18px 0 0}
+.sv-mini button{all:unset;cursor:pointer;width:42px;height:56px;opacity:.35;transition:opacity .2s}
+.sv-mini button.on,.sv-mini button:hover{opacity:1}
+.sv-mini img{width:100%;height:100%;object-fit:cover;display:block}
+/* D — bandeau vertical : les photos l'une sous l'autre, chacune tient dans l'écran, on descend photo par photo */
+.sv.l-vbande{scroll-snap-type:y proximity}
+.sv.l-vbande .sv-haut{scroll-snap-align:start}
+.sv.l-vbande .sv-tete{padding:0 24px 3vh}
+.sv.l-vbande .sv-tete h2{font-size:clamp(30px,4.2vw,58px)}
+.sv.l-vbande .sv-cpt{position:fixed;right:28px;top:50%;margin:0;z-index:6}
+.sv.l-vbande .sv-pile{width:auto;display:flex;flex-direction:column;align-items:center;gap:7vh;padding:2vh 0 12vh;margin:0}
+.sv.l-vbande .sv-ph{position:static;margin:0;height:min(80vh,920px);scroll-snap-align:center}
+.sv.l-vbande .sv-ph img{height:100%;width:auto;max-width:90vw;object-fit:contain}
+/* C — planche contact : toute la série d'un coup d'œil, clic = en grand */
+.sv.l-planche .sv-pile{width:auto;max-width:1240px;margin:0 auto;padding:0 28px 6vh;display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.sv.l-planche .sv-ph{position:static;margin:0;height:34vh;cursor:zoom-in}
+.sv.l-planche .sv-ph img{height:100%;width:auto}
+.sv-zoom{position:fixed;inset:0;z-index:90;background:var(--page);display:flex;align-items:center;justify-content:center;cursor:zoom-out}
+.sv-zoom img{max-height:88vh;max-width:92vw}
+.sv-zoom[hidden]{display:none}
+/* téléphone : toujours le bandeau, une photo verticale à la fois, on glisse du doigt */
+@media (max-width:700px){
+.sv .sv-tete{padding:0 20px 2.5vh!important}
+.sv .sv-tete h2{font-size:34px!important}
+.sv .sv-pile{width:auto!important;height:min(64vh,calc((100vw - 56px)*1.5))!important;display:flex!important;gap:10px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;padding:0 28px!important;margin:0!important;scrollbar-width:none;position:static!important;max-width:none!important;flex-wrap:nowrap!important}
+.sv .sv-pile::-webkit-scrollbar{display:none}
+.sv .sv-ph{position:static!important;margin:0!important;flex:0 0 auto;height:100%!important;scroll-snap-align:center;opacity:1!important;pointer-events:auto!important;inset:auto!important}
+.sv .sv-ph img{height:100%!important;width:auto!important;max-width:none!important}
+.sv .sv-mini{display:none!important}
+.sv-haut{padding:16px 20px!important}
+}
+</style>
+<script>
+(function(){var sv=document.querySelector('.sv');if(!sv)return;var pile=sv.querySelector('.sv-pile');
+var cpt=document.createElement('p');cpt.className='sv-cpt';pile.parentNode.insertBefore(cpt,pile);
+var mini=document.createElement('div');mini.className='sv-mini';pile.parentNode.insertBefore(mini,pile.nextSibling);
+var zoom=document.createElement('div');zoom.className='sv-zoom';zoom.hidden=true;zoom.innerHTML='<img alt="">';document.body.appendChild(zoom);zoom.onclick=function(){zoom.hidden=true;};
+var vue='vbande';var mode=function(){if(window.innerWidth<=700)return'bande';return vue;};
+var i=0;function figs(){return [].slice.call(pile.querySelectorAll('.sv-ph'));}
+function n2(x){return (x<10?'0':'')+x;}
+function maj(){var F=figs(),m=mode();if(m==='diapo'){F.forEach(function(f,j){f.classList.toggle('on',j===i);});[].forEach.call(mini.children,function(b,j){b.classList.toggle('on',j===i);});}
+cpt.textContent=(m==='planche')?F.length+' photos':n2(i+1)+' / '+n2(F.length);}
+function va(j){var F=figs();i=(j+F.length)%F.length;if(mode()==='vbande'){var f0=F[i];sv.scrollTo({top:f0.offsetTop+pile.offsetTop-(sv.clientHeight-f0.offsetHeight)/2,behavior:'smooth'});}if(mode()==='bande'){var f=F[i];pile.scrollTo({left:f.offsetLeft-(pile.clientWidth-f.offsetWidth)/2,behavior:'smooth'});}maj();}
+window.__svPrep=function(){if(!sv.classList.contains('on')&&!sv.__keep){vue='vbande';majVb&&majVb();}var m=mode();sv.classList.remove('l-bande','l-diapo','l-planche','l-vbande');sv.classList.add('l-'+m);i=0;pile.scrollLeft=0;
+mini.innerHTML='';figs().forEach(function(f,j){var b=document.createElement('button');b.type='button';b.innerHTML='<img alt="" src="'+f.querySelector('img').src+'">';b.onclick=function(){i=j;maj();};mini.appendChild(b);});maj();};
+sv.addEventListener('scroll',function(){if(mode()!=='vbande'||window.innerWidth<=700)return;var F=figs(),c=sv.clientHeight/2,best=0,d=1e9;F.forEach(function(f,j){var r=f.getBoundingClientRect(),x=Math.abs(r.top+r.height/2-c);if(x<d){d=x;best=j;}});if(best!==i){i=best;maj();}},{passive:true});
+pile.addEventListener('scroll',function(){if(mode()!=='bande')return;var F=figs(),c=pile.scrollLeft+pile.clientWidth/2,best=0,d=1e9;F.forEach(function(f,j){var x=Math.abs(f.offsetLeft+f.offsetWidth/2-c);if(x<d){d=x;best=j;}});if(best!==i){i=best;maj();}},{passive:true});
+pile.addEventListener('wheel',function(e){if(mode()!=='bande'||window.innerWidth<=700)return;if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){pile.scrollLeft+=e.deltaY;e.preventDefault();}},{passive:false});
+pile.addEventListener('mousemove',function(e){if(mode()!=='diapo')return;var r=pile.getBoundingClientRect();pile.classList.toggle('g',e.clientX<r.left+r.width/2);});
+pile.addEventListener('click',function(e){var m=mode();if(window.innerWidth<=700)return;if(m==='diapo'){var r=pile.getBoundingClientRect();va(e.clientX<r.left+r.width/2?i-1:i+1);}
+else if(m==='planche'){var f=e.target.closest('.sv-ph');if(f){zoom.querySelector('img').src=f.querySelector('img').src;zoom.hidden=false;}}
+else if(m==='bande'){var f2=e.target.closest('.sv-ph');if(f2){va(figs().indexOf(f2)===i?i+1:figs().indexOf(f2));}}});
+document.addEventListener('keydown',function(e){if(!sv.classList.contains('on'))return;if(e.key==='ArrowRight')va(i+1);if(e.key==='ArrowLeft')va(i-1);if(e.key==='Escape')zoom.hidden=true;});
+window.__svMode=function(m){vue=m;if(sv.classList.contains('on'))window.__svPrep();majVb();};
+var vb=document.createElement('div');vb.className='sv-vb';vb.innerHTML='<span>Vue</span>';[['vbande','1.'],['bande','2.']].forEach(function(o){var b=document.createElement('button');b.type='button';b.dataset.m=o[0];b.textContent=o[1];b.onclick=function(){window.__svMode(o[0]);};vb.appendChild(b);});sv.appendChild(vb);
+function majVb(){[].forEach.call(vb.querySelectorAll('button'),function(b){b.setAttribute('aria-current',b.dataset.m===vue?'true':'false');});}majVb();
+window.addEventListener('resize',function(){if(sv.classList.contains('on'))window.__svPrep();});
+})();
+</script>
 <style>/* Clients : la phrase un peu décollée de Séries / Clients */
 .une .une-cli .cli-qui{margin-top:16px!important}</style>
+
+<style>/* Vue 1. 2. en bas au milieu, comme sur le site */
+.sv-vb{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:7;display:flex;align-items:baseline;gap:10px;font-family:var(--texte);font-size:12px;line-height:1;color:var(--ink);background:var(--page);padding:6px 10px}
+.sv-vb span{color:var(--mute)}
+.sv-vb button{all:unset;cursor:pointer;color:var(--ink);opacity:.35;transition:opacity .2s,color .2s}
+.sv-vb button[aria-current="true"]{opacity:1;font-weight:700}
+.sv-vb button:hover{opacity:1;color:var(--rouge)}
+.sv:not(.on) .sv-vb{display:none}
+@media (max-width:700px){.sv-vb{display:none}}
+</style>
 </body></html>
