@@ -951,4 +951,6 @@ bar.querySelector('button').addEventListener('click',toutVoir);
 <script>/* ajuste la taille de la ligne du bas pour qu'elle tienne sur une ligne (téléphone) */
 (function(){var q=document.querySelector('.une-qui');if(!q)return;function fit(){if(window.innerWidth>700){q.style.removeProperty('--qui-fs');return;}var fs=13;q.style.setProperty('--qui-fs',fs+'px');while(fs>7&&q.scrollWidth>q.clientWidth+1){fs-=.25;q.style.setProperty('--qui-fs',fs+'px');}}
 fit();window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);})();</script>
+<style>/* Clients : la phrase un peu décollée de Séries / Clients */
+.une .une-cli .cli-qui{margin-top:16px!important}</style>
 </body></html>
