@@ -922,13 +922,13 @@ bar.querySelector('button').addEventListener('click',toutVoir);
  box.classList.add('th-go');box.setAttribute('role','link');box.setAttribute('aria-label','Voir les séries '+t.n);
  var btn=pg.querySelectorAll('.th-li .li-l button')[i];
  var ouvre=function(){if(une.classList.contains('vue-bande')){var bs=une.querySelector('.une-bascule');if(bs)bs.click();}var se=une.querySelector('.une-vues [data-vue="se"]');if(se&&!se.classList.contains('on'))se.click();var by={};source.forEach(function(a){by[a.dataset.serie]=a;});poser(t.l.filter(function(k){return by[k];}).map(function(k){return by[k];}));
-  bar.querySelector('.th-nom').textContent=t.n;document.documentElement.setAttribute('data-theme',t.nm?'nm':t.n);noms();bar.hidden=false;une.scrollIntoView({behavior:'smooth',block:'start'});};box.addEventListener('click',ouvre);if(btn){btn.classList.add('th-go');btn.addEventListener('click',ouvre);}});
+  bar.querySelector('.th-nom').textContent=(btn&&btn.textContent.trim())||t.n;document.documentElement.setAttribute('data-theme',t.nm?'nm':t.n);noms();bar.hidden=false;une.scrollIntoView({behavior:'smooth',block:'start'});};box.addEventListener('click',ouvre);if(btn){btn.classList.add('th-go');btn.addEventListener('click',ouvre);}});
 })();</script>
 <style>.th-go{cursor:pointer}
 .th-filtre{position:relative;z-index:2;display:flex;justify-content:center;align-items:baseline;gap:14px;margin:calc(var(--m)*.4) auto 0;font-family:var(--texte);font-size:12.5px}
 .th-filtre[hidden]{display:none}
 .th-filtre .th-nom{font-family:var(--titre);font-weight:800;font-size:13px}
-.th-filtre button{all:unset;cursor:pointer;color:var(--mute)}.th-filtre button:hover{color:var(--rouge)}
+.th-filtre button{display:none!important}.th-filtre button:hover{color:var(--rouge)}
 @media print{.th-filtre{display:none}}</style>
 
 <style>/* page 3 sur téléphone : la liste et la photo passent sous le texte */
